@@ -1,9 +1,9 @@
 ---
 title: "How to Use Herbs and Spices 🥄 to Liven up Your Diet ..."
-description: "Herbs; Spices; More ..."
+description: "Herbs; Spices"
 url: "https://diet.allwomenstalk.com/how-to-use-herbs-and-spices-to-liven-up-your-diet/"
 category: "diet"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # How to Use Herbs and Spices 🥄 to Liven up Your Diet ...

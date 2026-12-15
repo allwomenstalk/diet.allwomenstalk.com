@@ -1,9 +1,9 @@
 ---
 title: "8 Chocolate Desserts for Those on a Diet ..."
-description: "Chocolate Cheesecake Bites; Hershey Kisses; Lowfat Chocolate Mousse; Cocoa Meringue Drops; Low Calorie Chocolate Chip Cookies; More ..."
+description: "Chocolate Cheesecake Bites; Hershey Kisses; Lowfat Chocolate Mousse; Cocoa Meringue Drops; Low Calorie Chocolate Chip Cookies"
 url: "https://diet.allwomenstalk.com/chocolate-desserts-for-those-on-a-diet/"
 category: "diet"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # 8 Chocolate Desserts for Those on a Diet ...

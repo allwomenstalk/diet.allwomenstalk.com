@@ -1,9 +1,9 @@
 ---
 title: "7 Low-Calorie Coffee Drinks ..."
-description: "Iced Spotted Owl; Pumpkin Spice Latte; Gingersnap Latte; S’Mores Latte; Caramel Cocoa Latte; More ..."
+description: "Iced Spotted Owl; Pumpkin Spice Latte; Gingersnap Latte; S’Mores Latte; Caramel Cocoa Latte"
 url: "https://diet.allwomenstalk.com/low-calorie-coffee-drinks/"
 category: "diet"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # 7 Low\-Calorie Coffee Drinks ...
@@ -71,20 +71,18 @@ Maybe you think all these fru-fru drinks are still a little on the higher-calori
 
 I hate to say this out loud and all, but I am so excited for fall now that I’ve put together this list… all my favorite coffee drinks are on here! I can’t wait for my first Chumpkin of the season! Which of these delicious low-calorie coffee drinks is your favorite? Which one will you try first? Or is there another coffee drink recipe you’d like to share with me?
 
-Top Photo Credit: [\[Katsumi\]](https://www.flickr.com/photos/igarashi/3697504758/)
-
 ## Related Posts
 
-- [pulse and cocktail hull](https://cooking.allwomenstalk.com/steps-to-a-delicious-home-made-daiquiri/)
+- [hot toddy for sleep](https://cooking.allwomenstalk.com/best-hot-drinks-for-bedtime/)
+- [sensationally delicious](https://food.allwomenstalk.com/fab-delicious-party-cocktail-recipes/)
 - [funny bloody mary quotes](https://food.allwomenstalk.com/chillingly-spooky-but-outrageously-fabulous-cocktail-recipes/)
+- [drinks that are healthy and taste good](https://cooking.allwomenstalk.com/9-healthy-drinks-you-can-add-to-your-diet/)
+- [pulse and cocktail hull](https://cooking.allwomenstalk.com/steps-to-a-delicious-home-made-daiquiri/)
+- [7 Steps to a Delicious Iced Coffee ...](https://cooking.allwomenstalk.com/steps-to-a-delicious-iced-coffee/)
 - [spice up hot chocolate](https://cooking.allwomenstalk.com/quick-ways-to-jazz-up-hot-chocolate/)
 - [low calorie hot alcoholic drinks](https://food.allwomenstalk.com/surprisingly-healthy-cocktails-to-sip-on-this-winter/)
-- [sensationally delicious](https://food.allwomenstalk.com/fab-delicious-party-cocktail-recipes/)
-- [hot toddy for sleep](https://cooking.allwomenstalk.com/best-hot-drinks-for-bedtime/)
 - [7 Tips for Making Sun Tea ...](https://cooking.allwomenstalk.com/tips-for-making-sun-tea/)
-- [7 Steps to a Delicious Iced Coffee ...](https://cooking.allwomenstalk.com/steps-to-a-delicious-iced-coffee/)
 - [simply spritzer](https://cooking.allwomenstalk.com/cool-summer-wine-spritzer-recipes-to-try/)
-- [drinks that are healthy and taste good](https://cooking.allwomenstalk.com/9-healthy-drinks-you-can-add-to-your-diet/)
 - [7 Foods with Least Calories ...](https://weightloss.allwomenstalk.com/foods-with-least-calories/)
 - [7 Ultra-Slimming Smoothies ...](https://allwomenstalk.com/7-ultra-slimming-smoothies/)
 

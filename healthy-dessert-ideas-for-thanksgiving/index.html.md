@@ -1,9 +1,9 @@
 ---
 title: "7 Healthy Dessert Ideas for Thanksgiving🦃 ..."
-description: "Pumpkin Pie ‘Pudding’; Homemade Cranberry Sauce with Low-Fat Ice Cream; Baked Apples with Cinnamon and Raisins; Chocolate Dipped Strawberries (and Other Fruit); Poached Pears with Blue Cheese/Gorgonzola Cheese; More ..."
+description: "Pumpkin Pie ‘Pudding’; Homemade Cranberry Sauce with Low-Fat Ice Cream; Baked Apples with Cinnamon and Raisins"
 url: "https://diet.allwomenstalk.com/healthy-dessert-ideas-for-thanksgiving/"
 category: "diet"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # 7 Healthy Dessert Ideas for Thanksgiving🦃 ...
@@ -56,16 +56,16 @@ Thanksgiving desserts can be both healthy and delicious! What are some of your g
 
 ## Related Posts
 
-- [simple fruit centerpieces](https://food.allwomenstalk.com/tasty-fruit-platters-for-just-about-any-celebration/)
-- [man matters hair gummies](https://food.allwomenstalk.com/intensely-adorable-snowman-snack-recipes/)
-- [crazy gingerbread house ideas](https://food.allwomenstalk.com/gingerbread-houses-you-can-build-and-eat/)
-- [oreo dj mixer](https://food.allwomenstalk.com/delicious-oreo-themed-desserts-youll-devour/)
 - [sales a holic](https://food.allwomenstalk.com/girl-scout-cookies-online-sales-announcement-is-every-cookie-holics-dream/)
-- [metallic gold frosting](https://food.allwomenstalk.com/holiday-frosting-color-combinations/)
 - [pudding cups flavors](https://food.allwomenstalk.com/delicious-pudding-recipes-you-have-to-taste/)
-- [what to put on gingerbread house](https://food.allwomenstalk.com/awesome-foods-for-decorating-a-gingerbread-house/)
-- [christmas pinwheel cookies](https://food.allwomenstalk.com/christmas-cookies-for-this-years-holidays/)
+- [oreo dj mixer](https://food.allwomenstalk.com/delicious-oreo-themed-desserts-youll-devour/)
+- [man matters hair gummies](https://food.allwomenstalk.com/intensely-adorable-snowman-snack-recipes/)
 - [original bisquick coffee cake recipe](https://food.allwomenstalk.com/coffee-cake-recipes-youll-fall-in-love-with/)
+- [what to put on gingerbread house](https://food.allwomenstalk.com/awesome-foods-for-decorating-a-gingerbread-house/)
+- [metallic gold frosting](https://food.allwomenstalk.com/holiday-frosting-color-combinations/)
+- [christmas pinwheel cookies](https://food.allwomenstalk.com/christmas-cookies-for-this-years-holidays/)
+- [crazy gingerbread house ideas](https://food.allwomenstalk.com/gingerbread-houses-you-can-build-and-eat/)
+- [simple fruit centerpieces](https://food.allwomenstalk.com/tasty-fruit-platters-for-just-about-any-celebration/)
 - [7 Low Fat Dessert Recipes ...](https://diet.allwomenstalk.com/low-fat-dessert-recipes/)
 - [7 Scrumptiously Yummy and Incredibly Unique Thanks...](https://thecrepescafe.com/yummy-and-unique-thanksgiving-desserts/)
 

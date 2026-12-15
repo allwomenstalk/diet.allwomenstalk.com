@@ -1,9 +1,9 @@
 ---
 title: "10 Ways to Beat Dysfunctional Eating Habits ..."
-description: "Start Slow; Make Gradual Changes; Look at What You Are Gaining; Get into the Kitchen; Stay Focused; More ..."
+description: "Start Slow; Make Gradual Changes; Look at What You Are Gaining; Get into the Kitchen; Stay Focused"
 url: "https://diet.allwomenstalk.com/ways-to-beat-dysfunctional-eating-habits/"
 category: "diet"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # 10 Ways to Beat Dysfunctional Eating Habits ...

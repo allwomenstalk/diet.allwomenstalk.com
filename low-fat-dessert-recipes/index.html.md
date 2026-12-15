@@ -1,9 +1,9 @@
 ---
 title: "7 Low Fat Dessert Recipes ..."
-description: "Ginger Cake; Coconut Crème Caramel with Pineapple Concassé; Cream Cheese Brownies; Double Caramel Turtle Cake; Basil Plum Granita; More ..."
+description: "Ginger Cake; Coconut Crème Caramel with Pineapple Concassé; Cream Cheese Brownies; Double Caramel Turtle Cake; Basil Plum Granita"
 url: "https://diet.allwomenstalk.com/low-fat-dessert-recipes/"
 category: "diet"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # 7 Low Fat Dessert Recipes ...

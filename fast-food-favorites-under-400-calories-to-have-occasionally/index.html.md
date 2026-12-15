@@ -1,9 +1,9 @@
 ---
 title: "10 Fast Food Favorites under 400 Calories to Have Occasionally ..."
-description: "McDonald’s Fruit and Yogurt Parfait; McDonald’s Fruit and Maple Oatmeal; McDonald’s Premium Southwest Salad; McDonald’s Vanilla Cone; McDonald’s Premium Chicken Sandwich; More ..."
+description: "McDonald’s Fruit and Yogurt Parfait; McDonald’s Fruit and Maple Oatmeal; McDonald’s Premium Southwest Salad; McDonald’s Vanilla Cone"
 url: "https://diet.allwomenstalk.com/fast-food-favorites-under-400-calories-to-have-occasionally/"
 category: "diet"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # 10 Fast Food Favorites under 400 Calories to Have Occasionally ...
@@ -88,16 +88,16 @@ Top Image Source: _corinagaffey.tumblr.com_
 
 ## Related Posts
 
-- [healthy fall habits](https://food.allwomenstalk.com/healthiest-fall-foods-to-add-to-your-table/)
 - [site:food.allwomenstalk.com](https://food.allwomenstalk.com/surprising-sources-of-potassium/)
+- [low calorie cereal bars](https://diet.allwomenstalk.com/healthy-alternatives-to-not-so-healthy-cereal-bars/)
+- [what salad dressing has the least calories](https://diet.allwomenstalk.com/high-calorie-salad-dressings-to-avoid/)
 - [best late night junk food](https://health.allwomenstalk.com/healthy-late-night-alternatives-to-junk-food/)
 - [foods that calm you down](https://health.allwomenstalk.com/foods-to-calm-you-down/)
+- [healthy fall habits](https://food.allwomenstalk.com/healthiest-fall-foods-to-add-to-your-table/)
 - [healthies grains](https://food.allwomenstalk.com/healthiest-whole-grains-to-enjoy/)
 - [sushi options](https://diet.allwomenstalk.com/healthiest-sushi-options-to-enjoy/)
-- [low calorie cereal bars](https://diet.allwomenstalk.com/healthy-alternatives-to-not-so-healthy-cereal-bars/)
-- [natural detox foods](https://health.allwomenstalk.com/foods-that-naturally-detox-your-body/)
-- [what salad dressing has the least calories](https://diet.allwomenstalk.com/high-calorie-salad-dressings-to-avoid/)
 - [the most unhealthiest food](https://diet.allwomenstalk.com/unhealthiest-foods-in-america/)
+- [natural detox foods](https://health.allwomenstalk.com/foods-that-naturally-detox-your-body/)
 - [9 Foods under 100 Calories ...](https://weightloss.allwomenstalk.com/foods-under-100-calories/)
 - [7 Delicious Desserts under 200 Calories ...](https://cooking.allwomenstalk.com/delicious-desserts-under-200-calories/)
 

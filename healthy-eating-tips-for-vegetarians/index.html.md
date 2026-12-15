@@ -1,9 +1,9 @@
 ---
 title: "17 Healthy Eating Tips for Vegetarians ..."
-description: "Know Your Type; Learn Your New Pyramid; It’s Not about Weight Loss; Start Slow; Make Simple Switches; More ..."
+description: "Know Your Type; Learn Your New Pyramid; It’s Not about Weight Loss; Start Slow; Make Simple Switches"
 url: "https://diet.allwomenstalk.com/healthy-eating-tips-for-vegetarians/"
 category: "diet"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # 17 Healthy Eating Tips for Vegetarians ...

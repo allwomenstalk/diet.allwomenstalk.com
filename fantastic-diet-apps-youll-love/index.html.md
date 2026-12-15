@@ -1,9 +1,9 @@
 ---
 title: "9 Fantastic Diet Apps You'll Love ..."
-description: "Diet & Fitness Tracker by SparkPeople; Weight Watchers Mobile; Calorie Counter & Diet Tracker by MyFitnessPal; Calorie Tracker by LIVESTRONG.COM; Eat This, Not That! the Game; More ..."
+description: "Diet & Fitness Tracker by SparkPeople; Weight Watchers Mobile; Calorie Counter & Diet Tracker by MyFitnessPal; Calorie Tracker by LIVESTRONG.COM"
 url: "https://diet.allwomenstalk.com/fantastic-diet-apps-youll-love/"
 category: "diet"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # 9 Fantastic Diet Apps You'll Love ...
@@ -61,26 +61,26 @@ Got the munchies, but not sure what you want, or what your healthiest choice wou
 
 ## 9. Lose It!
 
-_ FREE at [itunes.apple.com](https://apps.apple.com/us/app/lose-it/id297368629)
+![Lose It!](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/n9/ks/fg9lbr3o54c936584a518995095228_334x480.jpg)
+
+FREE at [itunes.apple.com](https://apps.apple.com/us/app/lose-it/id297368629)
 
 I love the promise of this diet app... according to its blurb, their average user has lost 12 pounds, and 85% of them have lost at least some weight. Will it work? It's free, so why not try it and see?
 
 Wow, look at all of these amazing (and usually, FREE) **diet apps**! I especially love the Eat This, Not That game… so much fun, and so educational! Which of these **diet apps** do you like best? If you haven’t tried any of them yet, what are you waiting for? And if you have any great **diet apps** that aren't on this list, please share!
 
-Top Photo Credit: data.whicdn.com_
-
 ## Related Posts
 
+- [8 Best and Enchantingly Amazing Dating Apps ...](https://love.allwomenstalk.com/best-and-enchantingly-amazing-dating-apps/)
+- [healthy diet app android](https://lifestyle.allwomenstalk.com/diet-apps-for-your-android-smartphone/)
 - [fashion apps](https://fashion.allwomenstalk.com/great-fashion-apps/)
+- [daily apps](https://lifestyle.allwomenstalk.com/useful-apps-i-use-every-day/)
 - [photo sharing apps for events](https://lifestyle.allwomenstalk.com/best-picture-sharing-apps/)
+- [best apps to train for a marathon](https://health.allwomenstalk.com/apps-to-help-you-train-for-a-marathon/)
 - [8 Incredibly Smart Uses of a Phone for Dating ...](https://love.allwomenstalk.com/incredibly-smart-uses-of-a-phone-for-dating/)
+- [zynga card games](https://allwomenstalk.com/7-best-zynga-online-games/)
 - [loreal paris riche stylo glistening](https://fashion.allwomenstalk.com/fun-fashion-apps-for-the-ipad-2/)
 - [what are some good workout apps](https://health.allwomenstalk.com/best-workout-apps/)
-- [8 Best and Enchantingly Amazing Dating Apps ...](https://love.allwomenstalk.com/best-and-enchantingly-amazing-dating-apps/)
-- [zynga card games](https://allwomenstalk.com/7-best-zynga-online-games/)
-- [best apps to train for a marathon](https://health.allwomenstalk.com/apps-to-help-you-train-for-a-marathon/)
-- [daily apps](https://lifestyle.allwomenstalk.com/useful-apps-i-use-every-day/)
-- [healthy diet app android](https://lifestyle.allwomenstalk.com/diet-apps-for-your-android-smartphone/)
 - [7 Calorie-Counting Apps ...](https://diet.allwomenstalk.com/calorie-counting-apps/)
 - [7 Top Diet Plans to Try ...](https://allwomenstalk.com/top-7-most-talked-about-diet-plans/)
 

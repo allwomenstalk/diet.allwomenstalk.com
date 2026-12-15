@@ -1,9 +1,9 @@
 ---
 title: "11 Best Dairy Free Christmas Desserts ..."
-description: "Classic Sugar Cookie Cut-Outs; Vegan Cream Cheese Frosting; Scandinavian Thumbprint Cookies; Pumpkin Juice; Crisco® Sugar Cookies; More ..."
+description: "Classic Sugar Cookie Cut-Outs; Vegan Cream Cheese Frosting; Scandinavian Thumbprint Cookies; Pumpkin Juice; Crisco® Sugar Cookies"
 url: "https://diet.allwomenstalk.com/best-dairy-free-christmas-desserts/"
 category: "diet"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # 11 Best Dairy Free Christmas Desserts ...

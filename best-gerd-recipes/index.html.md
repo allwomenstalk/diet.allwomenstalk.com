@@ -1,9 +1,9 @@
 ---
 title: "34 Best Gerd Recipes ..."
-description: "Heartburn-Friendly Chicken Pot Pie; Heartburn-Friendly Chicken Noodle Soup; Heartburn-Friendly Tomato Sauce-Free Lasagna; Easy 30-Minute Kale, White Bean, and Chicken Soup; Apple Ring Pancakes; More ..."
+description: "Heartburn-Friendly Chicken Pot Pie; Heartburn-Friendly Chicken Noodle Soup; Heartburn-Friendly Tomato Sauce-Free Lasagna"
 url: "https://diet.allwomenstalk.com/best-gerd-recipes/"
 category: "diet"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # 34 Best Gerd Recipes ...
@@ -289,15 +289,15 @@ This is one of my go-to fast and easy recipes. I love it because I usually have 
 ## Related Posts
 
 - [dessert](https://eatial.com/best-ellie-krieger-recipes/)
-- [plated menus](https://food.allwomenstalk.com/best-plated-recipes/)
-- [healthy shaved steak recipes](https://food.allwomenstalk.com/best-recipes-with-shaved-steak/)
-- [best asian fish recipes](https://food.allwomenstalk.com/best-asian-fish-recipes/)
-- [dinners dishes and desserts](https://desserts.allwomenstalk.com/dinners-dishes-and-desserts/)
 - [healthy noodle costco](https://allwomenstalk.com/healthy-noodle-costco-recipes/)
-- [ground sirloin recipes](https://food.allwomenstalk.com/best-ground-sirloin-recipes/)
+- [best asian fish recipes](https://food.allwomenstalk.com/best-asian-fish-recipes/)
+- [healthy shaved steak recipes](https://food.allwomenstalk.com/best-recipes-with-shaved-steak/)
 - [Wine & Food Festival at Home ...](https://allwomenstalk.com/wine-food-festival-at-home/)
-- [reames beef and noodles](https://food.allwomenstalk.com/best-reames-noodle-recipes/)
 - [single serve baked mac and cheese](https://food.allwomenstalk.com/best-mini-cocotte-recipes/)
+- [ground sirloin recipes](https://food.allwomenstalk.com/best-ground-sirloin-recipes/)
+- [plated menus](https://food.allwomenstalk.com/best-plated-recipes/)
+- [reames beef and noodles](https://food.allwomenstalk.com/best-reames-noodle-recipes/)
+- [dinners dishes and desserts](https://desserts.allwomenstalk.com/dinners-dishes-and-desserts/)
 - [40 Best Southern Salads Recipes ...](https://eatial.com/best-southern-salads-recipes/)
 - [24 Best Fish Breakfast Recipes ...](https://eatial.com/best-fish-breakfast-recipes/)
 

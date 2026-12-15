@@ -1,9 +1,9 @@
 ---
 title: "7 Delicious Holiday Treats under 200 Calories ..."
-description: "Hot Chocolate with Skim Milk; Cake Pops; A Piece of Fudge; Gingerbread Men; A Handful of Chex Mix; More ..."
+description: "Hot Chocolate with Skim Milk; Cake Pops; A Piece of Fudge; Gingerbread Men; A Handful of Chex Mix"
 url: "https://diet.allwomenstalk.com/delicious-holiday-treats-under-200-calories/"
 category: "diet"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # 7 Delicious Holiday Treats under 200 Calories ...

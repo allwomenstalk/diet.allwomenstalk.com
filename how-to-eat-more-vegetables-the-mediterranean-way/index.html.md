@@ -1,9 +1,9 @@
 ---
 title: "How to Eat More Vegetables 🥕🥦 the Mediterranean Way ..."
-description: "Plant Protein; Darker Vegetables; Quality Fats; Whole Grains; Different Ratio; More ..."
+description: "Plant Protein; Darker Vegetables; Quality Fats; Whole Grains; Different Ratio"
 url: "https://diet.allwomenstalk.com/how-to-eat-more-vegetables-the-mediterranean-way/"
 category: "diet"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # How to Eat More Vegetables 🥕🥦 the Mediterranean Way ...

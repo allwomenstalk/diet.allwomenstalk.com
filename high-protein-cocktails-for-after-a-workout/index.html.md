@@ -1,9 +1,9 @@
 ---
 title: "7 High Protein Cocktails for after a Workout ..."
-description: "Berry Flaxseed Cocktail; Orange and Yoghurt Drink; Apple Cinnamon High Protein Cocktail; Pomegranate Berry Cocktail; Peanut Butter and Strawberry Cocktail; More ..."
+description: "Berry Flaxseed Cocktail; Orange and Yoghurt Drink; Apple Cinnamon High Protein Cocktail; Pomegranate Berry Cocktail; Peanut Butter and Strawberry Cocktail"
 url: "https://diet.allwomenstalk.com/high-protein-cocktails-for-after-a-workout/"
 category: "diet"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # 7 High Protein Cocktails for after a Workout ...
@@ -74,16 +74,16 @@ Top Image Source: [bestnudeceleb.com](https://goo.gl/ZSWZI9)
 
 ## Related Posts
 
-- [jamba smoothie mix](https://food.allwomenstalk.com/best-jamba-juice-smoothies-to-try/)
-- [malibu and mountain dew](https://food.allwomenstalk.com/beverage-inspired-cupcakes/)
-- [what to drink in winter to keep warm](https://food.allwomenstalk.com/fun-warm-drinks-to-make-this-winter/)
-- [antioxidants organic drinks](https://health.allwomenstalk.com/beverages-with-antioxidants-that-keep-you-looking-young/)
-- [most popular mix drinks](https://food.allwomenstalk.com/classic-cocktails-every-woman-should-know-how-to-make/)
-- [famous starbucks coffee](https://food.allwomenstalk.com/best-starbucks-drinks-to-enjoy/)
-- [cherry chocolate cake](https://food.allwomenstalk.com/boozy-cupcake-recipes/)
-- [matcha slim prix](https://food.allwomenstalk.com/creative-smoothie-recipes/)
 - [reese's martini recipe](https://food.allwomenstalk.com/delectable-drink-recipes-sure-to-satisfy-your-sweet-tooth/)
+- [famous starbucks coffee](https://food.allwomenstalk.com/best-starbucks-drinks-to-enjoy/)
+- [matcha slim prix](https://food.allwomenstalk.com/creative-smoothie-recipes/)
 - [steps to make hot chocolate](https://food.allwomenstalk.com/easy-steps-to-make-hot-chocolate/)
+- [what to drink in winter to keep warm](https://food.allwomenstalk.com/fun-warm-drinks-to-make-this-winter/)
+- [cherry chocolate cake](https://food.allwomenstalk.com/boozy-cupcake-recipes/)
+- [malibu and mountain dew](https://food.allwomenstalk.com/beverage-inspired-cupcakes/)
+- [most popular mix drinks](https://food.allwomenstalk.com/classic-cocktails-every-woman-should-know-how-to-make/)
+- [antioxidants organic drinks](https://health.allwomenstalk.com/beverages-with-antioxidants-that-keep-you-looking-young/)
+- [jamba smoothie mix](https://food.allwomenstalk.com/best-jamba-juice-smoothies-to-try/)
 - [7 Ways to Increase Protein Intake ...](https://diet.allwomenstalk.com/7-ways-to-increase-protein-intake/)
 - [7 Best Sources of Protein ...](https://health.allwomenstalk.com/7-best-sources-of-protein/)
 

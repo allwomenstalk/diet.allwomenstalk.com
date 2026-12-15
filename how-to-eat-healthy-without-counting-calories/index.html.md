@@ -1,9 +1,9 @@
 ---
 title: "How to Eat Healthy 🥗 without Counting Calories ..."
-description: "Ditch Sugar; Vegetables; Swap Sodas; Protein; Ignore Labels; More ..."
+description: "Ditch Sugar; Vegetables; Swap Sodas; Protein; Ignore Labels"
 url: "https://diet.allwomenstalk.com/how-to-eat-healthy-without-counting-calories/"
 category: "diet"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # How to Eat Healthy 🥗 without Counting Calories ...
