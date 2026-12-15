@@ -1,5 +1,5 @@
 ---
-title: "8 Benefits of a Gluten-Free 🥖 Diet ..."
+title: "8 Benefits of a Gluten-Free Diet ..."
 description: "Increased Energy Level; Relief from Many of the Symptoms of IBS; Weight Loss; Reduced Risk of Diabetes, Heart Disease and Some Cancers"
 url: "https://diet.allwomenstalk.com/benefits-of-a-gluten-free-diet/"
 category: "diet"

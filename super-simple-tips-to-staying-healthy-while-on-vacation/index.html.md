@@ -1,12 +1,12 @@
 ---
-title: "23 Super Simple Tips to Staying Healthy 🤒 While on Vacation ..."
+title: "23 Super Simple Tips to Staying Healthy While on Vacation ..."
 description: "Hydrate; Move as Much as You Can before You Board; Bring Your Own Food; Dress Comfortably; Get Moving"
 url: "https://diet.allwomenstalk.com/super-simple-tips-to-staying-healthy-while-on-vacation/"
 category: "diet"
 last_updated: "2026-12-15"
 ---
 
-# 23 Super Simple Tips to Staying Healthy 🤒 While on Vacation ...
+# 23 Super Simple Tips to Staying Healthy While on Vacation ...
 
 Tis the season to travel! I know many of us will have fun holidays coming up, whether that’s jet-setting on a plane or getting in the car for some adventures on the road. Travelling usually means less healthy options when it comes to eating and taking care of your body.
 

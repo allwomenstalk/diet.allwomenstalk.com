@@ -1,12 +1,12 @@
 ---
-title: "What is 🤔 the Whole30 Diet 🥗?"
+title: "What is the Whole30 Diet?"
 description: "What is It?; What Foods to Avoid?; What Can I Eat?; Concluding Thoughts"
 url: "https://diet.allwomenstalk.com/what-is-the-whole30-diet/"
 category: "diet"
 last_updated: "2026-12-15"
 ---
 
-# What is 🤔 the Whole30 Diet 🥗?
+# What is the Whole30 Diet?
 
 Are you asking **what is the Whole30 diet?**? Welcome to part three of the Nutritional Lifestyle series. (see parts 1 and II here [the Keto Diet](https://diet.allwomenstalk.com/is-keto-a-low-carb-diet) and [The Mediterranean Diet](https://diet.allwomenstalk.com/what-is-the-mediterranean-diet/)). The focus of this article is the Whole30 program. I first heard about this program while watching a Blogilates video and it is no joke, but worth the struggle. So, I’m going to give you the basic guidelines of this program and it might be something you are interested in practicing for your health. Here are your best answers for **what is the Whole30 diet?**
 

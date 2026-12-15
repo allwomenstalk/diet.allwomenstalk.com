@@ -1,12 +1,12 @@
 ---
-title: "My Experience Being a Vegan 🥗 ..."
+title: "My Experience Being a Vegan ..."
 description: "VEGAN, OH MY! “Would you like chicken or beef with your pasta” “No thanks, I’m vegan.” I'd like to share my experience of being a vegan . Now we all know what…"
 url: "https://diet.allwomenstalk.com/my-experience-of-being-a-vegan/"
 category: "diet"
 last_updated: "2026-12-15"
 ---
 
-# My Experience Being a Vegan 🥗 ...
+# My Experience Being a Vegan ...
 
 VEGAN, OH MY!
 “Would you like chicken or beef with your pasta” “No thanks, I’m vegan.” I'd like to share **my experience of being a vegan**.

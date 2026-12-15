@@ -1,12 +1,12 @@
 ---
-title: "Genius Ways to Get Children to Eat More Vegetables 🥦🥕 ..."
+title: "Genius Ways to Get Children to Eat More Vegetables ..."
 description: "Take It Slow; Get Clever with Burgers; Use Your Imagination; Hide Them or do Something Different; Look at What the Whole Family Eats"
 url: "https://diet.allwomenstalk.com/genius-ways-to-get-children-to-eat-more-vegetables/"
 category: "diet"
 last_updated: "2026-12-15"
 ---
 
-# Genius Ways to Get Children to Eat More Vegetables 🥦🥕 ...
+# Genius Ways to Get Children to Eat More Vegetables ...
 
 Children in general find any sort of vegetable one of the most unappealing types of food that is ever served up on their plates and it is a parents’ nightmare to try and get them interested in anything which is remotely green in colour. On the other hand they do love hot dogs and burgers with lots of chips and baked beans, which is really the sort of food you want them to stop eating. You want them to have a healthier all round diet with more [more vegetables](https://www.healthline.com/nutrition/17-ways-to-eat-more-veggies) so that they will feel fitter and certainly have more energy to do things other than sit at their computers or game consoles all day long. Low fat and low calorie foods doesn’t have to mean low flavour. Here are some **ways to get children to eat more vegetables**.
 

@@ -1,12 +1,12 @@
 ---
-title: "5 Super Simple Tips for Eating Healthier 🥕🥦 ..."
+title: "5 Super Simple Tips for Eating Healthier ..."
 description: "Cut out Soft Drinks; Cut out Fast Food; Meal Prep; Keep Your Body on a Routine; Pay Attention to What You're Eating"
 url: "https://diet.allwomenstalk.com/simple-tips-for-healthier-eating/"
 category: "diet"
 last_updated: "2026-12-15"
 ---
 
-# 5 Super Simple Tips for Eating Healthier 🥕🥦 ...
+# 5 Super Simple Tips for Eating Healthier ...
 
 I think we could all use some **simple tips for healthier eating**. Do you have a busy lifestyle? Do you want to eat healthier, but you don't have a lot of time to put into it? No worries! There are easy ways to eat healthier without spending a bunch of time or shelling out major bucks! Here are the best **simple tips for healthier eating**.
 

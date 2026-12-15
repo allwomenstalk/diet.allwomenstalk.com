@@ -1,12 +1,12 @@
 ---
-title: "7 Healthy Dessert Ideas for Thanksgiving🦃 ..."
+title: "7 Healthy Dessert Ideas for Thanksgiving ..."
 description: "Pumpkin Pie ‘Pudding’; Homemade Cranberry Sauce with Low-Fat Ice Cream; Baked Apples with Cinnamon and Raisins"
 url: "https://diet.allwomenstalk.com/healthy-dessert-ideas-for-thanksgiving/"
 category: "diet"
 last_updated: "2026-12-15"
 ---
 
-# 7 Healthy Dessert Ideas for Thanksgiving🦃 ...
+# 7 Healthy Dessert Ideas for Thanksgiving ...
 
 Just because it’s the holidays, doesn’t mean you can’t find some healthy dessert ideas for Thanksgiving. Like most people, chances are you’ve overindulged this holiday season. But what if I told you there was a way to enjoy dessert on Thanksgiving that was actually relatively healthy compared to high-fat counterparts? Check out these seven simple healthy dessert ideas for Thanksgiving. No matter how much you ate this year, you’ll definitely have room for these desserts!
 

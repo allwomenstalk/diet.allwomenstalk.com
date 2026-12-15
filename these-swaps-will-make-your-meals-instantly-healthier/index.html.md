@@ -1,12 +1,12 @@
 ---
-title: "Swaps to Try if You Instantly ⏱ Want Healthier Meals ..."
+title: "Swaps to Try if You Instantly Want Healthier Meals ..."
 description: "Use Olive Oil Instead of Butter; Whole Grains Are Better than Refined; Flavor with Herbs and Spices; Use Low-Fat Dairy; Eat Salmon Instead of Red Meat"
 url: "https://diet.allwomenstalk.com/these-swaps-will-make-your-meals-instantly-healthier/"
 category: "diet"
 last_updated: "2026-12-15"
 ---
 
-# Swaps to Try if You Instantly ⏱ Want Healthier Meals ...
+# Swaps to Try if You Instantly Want Healthier Meals ...
 
 We all want to eat healthier, but that doesn’t mean it’s always easy to do so. Whether it’s a matter of willpower, time or ability, there are some easy things you can do at mealtime that will make what you eat so much better for you without much extra effort. With time, you may begin to notice that you feel better. So start making these swaps today and you’ll be healthier, little by little, in no time.
 

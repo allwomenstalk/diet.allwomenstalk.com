@@ -1,5 +1,5 @@
 ---
-title: "7 Sodium-Heavy Foods 🥓 to Stop Eating for Girls Who Want to Lose Weight ..."
+title: "7 Sodium-Heavy Foods to Stop Eating for Girls Who Want to Lose Weight ..."
 description: "Canned Soup is Really Bad; Stay Away from Processed Meats; Condiments Could do You in; You Should Never Eat Frozen Dinners"
 url: "https://diet.allwomenstalk.com/stop-eating-these-things-if-you-want-to-cut-down-on-salt/"
 category: "diet"

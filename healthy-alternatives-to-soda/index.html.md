@@ -1,12 +1,12 @@
 ---
-title: "3 Healthy Alternatives to Soda 🥤 ..."
+title: "3 Healthy Alternatives to Soda ..."
 description: "Sparkling Water with Lemon; Kombucha; Steaze Iced Green Tea"
 url: "https://diet.allwomenstalk.com/healthy-alternatives-to-soda/"
 category: "diet"
 last_updated: "2026-12-15"
 ---
 
-# 3 Healthy Alternatives to Soda 🥤 ...
+# 3 Healthy Alternatives to Soda ...
 
 There are alternatives to soda! You can quit now for better health!
 

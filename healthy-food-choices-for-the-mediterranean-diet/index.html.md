@@ -1,12 +1,12 @@
 ---
-title: "Healthy Food Choices 🥗 for the Mediterranean Diet ..."
+title: "Healthy Food Choices for the Mediterranean Diet ..."
 description: "Duration; Variety; Activity"
 url: "https://diet.allwomenstalk.com/healthy-food-choices-for-the-mediterranean-diet/"
 category: "diet"
 last_updated: "2026-12-15"
 ---
 
-# Healthy Food Choices 🥗 for the Mediterranean Diet ...
+# Healthy Food Choices for the Mediterranean Diet ...
 
 The tips from this video are from a dietitian knowledgable of the diet of our friends from the Mediterranean.
 

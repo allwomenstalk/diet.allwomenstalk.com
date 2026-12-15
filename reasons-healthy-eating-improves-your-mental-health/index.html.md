@@ -1,12 +1,12 @@
 ---
-title: "Awesome Reasons Healthy Eating 🥗 Improves Your Mental Health ..."
+title: "Awesome Reasons Healthy Eating Improves Your Mental Health ..."
 description: "Mood Boosting; Antioxidants; Stops Grumpiness; Better Sleep; No More Stress Eating"
 url: "https://diet.allwomenstalk.com/reasons-healthy-eating-improves-your-mental-health/"
 category: "diet"
 last_updated: "2026-12-15"
 ---
 
-# Awesome Reasons Healthy Eating 🥗 Improves Your Mental Health ...
+# Awesome Reasons Healthy Eating Improves Your Mental Health ...
 
 Are you looking for **reasons healthy eating improves your mental health?**
 

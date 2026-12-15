@@ -1,12 +1,12 @@
 ---
-title: "Bad Signs You're Eating Too Many Carbs 🥨 ..."
+title: "Bad Signs You're Eating Too Many Carbs ..."
 description: "You’re Feeling Sluggish; Mood Swings; Sugar Craving; Hunger Pangs; Not Losing Weight"
 url: "https://diet.allwomenstalk.com/signs-youre-eating-too-many-carbs/"
 category: "diet"
 last_updated: "2026-12-15"
 ---
 
-# Bad Signs You're Eating Too Many Carbs 🥨 ...
+# Bad Signs You're Eating Too Many Carbs ...
 
 There are some **signs you're eating too many carbs**. Did you know that health experts recommend that a person who is eating normally and healthily, but not following any specific diet, should be getting between 45 and 65 percent of their daily calories via various carbohydrates? The tricky part about this is that when they say carbohydrates, things like pasta, doughnuts and lots of potato chips aren’t necessarily what they have in mind! The world of carbs can be a confusing path for somebody who isn’t nutritionally savvy, but to make it a little easier for you to understand, here are some sure-fire **signs you're eating too many carbs**.
 
