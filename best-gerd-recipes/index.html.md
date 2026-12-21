@@ -3,7 +3,7 @@ title: "34 Best Gerd Recipes ..."
 description: "Heartburn-Friendly Chicken Pot Pie; Heartburn-Friendly Chicken Noodle Soup; Heartburn-Friendly Tomato Sauce-Free Lasagna"
 url: "https://diet.allwomenstalk.com/best-gerd-recipes/"
 category: "diet"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 34 Best Gerd Recipes ...
@@ -288,16 +288,16 @@ This is one of my go-to fast and easy recipes. I love it because I usually have 
 
 ## Related Posts
 
-- [healthy shaved steak recipes](https://food.allwomenstalk.com/best-recipes-with-shaved-steak/)
 - [single serve baked mac and cheese](https://food.allwomenstalk.com/best-mini-cocotte-recipes/)
-- [reames beef and noodles](https://food.allwomenstalk.com/best-reames-noodle-recipes/)
-- [healthy noodle costco](https://allwomenstalk.com/healthy-noodle-costco-recipes/)
-- [best asian fish recipes](https://food.allwomenstalk.com/best-asian-fish-recipes/)
 - [dessert](https://eatial.com/best-ellie-krieger-recipes/)
-- [plated menus](https://food.allwomenstalk.com/best-plated-recipes/)
-- [Wine & Food Festival at Home ...](https://allwomenstalk.com/wine-food-festival-at-home/)
-- [dinners dishes and desserts](https://desserts.allwomenstalk.com/dinners-dishes-and-desserts/)
+- [healthy noodle costco](https://allwomenstalk.com/healthy-noodle-costco-recipes/)
 - [ground sirloin recipes](https://food.allwomenstalk.com/best-ground-sirloin-recipes/)
+- [plated menus](https://food.allwomenstalk.com/best-plated-recipes/)
+- [reames beef and noodles](https://food.allwomenstalk.com/best-reames-noodle-recipes/)
+- [dinners dishes and desserts](https://desserts.allwomenstalk.com/dinners-dishes-and-desserts/)
+- [best asian fish recipes](https://food.allwomenstalk.com/best-asian-fish-recipes/)
+- [healthy shaved steak recipes](https://food.allwomenstalk.com/best-recipes-with-shaved-steak/)
+- [Wine & Food Festival at Home ...](https://allwomenstalk.com/wine-food-festival-at-home/)
 - [40 Best Southern Salads Recipes ...](https://eatial.com/best-southern-salads-recipes/)
 - [24 Best Fish Breakfast Recipes ...](https://eatial.com/best-fish-breakfast-recipes/)
 

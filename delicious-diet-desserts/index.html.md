@@ -3,7 +3,7 @@ title: "7 Delicious Diet Desserts ..."
 description: "Vegan Banana Peanut Butter Ice Cream; Honey Baked Pears; Indoor S’mores; Lemon Cake; Diet Coke Brownies"
 url: "https://diet.allwomenstalk.com/delicious-diet-desserts/"
 category: "diet"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Delicious Diet Desserts ...
