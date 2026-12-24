@@ -1,12 +1,12 @@
 ---
-title: "Top 9 Health Foods of 2012 ..."
-description: "Parsley; Chia Seeds; Raw Cacao; Dark Chocolate; Avocados"
+title: "Top 9 Health Foods of 2012"
+description: "Health Foods are a great way to start off the new year! If your New Years resolution is to lose weight and to get healthy, I have just the ticket for you!"
 url: "https://diet.allwomenstalk.com/top-health-foods-of/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# Top 9 Health Foods of 2012 ...
+# Top 9 Health Foods of 2012
 
 **Health Foods** are a great way to start off the new year! If your New Years resolution is to lose weight and to get healthy, I have just the ticket for you! Below, I've got the top 9 **health foods** that will help you jump start your new lifestyle and will get down to your goal weight. Some of these **health foods** may even be foods that you're eating right now!
 
@@ -48,22 +48,20 @@ First off, I had no idea what Cruciferous veggies were – until I did my resear
 
 Finding the right **health foods** to change up your lifestyle this year is easy, if you know what you're looking for. These are all **health foods** that I'm going to try to incorporate into my diet this year, what about you? Are there any veggies or fruits that stick out that you like?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/21249170)
-
 ## Related Posts
 
-- [9 Absolutely Mouthwatering Mood Foods to Drive Awa...](https://food.allwomenstalk.com/absolutely-mouthwatering-mood-foods-to-drive-away-those-blues/)
-- [things that go together like peanut butter and jel...](https://cooking.allwomenstalk.com/7-foods-that-you-didnt-realize-go-together/)
-- [7 Foods I Didn't Think I'd like but do ...](https://cooking.allwomenstalk.com/7-foods-i-didnt-think-id-like-but-do/)
-- [yummy frozen food](https://food.allwomenstalk.com/amazingly-yummy-and-healthy-frozen-foods/)
+- [9 Absolutely Mouthwatering Mood Foods to Drive Away Those Blues](https://food.allwomenstalk.com/absolutely-mouthwatering-mood-foods-to-drive-away-those-blues/)
+- [things that go together like peanut butter and jelly](https://cooking.allwomenstalk.com/7-foods-that-you-didnt-realize-go-together/)
+- [12 Iconic Foods](https://cooking.allwomenstalk.com/12-iconic-foods/)
 - [healthy fast food dinner choices](https://diet.allwomenstalk.com/healthy-fast-foods-to-opt-for/)
-- [12 Iconic Foods ...](https://cooking.allwomenstalk.com/12-iconic-foods/)
-- [7 Healthy Salads to Eat Daily ...](https://diet.allwomenstalk.com/healthy-salads-to-eat-daily/)
+- [7 Foods I Didn't Think I'd like but do](https://cooking.allwomenstalk.com/7-foods-i-didnt-think-id-like-but-do/)
+- [7 Healthy Snacks to Have before Dinner](https://diet.allwomenstalk.com/healthy-snacks-to-have-before-dinner/)
+- [yummy frozen food](https://food.allwomenstalk.com/amazingly-yummy-and-healthy-frozen-foods/)
 - [lightest cheese](https://food.allwomenstalk.com/unbelievably-light-and-scrumptiously-healthy-types-of-cheese/)
-- [7 Healthy Snacks to Have before Dinner ...](https://diet.allwomenstalk.com/healthy-snacks-to-have-before-dinner/)
-- [20 Healthiest Diet Foods for You ...](https://eatial.com/healthiest-diet-foods-for-you/)
-- [7 Most Popular "Smart" Foods ...](https://health.allwomenstalk.com/7-most-popular-smart-foods/)
-- [10 Amazingly Healthy Foods to Eat ...](https://health.allwomenstalk.com/amazingly-healthy-foods-to-eat/)
+- [7 Healthy Salads to Eat Daily](https://diet.allwomenstalk.com/healthy-salads-to-eat-daily/)
+- [20 Healthiest Diet Foods for You](https://eatial.com/healthiest-diet-foods-for-you/)
+- [7 Most Popular "Smart" Foods](https://health.allwomenstalk.com/7-most-popular-smart-foods/)
+- [10 Amazingly Healthy Foods to Eat](https://health.allwomenstalk.com/amazingly-healthy-foods-to-eat/)
 
 ## Site Information
 
