@@ -1,12 +1,12 @@
 ---
-title: "You Will Not Believe What Trans Fats Are Doing to Your Body ..."
-description: "Running the Risk of Heart Attack; Increased Risk of Depression; Losing Your Memory and Ability to Learn"
+title: "You Will Not Believe What Trans Fats Are Doing to Your Body"
+description: "In June 2015, the US Government, via the FDA, announced a nationwide ban on trans fats."
 url: "https://diet.allwomenstalk.com/you-will-not-believe-what-trans-fats-are-doing-to-your-body/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# You Will Not Believe What Trans Fats Are Doing to Your Body ...
+# You Will Not Believe What Trans Fats Are Doing to Your Body
 
 In June 2015, the US Government, via the FDA, announced a nationwide ban on trans fats.
 
@@ -48,18 +48,18 @@ Thanks for the information in this article goes to:
 
 ## Related Posts
 
-- [Nobody Tells You These 7 Things about Weight Loss ...](https://weightloss.allwomenstalk.com/nobody-tells-you-these-things-about-weight-loss/)
-- [Shocking! This is Why We Weigh More than People 50...](https://health.allwomenstalk.com/why-do-people-weigh-more-now-than-years-ago/)
-- [7 Hidden Reasons Keeping You from Losing Weight fo...](https://weightloss.allwomenstalk.com/sneaky-reasons-you-arent-losing-weight/)
+- [Nobody Tells You These 7 Things about Weight Loss](https://weightloss.allwomenstalk.com/nobody-tells-you-these-things-about-weight-loss/)
 - [Why Are You Always so Hungry?](https://diet.allwomenstalk.com/why-are-you-always-so-hungry/)
-- [Hard-Hitting Reasons for Giving up Soda for Girls ...](https://health.allwomenstalk.com/and-this-is-why-they-gave-up-diet-soda/)
-- [This is Why That Fretted Scale is Showing More tha...](https://weightloss.allwomenstalk.com/did-you-know-that-this-affects-the-number-on-the-scale/)
-- [7 Major Reasons Your Smoothies Aren't Working 🤔 ....](https://weightloss.allwomenstalk.com/why-your-smoothies-arent-helping-you-lose-weight/)
+- [This is Why That Fretted Scale is Showing More than You Actually Weigh](https://weightloss.allwomenstalk.com/did-you-know-that-this-affects-the-number-on-the-scale/)
+- [Hard-Hitting Reasons for Giving up Soda for Girls Who Aren't Convinced Yet](https://health.allwomenstalk.com/and-this-is-why-they-gave-up-diet-soda/)
 - [Don't Lose Weight if These Apply to You 🤔!](https://weightloss.allwomenstalk.com/you-do-not-need-to-lose-weight-if-these-are-true-for-you/)
-- [How to Tell if Your Diet is Too Harsh for Your Bod...](https://diet.allwomenstalk.com/is-your-diet-too-harsh-heres-how-to-tell/)
+- [7 Major Reasons Your Smoothies Aren't Working 🤔](https://weightloss.allwomenstalk.com/why-your-smoothies-arent-helping-you-lose-weight/)
+- [Shocking! This is Why We Weigh More than People 50 Years Ago](https://health.allwomenstalk.com/why-do-people-weigh-more-now-than-years-ago/)
 - [hand diet](https://weightloss.allwomenstalk.com/what-should-you-know-about-the-hand-diet/)
-- [10 Fast Foods That Won't Ruin Your Diet ...](https://allwomenstalk.com/10-fast-foods-that-wont-ruin-your-diet/)
-- [8 Healthy Foods That Actually Aren't That Good for...](https://allwomenstalk.com/8-healthy-foods-that-actually-arent-that-good-for-you/)
+- [7 Hidden Reasons Keeping You from Losing Weight for Girls Who Can't Figure It out](https://weightloss.allwomenstalk.com/sneaky-reasons-you-arent-losing-weight/)
+- [How to Tell if Your Diet is Too Harsh for Your Body](https://diet.allwomenstalk.com/is-your-diet-too-harsh-heres-how-to-tell/)
+- [10 Fast Foods That Won't Ruin Your Diet](https://allwomenstalk.com/10-fast-foods-that-wont-ruin-your-diet/)
+- [8 Healthy Foods That Actually Aren't That Good for You](https://allwomenstalk.com/8-healthy-foods-that-actually-arent-that-good-for-you/)
 
 ## Site Information
 

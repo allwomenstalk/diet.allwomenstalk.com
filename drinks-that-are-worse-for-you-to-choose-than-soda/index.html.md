@@ -1,12 +1,12 @@
 ---
-title: "Drinks That Are Worse for You to Choose than Soda ..."
-description: "Sweet Tea 🌞; Margaritas 🍸; Hot Chocolate ☕; Smoothies 🍹; Frappucinos 🍵"
+title: "Drinks That Are Worse for You to Choose than Soda"
+description: "You know by now that soda isn't a healthy choice when you need something to drink."
 url: "https://diet.allwomenstalk.com/drinks-that-are-worse-for-you-to-choose-than-soda/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2023-10-05"
 ---
 
-# Drinks That Are Worse for You to Choose than Soda ...
+# Drinks That Are Worse for You to Choose than Soda
 
 You know by now that soda isn't a healthy choice when you need something to drink. The regular kind is loaded with sugar and calories, but the diet variety contains scary alternative sweeteners. Plus it's not good for your teeth or bones. It's better to reach for something else when you get thirsty, but you might be surprised to find that some other drinks are just as bad, or even worse.
 
@@ -43,18 +43,18 @@ Are you surprised? Ready to make the switch to water now?
 
 ## Related Posts
 
-- [mac yoghurt eyeshadow](https://food.allwomenstalk.com/taste-bud-tantalizing-smoothie-recipes-using-greek-yogurt/)
+- [thanksgiving mocktail recipes](https://food.allwomenstalk.com/yummy-thanksgiving-cocktails-and-mocktails-to-make-your-family-day-bearable/)
+- [starbucks christmas treats](https://food.allwomenstalk.com/best-starbucks-christmas-drinks-to-get/)
 - [jungle junction smoothies](https://food.allwomenstalk.com/quick-and-easy-hacks-to-making-a-delicious-smoothie/)
 - [unicorn frappuccino taste](https://food.allwomenstalk.com/check-out-the-new-starbucks-unicorn-frappuccino-for-the-answer-to-your-dreams/)
-- [famous christmas cocktails](https://food.allwomenstalk.com/best-christmas-cocktails-everyones-gonna-love/)
-- [antioxidant smoothie](https://food.allwomenstalk.com/delicious-berry-smoothies-for-girls-wanting-an-antioxidant-boost/)
-- [starbucks christmas treats](https://food.allwomenstalk.com/best-starbucks-christmas-drinks-to-get/)
-- [how to order unicorn frappuccino](https://food.allwomenstalk.com/a-delicious-unicorn-frappuccino-hack-you-never-knew-you-needed-in-life/)
 - [twix starbucks secret menu](https://food.allwomenstalk.com/unlock-starbucks-secret-menu-for-girls-who-love-their-frapps/)
-- [thanksgiving mocktail recipes](https://food.allwomenstalk.com/yummy-thanksgiving-cocktails-and-mocktails-to-make-your-family-day-bearable/)
+- [antioxidant smoothie](https://food.allwomenstalk.com/delicious-berry-smoothies-for-girls-wanting-an-antioxidant-boost/)
 - [shira bocar](https://food.allwomenstalk.com/delicious-and-nutritious-homemade-juice-recipes-for-the-health-conscious/)
-- [7 Drinks That do Not Substitute for Water ...](https://weightloss.allwomenstalk.com/7-drinks-that-do-not-substitute-for-water/)
-- [10 Top Beverages to Help You Keep a Healthy Heart ...](https://food.allwomenstalk.com/top-beverages-to-help-you-keep-a-healthy-heart/)
+- [mac yoghurt eyeshadow](https://food.allwomenstalk.com/taste-bud-tantalizing-smoothie-recipes-using-greek-yogurt/)
+- [how to order unicorn frappuccino](https://food.allwomenstalk.com/a-delicious-unicorn-frappuccino-hack-you-never-knew-you-needed-in-life/)
+- [famous christmas cocktails](https://food.allwomenstalk.com/best-christmas-cocktails-everyones-gonna-love/)
+- [7 Drinks That do Not Substitute for Water](https://weightloss.allwomenstalk.com/7-drinks-that-do-not-substitute-for-water/)
+- [10 Top Beverages to Help You Keep a Healthy Heart](https://food.allwomenstalk.com/top-beverages-to-help-you-keep-a-healthy-heart/)
 
 ## Site Information
 

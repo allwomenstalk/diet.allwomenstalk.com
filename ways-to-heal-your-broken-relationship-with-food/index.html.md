@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Heal Your Broken Relationship with Food ..."
-description: "Look at Your past; Clear the Clutter; Forgive Yourself; Take a Walk; Cook for Yourself"
+title: "7 Ways to Heal Your Broken Relationship with Food"
+description: "Healing your broken relationship with food can seem as challenging as finding a needle in a haystack, especially when you’ve tried everything from kale…"
 url: "https://diet.allwomenstalk.com/ways-to-heal-your-broken-relationship-with-food/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2024-06-18"
 ---
 
-# 7 Ways to Heal Your Broken Relationship with Food ...
+# 7 Ways to Heal Your Broken Relationship with Food
 
 **Healing your broken relationship with food** can seem as challenging as finding a needle in a haystack, especially when you’ve tried everything from kale smoothies to avoiding gluten like it’s an ex from high school. We’ve all been there-eating a whole pizza while binging Netflix and feeling like you’ve committed some kind of culinary crime afterward. Sound familiar? Well, it's 2024 and you’re not alone in this food saga. Let’s dive into how to mend this complicated relationship and enjoy what you eat without the guilt trip.
 
@@ -56,16 +56,16 @@ I hope you know that I understand these tips probably seem pretty tough. I also 
 
 - [how does your family affect your diet?](https://diet.allwomenstalk.com/ways-your-family-affects-your-dieting-habits/)
 - [excuses for skipping](https://health.allwomenstalk.com/excuses-for-skipping-breakfast-and-how-to-overcome-that/)
-- [recover me yoga](https://health.allwomenstalk.com/ways-yoga-can-help-you-recover-from-your-eating-disorder/)
 - [italian songs about food](https://food.allwomenstalk.com/ways-to-make-italian-food-healthier/)
 - [best way to get your greens](https://food.allwomenstalk.com/ways-to-get-more-greens-in-your-diet/)
-- [froyo vs yogurt](https://food.allwomenstalk.com/ways-to-make-frozen-yogurt-healthier/)
 - [is olive oil bad for ibs](https://food.allwomenstalk.com/cooking-tips-for-minimizing-ibs-symptoms/)
 - [what to do when overeat](https://weightloss.allwomenstalk.com/things-to-do-after-you-overeat/)
-- [overeating when drunk](https://health.allwomenstalk.com/ways-to-prevent-overeating-when-drinking-alcohol/)
 - [how to eat beetroot](https://food.allwomenstalk.com/ways-to-add-beets-into-your-diet/)
-- [7 Ways to Repair Your Relationship with Food ...](https://diet.allwomenstalk.com/ways-to-repair-your-relationship-with-food/)
-- [10 Ways to Beat Dysfunctional Eating Habits ...](https://diet.allwomenstalk.com/ways-to-beat-dysfunctional-eating-habits/)
+- [froyo vs yogurt](https://food.allwomenstalk.com/ways-to-make-frozen-yogurt-healthier/)
+- [overeating when drunk](https://health.allwomenstalk.com/ways-to-prevent-overeating-when-drinking-alcohol/)
+- [recover me yoga](https://health.allwomenstalk.com/ways-yoga-can-help-you-recover-from-your-eating-disorder/)
+- [7 Ways to Repair Your Relationship with Food](https://diet.allwomenstalk.com/ways-to-repair-your-relationship-with-food/)
+- [10 Ways to Beat Dysfunctional Eating Habits](https://diet.allwomenstalk.com/ways-to-beat-dysfunctional-eating-habits/)
 
 ## Site Information
 

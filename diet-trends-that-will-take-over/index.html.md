@@ -1,12 +1,12 @@
 ---
-title: "7 Diet Trends That Will Take over 2015 ..."
-description: "Raw Food Only; 5:2; Vikings Rule; Five Bites; The Werewolf Diet"
+title: "7 Diet Trends That Will Take over 2015"
+description: "2015’s biggest diet trends are here!"
 url: "https://diet.allwomenstalk.com/diet-trends-that-will-take-over/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Diet Trends That Will Take over 2015 ...
+# 7 Diet Trends That Will Take over 2015
 
 2015’s biggest diet trends are here! Last year we were gripped by cupcakes, cabbage soup and juicing, and there was a strange nostalgia for the Paleolithic era, too. So what does this year have in store? Some of the biggest food companies have been assessing what they think the biggest diet trends of the year will be, and here are the top runners. Will you be trying any of them?
 
@@ -42,18 +42,18 @@ Have you heard of any fad diets that you think will be big this year? Whether it
 
 ## Related Posts
 
-- [7 Colors We're Dying to See on the Red Carpet This...](https://fashion.allwomenstalk.com/colors-were-dying-to-see-on-the-red-carpet-this-season/)
-- [Old Trends That Are Well on Their Way Back ...](https://fashion.allwomenstalk.com/old-trends-that-are-well-on-their-way-back/)
-- [Here Are the Must-Have Florals for Spring 2015 ...](https://fashion.allwomenstalk.com/here-are-the-must-have-florals-for-spring/)
-- [Wait Till You See These Instagram Inspired Fashion...](https://fashion.allwomenstalk.com/wait-till-you-see-these-instagram-inspired-fashion-tips-for-spring/)
-- [7 Trends to Skip This Winter ...](https://fashion.allwomenstalk.com/trends-to-skip-this-winter/)
-- [7 Street Style Spring Trends to Embrace This Year ...](https://streetstyle.allwomenstalk.com/street-style-spring-trends-to-embrace-this-year/)
-- [7 Old Trends That Are New Again ...](https://fashion.allwomenstalk.com/old-trends-that-are-new-again/)
-- [These Will Be the Hottest Fashion Trends for Sprin...](https://fashion.allwomenstalk.com/these-will-be-the-hottest-fashion-trends-for-spring/)
-- [Hottest Instagram Looks to Steal for This Spring ....](https://fashion.allwomenstalk.com/hottest-instagram-looks-to-steal-for-this-spring/)
-- [7 Spring Trends That Men Hate (but You Should Rock...](https://fashion.allwomenstalk.com/spring-trends-that-men-hate-but-you-should-rock-anyway/)
-- [7 Must- do Trends for 2012 ...](https://fashion.allwomenstalk.com/must-do-trends-for/)
-- [7 Food Trends That Will Feature Big in 2012 ...](https://food.allwomenstalk.com/food-trends-that-will-feature-big-in/)
+- [These Will Be the Hottest Fashion Trends for Spring 2015](https://fashion.allwomenstalk.com/these-will-be-the-hottest-fashion-trends-for-spring/)
+- [7 Trends to Skip This Winter](https://fashion.allwomenstalk.com/trends-to-skip-this-winter/)
+- [7 Old Trends That Are New Again](https://fashion.allwomenstalk.com/old-trends-that-are-new-again/)
+- [7 Colors We're Dying to See on the Red Carpet This Season](https://fashion.allwomenstalk.com/colors-were-dying-to-see-on-the-red-carpet-this-season/)
+- [Here Are the Must-Have Florals for Spring 2015](https://fashion.allwomenstalk.com/here-are-the-must-have-florals-for-spring/)
+- [7 Street Style Spring Trends to Embrace This Year](https://streetstyle.allwomenstalk.com/street-style-spring-trends-to-embrace-this-year/)
+- [Hottest Instagram Looks to Steal for This Spring](https://fashion.allwomenstalk.com/hottest-instagram-looks-to-steal-for-this-spring/)
+- [Wait Till You See These Instagram Inspired Fashion Tips for Spring](https://fashion.allwomenstalk.com/wait-till-you-see-these-instagram-inspired-fashion-tips-for-spring/)
+- [7 Spring Trends That Men Hate (but You Should Rock Anyway)](https://fashion.allwomenstalk.com/spring-trends-that-men-hate-but-you-should-rock-anyway/)
+- [Old Trends That Are Well on Their Way Back](https://fashion.allwomenstalk.com/old-trends-that-are-well-on-their-way-back/)
+- [7 Must- do Trends for 2012](https://fashion.allwomenstalk.com/must-do-trends-for/)
+- [7 Food Trends That Will Feature Big in 2012](https://food.allwomenstalk.com/food-trends-that-will-feature-big-in/)
 
 ## Site Information
 

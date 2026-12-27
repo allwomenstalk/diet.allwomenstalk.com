@@ -1,12 +1,12 @@
 ---
-title: "7 Harmful Effects of Yoyo Dieting ..."
-description: "Excess Weight Gain; Unhealthy Cycle; Possible Eating Disorder; Emotional Havoc; Possible Health Problems"
+title: "7 Harmful Effects of Yoyo Dieting"
+description: "The effects of yoyo dieting can wreak havoc on more than just a person’s body. Your emotional health as well as those around you can be affected too!"
 url: "https://diet.allwomenstalk.com/harmful-effects-of-yoyo-dieting/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Harmful Effects of Yoyo Dieting ...
+# 7 Harmful Effects of Yoyo Dieting
 
 The effects of yoyo dieting can wreak havoc on more than just a person’s body. Your emotional health as well as those around you can be affected too! Yoyo dieting seems to be the easy answer for losing weight. Eat strict for a few weeks, lose 10 pounds, look great, then go back to eating what you want. However, this isn’t the answer to losing the weight AND staying healthy! Please read on to learn a few harmful effects of yoyo dieting and reasons why you should steer clear of it!
 
@@ -42,18 +42,18 @@ Yoyo dieting can be a tough cycle to break. If you find yourself bouncing back a
 
 ## Related Posts
 
-- [is mcdonald's food unhealthy](https://food.allwomenstalk.com/reasons-to-avoid-fast-food-like-its-the-plague/)
-- [what causes hunger pangs](https://health.allwomenstalk.com/shocking-reasons-for-your-hunger-pangs/)
-- [how to cook oats](https://diet.allwomenstalk.com/weight-loss-opportunities-in-your-diet-you-might-be-missing-out-on/)
-- [beliefs about food](https://food.allwomenstalk.com/eating-beliefs-we-grew-up-learning-wrong/)
-- [can you live off of honey](https://diet.allwomenstalk.com/reasons-the-paleo-diet-doesnt-work-for-everyone/)
-- [how to stop binge eating at night](https://health.allwomenstalk.com/reasons-you-crave-nut-butter-and-cant-stop-binging-on-it/)
-- [signs of bad diet](https://diet.allwomenstalk.com/signs-your-diet-is-unhealthy-and-might-be-too-extreme/)
 - [just eat healthy](https://diet.allwomenstalk.com/reasons-to-ditch-your-diet-and-just-eat-healthy/)
-- [what kind of toast for brat diet](https://diet.allwomenstalk.com/benefits-of-the-brat-diet-for-belly-woes/)
+- [beliefs about food](https://food.allwomenstalk.com/eating-beliefs-we-grew-up-learning-wrong/)
+- [how to cook oats](https://diet.allwomenstalk.com/weight-loss-opportunities-in-your-diet-you-might-be-missing-out-on/)
+- [what causes hunger pangs](https://health.allwomenstalk.com/shocking-reasons-for-your-hunger-pangs/)
+- [signs of bad diet](https://diet.allwomenstalk.com/signs-your-diet-is-unhealthy-and-might-be-too-extreme/)
 - [diet makeover](https://diet.allwomenstalk.com/signs-your-diet-desperately-needs-a-makeover/)
-- [7 Potentially Harmful Weight Loss Methods ...](https://weightloss.allwomenstalk.com/7-potentially-harmful-weight-loss-methods/)
-- [7 Reasons Not to Diet ...](https://diet.allwomenstalk.com/7-reasons-not-to-diet/)
+- [how to stop binge eating at night](https://health.allwomenstalk.com/reasons-you-crave-nut-butter-and-cant-stop-binging-on-it/)
+- [is mcdonald's food unhealthy](https://food.allwomenstalk.com/reasons-to-avoid-fast-food-like-its-the-plague/)
+- [what kind of toast for brat diet](https://diet.allwomenstalk.com/benefits-of-the-brat-diet-for-belly-woes/)
+- [can you live off of honey](https://diet.allwomenstalk.com/reasons-the-paleo-diet-doesnt-work-for-everyone/)
+- [7 Potentially Harmful Weight Loss Methods](https://weightloss.allwomenstalk.com/7-potentially-harmful-weight-loss-methods/)
+- [7 Reasons Not to Diet](https://diet.allwomenstalk.com/7-reasons-not-to-diet/)
 
 ## Site Information
 

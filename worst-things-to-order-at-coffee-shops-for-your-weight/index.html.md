@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Things to Order at Coffee Shops for Your Weight ..."
-description: "The Mocha Frappe; Bran Muffins; Yogurt Parfaits; Bagels and Cream Cheese; Holiday Drinks"
+title: "7 Worst Things to Order at Coffee Shops for Your Weight"
+description: "I adore visiting coffee shops, as I’m sure you do, but I’m also sure I avoid the worst things to order at coffee shops so I don’t get myself in trouble!"
 url: "https://diet.allwomenstalk.com/worst-things-to-order-at-coffee-shops-for-your-weight/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2023-04-24"
 ---
 
-# 7 Worst Things to Order at Coffee Shops for Your Weight ...
+# 7 Worst Things to Order at Coffee Shops for Your Weight
 
 I adore visiting coffee shops, as I’m sure you do, but I’m also sure I avoid the worst things to order at coffee shops so I don’t get myself in trouble! Many coffee shop drinks contain well over 500 calories, even if you don’t order the largest size available. Fun toppings like syrup, whipped cream, or sauces also increase the calorie count. Don’t fall prey to racking up a day’s worth of calories by choosing the worst things to order at coffee shops. I think you’ll find that with all the other healthy options out there, you have plenty of other items to choose from that you can still enjoy, and that won’t ruin your waistline at the same time.
 
@@ -56,18 +56,18 @@ My personal favorite healthy choices at coffee shops are simple regular coffee w
 
 ## Related Posts
 
-- [just eat healthy](https://diet.allwomenstalk.com/reasons-to-ditch-your-diet-and-just-eat-healthy/)
-- [signs of bad diet](https://diet.allwomenstalk.com/signs-your-diet-is-unhealthy-and-might-be-too-extreme/)
 - [why see a dietitian](https://health.allwomenstalk.com/important-reasons-to-see-a-dietitian/)
-- [what causes hunger pangs](https://health.allwomenstalk.com/shocking-reasons-for-your-hunger-pangs/)
-- [yo-yo dieting effects](https://diet.allwomenstalk.com/harmful-effects-of-yoyo-dieting/)
-- [how to cook oats](https://diet.allwomenstalk.com/weight-loss-opportunities-in-your-diet-you-might-be-missing-out-on/)
-- [how to stop binge eating at night](https://health.allwomenstalk.com/reasons-you-crave-nut-butter-and-cant-stop-binging-on-it/)
-- [diet makeover](https://diet.allwomenstalk.com/signs-your-diet-desperately-needs-a-makeover/)
 - [how to choose a nutritionist](https://health.allwomenstalk.com/things-to-consider-before-choosing-a-nutritionist/)
+- [yo-yo dieting effects](https://diet.allwomenstalk.com/harmful-effects-of-yoyo-dieting/)
+- [just eat healthy](https://diet.allwomenstalk.com/reasons-to-ditch-your-diet-and-just-eat-healthy/)
 - [beliefs about food](https://food.allwomenstalk.com/eating-beliefs-we-grew-up-learning-wrong/)
-- [7 Things That Sabotage Your Weight Loss Plan ...](https://weightloss.allwomenstalk.com/things-that-sabotage-your-weight-loss-plan/)
-- [7 Common Weight Loss Mistakes to Avoid ...](https://weightloss.allwomenstalk.com/common-weight-loss-mistakes-to-avoid/)
+- [how to cook oats](https://diet.allwomenstalk.com/weight-loss-opportunities-in-your-diet-you-might-be-missing-out-on/)
+- [what causes hunger pangs](https://health.allwomenstalk.com/shocking-reasons-for-your-hunger-pangs/)
+- [signs of bad diet](https://diet.allwomenstalk.com/signs-your-diet-is-unhealthy-and-might-be-too-extreme/)
+- [diet makeover](https://diet.allwomenstalk.com/signs-your-diet-desperately-needs-a-makeover/)
+- [how to stop binge eating at night](https://health.allwomenstalk.com/reasons-you-crave-nut-butter-and-cant-stop-binging-on-it/)
+- [7 Things That Sabotage Your Weight Loss Plan](https://weightloss.allwomenstalk.com/things-that-sabotage-your-weight-loss-plan/)
+- [7 Common Weight Loss Mistakes to Avoid](https://weightloss.allwomenstalk.com/common-weight-loss-mistakes-to-avoid/)
 
 ## Site Information
 

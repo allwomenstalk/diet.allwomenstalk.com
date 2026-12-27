@@ -1,12 +1,12 @@
 ---
-title: "7 Unhealthy Salads to Avoid ..."
-description: "Meat That’s Battered or Fried; Fattening Dressing or Mayo; Loads of Cheese Crumbles; Sugar-coated Dried Fruits; Candied Nuts"
+title: "7 Unhealthy Salads to Avoid"
+description: "If you’re on a diet, you probably think you’re doing your body a favor by eating your greens, but did you know that some of these unhealthy salads are so…"
 url: "https://diet.allwomenstalk.com/unhealthy-salads-to-avoid/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Unhealthy Salads to Avoid ...
+# 7 Unhealthy Salads to Avoid
 
 If you’re on a diet, you probably think you’re doing your body a favor by eating your greens, but did you know that some of these unhealthy salads are so fat-packed and calorie-laden, you might as well be eating a cheeseburger, or worse, a cheeseburger with bacon? Rather than naming specific salads at particular restaurants, I thought it would be more helpful to help you identify unhealthy salads by their tell-tale ingredients. Here are the unhealthiest ingredients that will ruin your perfectly healthy salad. Put down your fork, and let’s take a closer look at your salad!
 
@@ -42,18 +42,18 @@ Now the next time you’re ordering a salad, you can check the ingredients to ma
 
 ## Related Posts
 
-- [7 Wonder Berries That Are Great for Your Health .....](https://diet.allwomenstalk.com/wonder-berries-that-are-great-for-your-health/)
-- [9 Best Brain Foods to Help You Focus ...](https://health.allwomenstalk.com/best-brain-foods-to-help-you-focus/)
-- [8 Addictive Foods ...](https://food.allwomenstalk.com/addictive-foods/)
-- [7 Foods That Help Fight Stress ...](https://health.allwomenstalk.com/foods-that-help-fight-stress/)
-- [9 Cheap and Healthy Indulgences You Need in Your L...](https://health.allwomenstalk.com/cheap-and-healthy-indulgences-you-need-in-your-life/)
-- [7 Excellent Foods to Improve Memory ...](https://health.allwomenstalk.com/excellent-foods-to-improve-memory/)
-- [9 Hidden Sources of Gluten in Processed Foods ...](https://vityle.com/hidden-sources-of-gluten-in-processed-foods/)
-- [10 Foods That Fight Allergies ...](https://health.allwomenstalk.com/foods-that-fight-allergies/)
+- [7 Excellent Foods to Improve Memory](https://health.allwomenstalk.com/excellent-foods-to-improve-memory/)
+- [8 Addictive Foods](https://food.allwomenstalk.com/addictive-foods/)
+- [9 Best Brain Foods to Help You Focus](https://health.allwomenstalk.com/best-brain-foods-to-help-you-focus/)
+- [7 Foods to Help You Live Longer](https://food.allwomenstalk.com/foods-to-help-you-live-longer/)
 - [vegetarian fast food list](https://diet.allwomenstalk.com/vegetarian-fast-food-options/)
-- [7 Foods to Help You Live Longer ...](https://food.allwomenstalk.com/foods-to-help-you-live-longer/)
-- [7 Best Summer Salads ...](https://cooking.allwomenstalk.com/best-summer-salads/)
-- [8 Most Useless Things to Put into Your Salad ...](https://diet.allwomenstalk.com/most-useless-things-to-put-into-your-salad/)
+- [9 Cheap and Healthy Indulgences You Need in Your Life](https://health.allwomenstalk.com/cheap-and-healthy-indulgences-you-need-in-your-life/)
+- [7 Foods That Help Fight Stress](https://health.allwomenstalk.com/foods-that-help-fight-stress/)
+- [7 Wonder Berries That Are Great for Your Health](https://diet.allwomenstalk.com/wonder-berries-that-are-great-for-your-health/)
+- [9 Hidden Sources of Gluten in Processed Foods](https://vityle.com/hidden-sources-of-gluten-in-processed-foods/)
+- [10 Foods That Fight Allergies](https://health.allwomenstalk.com/foods-that-fight-allergies/)
+- [7 Best Summer Salads](https://cooking.allwomenstalk.com/best-summer-salads/)
+- [8 Most Useless Things to Put into Your Salad](https://diet.allwomenstalk.com/most-useless-things-to-put-into-your-salad/)
 
 ## Site Information
 

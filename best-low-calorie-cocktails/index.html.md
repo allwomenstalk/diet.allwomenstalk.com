@@ -1,12 +1,12 @@
 ---
-title: "7 Best Low-calorie Cocktails ..."
-description: "Rum and Diet Coke; Coconut Milk and Gin with a Splash or Seltzer; A Hot Toddy; Tequila over Ice with Two Limes; Red Wine Spritzer"
+title: "7 Best Low-calorie Cocktails"
+description: "When you’re out for a night on the town with your friends and you are dieting, things can be a little tough, and picking out the right low-calorie…"
 url: "https://diet.allwomenstalk.com/best-low-calorie-cocktails/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Best Low\-calorie Cocktails ...
+# 7 Best Low\-calorie Cocktails
 
 When you’re out for a night on the town with your friends and you are dieting, things can be a little tough, and picking out the right low-calorie cocktails isn’t easy if you don’t know where to look. Luckily I’ve compiled a list of the 7 best low-calorie cocktails for those nights when you just want to have fun but you don’t want to lose your figure.
 
@@ -42,18 +42,18 @@ Some people say low-calorie cocktails will never match up to the real thing, but
 
 ## Related Posts
 
-- [10 Healthy and Yummy Juice Recipes You Should Try ...](https://health.allwomenstalk.com/juice-recipes-to-try/)
-- [7 Yummy Hot Drink Ideas to Try This Season ...](https://food.allwomenstalk.com/yummy-hot-drink-ideas-to-try-this-season/)
-- [7 Best Wines for Novices That Will Not Disappoint ...](https://food.allwomenstalk.com/best-wines-for-novices-that-will-not-disappoint/)
-- [enhance your drinking water](https://food.allwomenstalk.com/tasty-ways-to-enhance-drinking-water-this-fall/)
-- [coffee replacement drinks](https://health.allwomenstalk.com/healthy-drinks-to-substitute-for-your-coffee-this-week/)
+- [10 Healthy and Yummy Juice Recipes You Should Try](https://health.allwomenstalk.com/juice-recipes-to-try/)
 - [persona 3 portable drink sharing my name](https://food.allwomenstalk.com/magnificent-breakfast-smoothies-that-will-make-your-tummy-smile/)
-- [recipes with apple cider](https://food.allwomenstalk.com/apple-cider-recipes-to-lust-over-this-fall/)
-- [7 Tasty Juicing Ingredients for Your Parched Palat...](https://health.allwomenstalk.com/tasty-juicing-ingredients-for-your-parched-palate/)
+- [7 Tasty Juicing Ingredients for Your Parched Palate](https://health.allwomenstalk.com/tasty-juicing-ingredients-for-your-parched-palate/)
+- [7 Raw Juices to Try This Fall to Reboot Your System and Help You Feel Brand New](https://health.allwomenstalk.com/raw-juices-to-try-this-fall-to-reboot-your-system-and-help-you-feel-brand-new/)
 - [herbal tea that tastes like coffee](https://health.allwomenstalk.com/delicious-herbal-alternatives-to-tea-and-coffee-that-taste-divine/)
-- [7 Raw Juices to Try This Fall to Reboot Your Syste...](https://health.allwomenstalk.com/raw-juices-to-try-this-fall-to-reboot-your-system-and-help-you-feel-brand-new/)
-- [7 Great Martini Recipes ...](https://allwomenstalk.com/7-great-martini-recipes/)
-- [7 Halloween-inspired Cocktails ...](https://allwomenstalk.com/7-halloween-inspired-cocktails/)
+- [recipes with apple cider](https://food.allwomenstalk.com/apple-cider-recipes-to-lust-over-this-fall/)
+- [coffee replacement drinks](https://health.allwomenstalk.com/healthy-drinks-to-substitute-for-your-coffee-this-week/)
+- [enhance your drinking water](https://food.allwomenstalk.com/tasty-ways-to-enhance-drinking-water-this-fall/)
+- [7 Best Wines for Novices That Will Not Disappoint](https://food.allwomenstalk.com/best-wines-for-novices-that-will-not-disappoint/)
+- [7 Yummy Hot Drink Ideas to Try This Season](https://food.allwomenstalk.com/yummy-hot-drink-ideas-to-try-this-season/)
+- [7 Great Martini Recipes](https://allwomenstalk.com/7-great-martini-recipes/)
+- [7 Halloween-inspired Cocktails](https://allwomenstalk.com/7-halloween-inspired-cocktails/)
 
 ## Site Information
 

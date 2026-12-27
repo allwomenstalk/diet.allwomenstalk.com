@@ -1,12 +1,12 @@
 ---
-title: "7 Signs You're Obsessed with Dieting ..."
-description: "You Can’t Indulge, Even a Little; You’re Judgy; You Weigh in Every Day; You Count Every Calorie, Always; You Lose Sleep over It"
+title: "7 Signs You're Obsessed with Dieting"
+description: "The signs you’re obsessed with dieting are sometimes subtle, sometimes obvious."
 url: "https://diet.allwomenstalk.com/signs-youre-obsessed-with-dieting/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Signs You're Obsessed with Dieting ...
+# 7 Signs You're Obsessed with Dieting
 
 The signs you’re obsessed with dieting are sometimes subtle, sometimes obvious. Friends might roll their eyes at your careful calorie counting, but if they’ve expressed concern, not just annoyance, you might want to take a closer look. If you think you might be a little diet crazy, read on. Here are 7 signs you are obsessed with dieting.
 
@@ -40,22 +40,20 @@ There’s being health-conscious, there’s being diet-obsessed, and over a very
 
 Truly, if you answered “yes” to two or more of these signs, especially that last one, of course, you really might be in dangerous dieting water. Please, sweetie, get help! Talk to your doctor, a friend, a stranger… get help now! If you’ve ever been obsessed with dieting, how did you know it was time to get help? Is there anything you would add to my list?
 
-Top Image Source: [blogspot.in](http://myitalianway.blogspot.com/)
-
 ## Related Posts
 
-- [10 Critical Warning Signs of an Eating Disorder .....](https://health.allwomenstalk.com/critical-warning-signs-of-an-eating-disorder/)
-- [7 Signs You're in a Dead End Job ...](https://money.allwomenstalk.com/signs-youre-in-a-dead-end-job/)
-- [shopaholic rehab](https://money.allwomenstalk.com/ways-to-tell-if-you-are-a-shopaholic/)
+- [7 Signs of Prescription Drug Abuse](https://health.allwomenstalk.com/signs-of-prescription-drug-abuse/)
+- [15 Signs You Might Have Diabetes](https://health.allwomenstalk.com/signs-you-might-have-diabetes/)
 - [signs your body is in starvation mode](https://diet.allwomenstalk.com/signs-that-your-diet-has-gone-too-far/)
-- [7 Telling Signs You Are Exercising Too Much ...](https://health.allwomenstalk.com/telling-signs-you-are-exercising-too-much/)
-- [20 Signs You Are Addicted to Travel ...](https://travel.allwomenstalk.com/signs-you-are-addicted-to-travel/)
-- [7 Signs You're Getting Burnt out from Work ...](https://health.allwomenstalk.com/signs-youre-getting-burnt-out-from-work/)
-- [15 Signs You Might Have Diabetes ...](https://health.allwomenstalk.com/signs-you-might-have-diabetes/)
-- [21 Warning Signs Your Thyroid is out of Whack ...](https://health.allwomenstalk.com/warning-signs-your-thyroid-is-out-of-whack/)
-- [7 Signs of Prescription Drug Abuse ...](https://health.allwomenstalk.com/signs-of-prescription-drug-abuse/)
-- [7 Reasons You Might Be Struggling to Lose Weight ....](https://weightloss.allwomenstalk.com/7-reasons-you-might-be-struggling-to-lose-weight/)
-- [7 Reasons Not to Diet ...](https://diet.allwomenstalk.com/7-reasons-not-to-diet/)
+- [10 Critical Warning Signs of an Eating Disorder](https://health.allwomenstalk.com/critical-warning-signs-of-an-eating-disorder/)
+- [7 Telling Signs You Are Exercising Too Much](https://health.allwomenstalk.com/telling-signs-you-are-exercising-too-much/)
+- [7 Signs You're in a Dead End Job](https://money.allwomenstalk.com/signs-youre-in-a-dead-end-job/)
+- [shopaholic rehab](https://money.allwomenstalk.com/ways-to-tell-if-you-are-a-shopaholic/)
+- [20 Signs You Are Addicted to Travel](https://travel.allwomenstalk.com/signs-you-are-addicted-to-travel/)
+- [7 Signs You're Getting Burnt out from Work](https://health.allwomenstalk.com/signs-youre-getting-burnt-out-from-work/)
+- [21 Warning Signs Your Thyroid is out of Whack](https://health.allwomenstalk.com/warning-signs-your-thyroid-is-out-of-whack/)
+- [7 Reasons You Might Be Struggling to Lose Weight](https://weightloss.allwomenstalk.com/7-reasons-you-might-be-struggling-to-lose-weight/)
+- [7 Reasons Not to Diet](https://diet.allwomenstalk.com/7-reasons-not-to-diet/)
 
 ## Site Information
 

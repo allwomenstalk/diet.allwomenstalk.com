@@ -1,12 +1,12 @@
 ---
-title: "7 Signs Your Friends Are Making You Fat ..."
-description: "They Only Eat Junk Food; They Make Fun of Your Weight; They're Obese; They Love to Party; They Make You Feel Justified"
+title: "7 Signs Your Friends Are Making You Fat"
+description: "If you've suddenly put on some extra weight, check for signs your friends are making you fat."
 url: "https://diet.allwomenstalk.com/signs-your-friends-are-making-you-fat/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2014-11-18"
 ---
 
-# 7 Signs Your Friends Are Making You Fat ...
+# 7 Signs Your Friends Are Making You Fat
 
 If you've suddenly put on some extra weight, check for signs your friends are making you fat. Believe it or not, your friends could be reason behind the sudden weight gain. Every friend changes you in some way, including how you eat. If you want to drop those pounds, it's important to learn the signs your friends are making you fat. Once you do, you can take control and get back to your desired weight.
 
@@ -42,18 +42,18 @@ Often times, our friends influence us without us realizing it. You don't have to
 
 ## Related Posts
 
+- [signs of a great manager](https://money.allwomenstalk.com/signs-you-have-a-good-boss/)
 - [9 narcissist traits](https://inspiration.allwomenstalk.com/signs-you-are-a-narcissist/)
 - [signs you're ready for a baby](https://parenting.allwomenstalk.com/signs-youre-ready-to-be-a-parent/)
 - [severe weather warning](https://lifestyle.allwomenstalk.com/warning-signs-world-war-3-is-on-the-way/)
 - [baser instincts meaning](https://lifestyle.allwomenstalk.com/signs-you-are-still-ruled-by-your-base-instincts/)
-- [signs of a great manager](https://money.allwomenstalk.com/signs-you-have-a-good-boss/)
-- [fangirl tumblr](https://lifestyle.allwomenstalk.com/signs-you-are-definitely-a-fan-girl/)
 - [signs you are studying the wrong course](https://teen.allwomenstalk.com/warning-signs-that-youve-chosen-the-wrong-major/)
-- [am i alpha female](https://inspiration.allwomenstalk.com/are-you-an-alpha-female-here-are-the-signs/)
 - [teen namen](https://teen.allwomenstalk.com/signs-youre-ready-for-the-semester-to-end/)
 - [ombivert](https://lifestyle.allwomenstalk.com/psychology-101-here-are-the-signs-you-are-an-ambivert/)
-- [10 Fun Things to do with Your Friends to Lose Weig...](https://allwomenstalk.com/10-fun-things-to-do-with-your-friends-to-lose-weight/)
-- [10 Signs Someone's Obese ...](https://allwomenstalk.com/10-signs-someones-obese/)
+- [am i alpha female](https://inspiration.allwomenstalk.com/are-you-an-alpha-female-here-are-the-signs/)
+- [fangirl tumblr](https://lifestyle.allwomenstalk.com/signs-you-are-definitely-a-fan-girl/)
+- [10 Fun Things to do with Your Friends to Lose Weight](https://allwomenstalk.com/10-fun-things-to-do-with-your-friends-to-lose-weight/)
+- [10 Signs Someone's Obese](https://allwomenstalk.com/10-signs-someones-obese/)
 
 ## Site Information
 

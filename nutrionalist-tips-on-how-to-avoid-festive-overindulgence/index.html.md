@@ -1,12 +1,12 @@
 ---
-title: "Nutrionalist Tips on How to Avoid Festive Overindulgence ..."
-description: "Mindful Drinking; Graze; Slow down; Fibre; Turkey"
+title: "Nutrionalist Tips on How to Avoid Festive Overindulgence"
+description: "When it comes to Christmas, it usually only means one thing for the waistline, and that is extra inches!"
 url: "https://diet.allwomenstalk.com/nutrionalist-tips-on-how-to-avoid-festive-overindulgence/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-15"
 ---
 
-# Nutrionalist Tips on How to Avoid Festive Overindulgence ...
+# Nutrionalist Tips on How to Avoid Festive Overindulgence
 
 When it comes to Christmas, it usually only means one thing for the waistline, and that is extra inches! There are so many different treats to enjoy at this time of the year that it can be really hard to stay strict with yourself and get through the month in a relatively healthy state, but there are definitely things that you can do to help you maintain your steady diet. Here is **how to avoid festive overindulgence according to nutritionists**.
 
@@ -32,18 +32,18 @@ If yours is the kind of family who has a choice of different meats out on the Ch
 
 ## Related Posts
 
-- [Health Hacks to Improve Your Diet ...](https://diet.allwomenstalk.com/health-hacks-to-improve-your-diet/)
-- [From Clothes to Dieting and Everything in between!...](https://lifestyle.allwomenstalk.com/from-clothes-to-dieting-and-everything-in-between-how-to-prepare-for-your-christmas-plans/)
-- [Best Tips for Staying Healthy during Holiday Seaso...](https://health.allwomenstalk.com/best-tips-for-staying-healthy-during-holiday-season/)
-- [How You Can Change Your Diet to Help the Environme...](https://diet.allwomenstalk.com/how-you-can-change-your-diet-to-help-the-environment/)
+- [Best Tips for Staying Healthy during Holiday Season](https://health.allwomenstalk.com/best-tips-for-staying-healthy-during-holiday-season/)
+- [From Clothes to Dieting and Everything in between! How to Prepare for Your Christmas Plans](https://lifestyle.allwomenstalk.com/from-clothes-to-dieting-and-everything-in-between-how-to-prepare-for-your-christmas-plans/)
 - [how to eat like an italian](https://travel.allwomenstalk.com/how-to-eat-like-a-local-when-youre-in-italy/)
-- [Pro Tips to Detox Your Body after Christmas over-I...](https://health.allwomenstalk.com/pro-tips-to-detox-your-body-after-christmas-over-indulgence/)
-- [Your Guide to Eating Better This Year ...](https://diet.allwomenstalk.com/your-guide-to-eating-better-this-year/)
-- [7 Easy Health Hacks to Improve Your Diet ...](https://diet.allwomenstalk.com/easy-health-hacks-to-improve-your-diet/)
-- [The Best Ways to Improve Your Diet This Year ...](https://diet.allwomenstalk.com/the-best-ways-to-improve-your-diet-this-year/)
+- [Pro Tips to Detox Your Body after Christmas over-Indulgence](https://health.allwomenstalk.com/pro-tips-to-detox-your-body-after-christmas-over-indulgence/)
+- [How You Can Change Your Diet to Help the Environment](https://diet.allwomenstalk.com/how-you-can-change-your-diet-to-help-the-environment/)
+- [Your Guide to Eating Better This Year](https://diet.allwomenstalk.com/your-guide-to-eating-better-this-year/)
 - [healthier pizza](https://food.allwomenstalk.com/ways-to-make-your-pizza-healthier/)
-- [12 Tips on Watching What You Eat during Holidays ....](https://allwomenstalk.com/12-tips-on-watching-what-you-eat-during-holidays/)
-- [8 Ways to Stop Overeating ...](https://weightloss.allwomenstalk.com/ways-to-stop-overeating/)
+- [The Best Ways to Improve Your Diet This Year](https://diet.allwomenstalk.com/the-best-ways-to-improve-your-diet-this-year/)
+- [7 Easy Health Hacks to Improve Your Diet](https://diet.allwomenstalk.com/easy-health-hacks-to-improve-your-diet/)
+- [Health Hacks to Improve Your Diet](https://diet.allwomenstalk.com/health-hacks-to-improve-your-diet/)
+- [12 Tips on Watching What You Eat during Holidays](https://allwomenstalk.com/12-tips-on-watching-what-you-eat-during-holidays/)
+- [8 Ways to Stop Overeating](https://weightloss.allwomenstalk.com/ways-to-stop-overeating/)
 
 ## Site Information
 

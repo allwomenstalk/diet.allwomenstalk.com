@@ -1,12 +1,12 @@
 ---
-title: "8 Noteworthy Pointers on Controlling Portion Sizes ..."
-description: "Avoid the Hungries; Check Yourself; Downsize Plates; Go Halfsies; Think outside the Plate"
+title: "8 Noteworthy Pointers on Controlling Portion Sizes"
+description: "Do you have trouble controlling portion sizes when you eat? I know I do!"
 url: "https://diet.allwomenstalk.com/noteworthy-pointers-on-controlling-portion-sizes/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Noteworthy Pointers on Controlling Portion Sizes ...
+# 8 Noteworthy Pointers on Controlling Portion Sizes
 
 Do you have trouble controlling portion sizes when you eat? I know I do! Over the years, portion sizes have increased like crazy so we’re used to seeing and eating larger portions. But just because the portions are bigger doesn’t mean we necessarily need that much food! I’ll be the first to admit that it’s hard for me to even control my portion sizes at home, so for myself and for you I found 8 useful pointers on how we can get control over our portion distortion!
 
@@ -44,22 +44,20 @@ So we’ve been talking a lot about controlling portion sizes but there’s actu
 
 Controlling portion sizes isn’t all about losing weight, it’s essential to staying healthy! Getting our portion sizes under control requires us to make some changes in our lives and look at food in a different way, but it’s not impossible! Do you keep track of your portion sizes? Do you have any tips on how to control portion sizes?
 
-Top Image Source: _stylepantry.com_
-
 ## Related Posts
 
-- [how to have healthy relationship with food](https://food.allwomenstalk.com/healthy-rules-to-make-you-love-food/)
+- [best way to get omega-3](https://diet.allwomenstalk.com/healthy-ways-to-get-omega-3/)
 - [staying healthy in the new year](https://health.allwomenstalk.com/simple-ways-to-stay-healthy-in-the-new-year/)
+- [artnaturals essential oil](https://food.allwomenstalk.com/healthy-cooking-tips-you-wont-have-heard-before/)
 - [paleo diet tips](https://health.allwomenstalk.com/tips-about-followin-a-paleo-diet/)
+- [energy kick](https://health.allwomenstalk.com/healthy-ways-to-get-an-energy-kick/)
 - [are goldfish bad for weight loss](https://food.allwomenstalk.com/ways-to-avoid-late-night-snacking/)
 - [how to start eating clean](https://health.allwomenstalk.com/ways-to-start-eating-clean/)
-- [artnaturals essential oil](https://food.allwomenstalk.com/healthy-cooking-tips-you-wont-have-heard-before/)
+- [how to have healthy relationship with food](https://food.allwomenstalk.com/healthy-rules-to-make-you-love-food/)
 - [avocado ways to eat](https://food.allwomenstalk.com/mouth-watering-ways-to-eat-avocado/)
 - [fast food cravings](https://food.allwomenstalk.com/ways-to-fight-fast-food-cravings/)
-- [best way to get omega-3](https://diet.allwomenstalk.com/healthy-ways-to-get-omega-3/)
-- [energy kick](https://health.allwomenstalk.com/healthy-ways-to-get-an-energy-kick/)
-- [8 Tips for Counting Calories ...](https://weightloss.allwomenstalk.com/tips-for-counting-calories/)
-- [8 Tips on Dealing with a Picky Eater ...](https://parenting.allwomenstalk.com/tips-on-dealing-with-a-picky-eater/)
+- [8 Tips for Counting Calories](https://weightloss.allwomenstalk.com/tips-for-counting-calories/)
+- [8 Tips on Dealing with a Picky Eater](https://parenting.allwomenstalk.com/tips-on-dealing-with-a-picky-eater/)
 
 ## Site Information
 

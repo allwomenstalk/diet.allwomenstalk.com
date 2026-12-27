@@ -1,12 +1,12 @@
 ---
-title: "8 Quick and Easy Meals under 500 Calories ..."
-description: "Bakes Beans on Toast: 359 Calories; Quorn Medley: 462 Calories; 5 Grams of Whole Grain Brown Rice; Avocado Toast: 462 Calories"
+title: "8 Quick and Easy Meals under 500 Calories"
+description: "Quick and easy meals come in all packages, even low calorie!"
 url: "https://diet.allwomenstalk.com/quick-and-easy-meals-under-500-calories/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2012-12-11"
 ---
 
-# 8 Quick and Easy Meals under 500 Calories ...
+# 8 Quick and Easy Meals under 500 Calories
 
 Quick and easy meals come in all packages, even low calorie! If eating healthy turns into being a hassle, then it is less likely that you will stick to your healthy regime and more likely that you will crack and find yourself sobbing into a white chocolate cheesecake whilst kissing your smoking hot body goodbye. Here are 9 quick and easy meals all under 500 calories that won’t take forever to cook nor spoil all of your hard work.
 
@@ -144,18 +144,18 @@ It can be very tempting to reach for a calorific meal in a moment of temptation 
 
 ## Related Posts
 
-- [protein rich breakfast recipes](https://food.allwomenstalk.com/protein-rich-breakfast-recipes/)
 - [fall salad recipes](https://food.allwomenstalk.com/ways-to-make-salad-taste-better/)
-- [kid pretending to like food](https://food.allwomenstalk.com/fun-and-healthy-recipes-for-the-kids/)
 - [bacon in not so hungry mouth](https://food.allwomenstalk.com/bacon-based-meals-that-will-have-you-weak-at-the-knees/)
-- [men's favorite meals](https://food.allwomenstalk.com/meal-recipes-hell-love/)
+- [girly foods](https://food.allwomenstalk.com/best-comfort-foods-for-girls-night-in/)
 - [busy family recipes](https://food.allwomenstalk.com/easy-recipes-for-busy-families/)
 - [dinner ideas for sick stomach](https://food.allwomenstalk.com/soothing-recipes-for-upset-tummies/)
-- [girly foods](https://food.allwomenstalk.com/best-comfort-foods-for-girls-night-in/)
 - [thanksgiving courses](https://allwomenstalk.com/8-courses-for-the-perfect-thanksgiving/)
 - [easy fast things to bake](https://food.allwomenstalk.com/super-easy-baking-recipes-to-help-you-start-appreciating-your-oven/)
-- [9 Foods under 100 Calories ...](https://weightloss.allwomenstalk.com/foods-under-100-calories/)
-- [8 Tips for Counting Calories ...](https://weightloss.allwomenstalk.com/tips-for-counting-calories/)
+- [protein rich breakfast recipes](https://food.allwomenstalk.com/protein-rich-breakfast-recipes/)
+- [kid pretending to like food](https://food.allwomenstalk.com/fun-and-healthy-recipes-for-the-kids/)
+- [men's favorite meals](https://food.allwomenstalk.com/meal-recipes-hell-love/)
+- [9 Foods under 100 Calories](https://weightloss.allwomenstalk.com/foods-under-100-calories/)
+- [8 Tips for Counting Calories](https://weightloss.allwomenstalk.com/tips-for-counting-calories/)
 
 ## Site Information
 

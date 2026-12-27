@@ -1,12 +1,12 @@
 ---
-title: "How to Rid Yourself of Crankiness by Changing Your Diet ..."
-description: "Count on Whole Grains More Often; Feast on Folates; Gobble up Some Turkey; Eat More Omega-3 Fatty Acids; Grab Some Greek Yogurt"
+title: "How to Rid Yourself of Crankiness by Changing Your Diet"
+description: "A lot of studies have found that cutting calories can wreak havoc on your mood but if you want to rid yourself of all that crankiness, you should know…"
 url: "https://diet.allwomenstalk.com/how-to-rid-yourself-of-crankiness-by-changing-your-diet/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# How to Rid Yourself of Crankiness by Changing Your Diet ...
+# How to Rid Yourself of Crankiness by Changing Your Diet
 
 A lot of studies have found that cutting calories can wreak havoc on your mood but if you want to rid yourself of all that crankiness, you should know that you can do it by making small changes in your diet. A study published in Biological Psychiatry has shown that when you are hungry, the levels of serotonin (a neurotransmitter that regulates mood, appetite and sleep) fluctuate, making it hard for you to control your anger. If your fuse is really, really short when you are on a diet, there are a few things you can do that will significantly improve your mood. Here is how you can rid yourself of crankiness by changing your diet:
 
@@ -47,18 +47,18 @@ Sources:
 
 ## Related Posts
 
-- [healthy restaurant appetizers](https://food.allwomenstalk.com/heres-how-to-serve-appetizers-that-are-healthy-and-delicious/)
-- [7 Tips to Make Your Coffee a Healthy Obsession ...](https://health.allwomenstalk.com/tips-to-make-your-coffee-a-healthy-obsession/)
-- [7 Fab Activities to Try Instead of Stress Eating ....](https://diet.allwomenstalk.com/stop-stress-eating-by-doing-these-activities-instead/)
-- [The Only 7️⃣ Tips You Need to Help Cut Back on Sug...](https://diet.allwomenstalk.com/these-tips-are-all-you-need-to-cut-back-on-sugar/)
 - [Do You Follow These Rules of Good Nutrition?](https://food.allwomenstalk.com/do-you-follow-these-rules-of-good-nutrition/)
+- [Here's How You Can Eat Clean on the Cheap](https://diet.allwomenstalk.com/heres-how-you-can-eat-clean-on-the-cheap/)
+- [healthy restaurant appetizers](https://food.allwomenstalk.com/heres-how-to-serve-appetizers-that-are-healthy-and-delicious/)
+- [7 Tips to Make Your Coffee a Healthy Obsession](https://health.allwomenstalk.com/tips-to-make-your-coffee-a-healthy-obsession/)
 - [why was popcorn banned in 1920](https://food.allwomenstalk.com/popcorn-heres-how-you-should-be-eating-it/)
-- [Simple Ways to Eat Healthy for Girls Whose Friends...](https://diet.allwomenstalk.com/how-to-eat-healthy-when-all-your-friends-arent/)
-- [Ways to Beat Sugar Cravings for Women Severely Add...](https://diet.allwomenstalk.com/the-secret-to-beating-your-sugar-craving-is-simple/)
-- [Here's How You Can Eat Clean on the Cheap ...](https://diet.allwomenstalk.com/heres-how-you-can-eat-clean-on-the-cheap/)
-- [How to Become a Clean Eating Master, for Girls Loo...](https://diet.allwomenstalk.com/how-to-be-a-jedi-of-clean-eating/)
-- [7 Tips for Killing Those Crazy Cravings ...](https://allwomenstalk.com/tips-for-killing-those-crazy-cravings/)
-- [7 Ways to Curb Cravings ...](https://diet.allwomenstalk.com/ways-to-curb-cravings/)
+- [How to Become a Clean Eating Master, for Girls Looking to Bump up Their Health](https://diet.allwomenstalk.com/how-to-be-a-jedi-of-clean-eating/)
+- [Ways to Beat Sugar Cravings for Women Severely Addicted to Sweets](https://diet.allwomenstalk.com/the-secret-to-beating-your-sugar-craving-is-simple/)
+- [Simple Ways to Eat Healthy for Girls Whose Friends Eat Junk Food](https://diet.allwomenstalk.com/how-to-eat-healthy-when-all-your-friends-arent/)
+- [The Only 7️⃣ Tips You Need to Help Cut Back on Sugar](https://diet.allwomenstalk.com/these-tips-are-all-you-need-to-cut-back-on-sugar/)
+- [7 Fab Activities to Try Instead of Stress Eating](https://diet.allwomenstalk.com/stop-stress-eating-by-doing-these-activities-instead/)
+- [7 Tips for Killing Those Crazy Cravings](https://allwomenstalk.com/tips-for-killing-those-crazy-cravings/)
+- [7 Ways to Curb Cravings](https://diet.allwomenstalk.com/ways-to-curb-cravings/)
 
 ## Site Information
 

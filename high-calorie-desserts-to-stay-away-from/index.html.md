@@ -1,12 +1,12 @@
 ---
-title: "7 High Calorie Desserts to Stay Away from ..."
-description: "The Cheesecake Factory Chocolate Tower Truffle Cake; Haagen Daas Rocky Road Ice Cream; Coldstone Creamery Oh Fudge Shake; Starbuck’s Peppermint White Mocha"
+title: "7 High Calorie Desserts to Stay Away from"
+description: "High Calories Desserts can be the downfall of any diet, and are definitely to be avoided at all costs, even when you’re indulging… and while we all know…"
 url: "https://diet.allwomenstalk.com/high-calorie-desserts-to-stay-away-from/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 High Calorie Desserts to Stay Away from ...
+# 7 High Calorie Desserts to Stay Away from
 
 **High Calories Desserts** can be the downfall of any diet, and are definitely to be avoided at all costs, even when you’re indulging… and while we all know a few of them, some will still come as quite a shock. Are you sitting down? Here are my picks for the 7 high calorie desserts to stay away from (even when you’re done dieting).
 
@@ -47,22 +47,20 @@ We already knew fast food was loaded with calories, but what we didn’t know wa
 
 Yikes, look at all of those calories, and so many of them from fat! I was a little surprised at how many calories were in some of these sweet treats, but now that I’ve seen the light (and the calorie counts), I’m done with them! Which of these **high calorie desserts** will you stay away from, and which do you love too much to give up? Please share!
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/22135414)
-
 ## Related Posts
 
-- [7-up cupcakes](https://cooking.allwomenstalk.com/scrumptious-and-fabulous-grown-up-cupcakes/)
 - [recipes pastries](https://food.allwomenstalk.com/most-delicious-french-desserts/)
-- [most profitable desserts to sell](https://cooking.allwomenstalk.com/sweet-dessert-food-trends/)
-- [egg-free cakes](https://cooking.allwomenstalk.com/awesome-egg-free-cakes/)
-- [cake to impress](https://cooking.allwomenstalk.com/spring-treats-to-impress-your-friends/)
-- [jumpsuits at mr price](https://cooking.allwomenstalk.com/awesome-st-patricks-day-treats-to-make/)
-- [fruits recipes dessert](https://food.allwomenstalk.com/low-calorie-fruit-dessert-recipes/)
 - [15 year old birthday cake ideas](https://cooking.allwomenstalk.com/colorful-kids-birthday-cakes/)
+- [fruits recipes dessert](https://food.allwomenstalk.com/low-calorie-fruit-dessert-recipes/)
+- [most profitable desserts to sell](https://cooking.allwomenstalk.com/sweet-dessert-food-trends/)
+- [jumpsuits at mr price](https://cooking.allwomenstalk.com/awesome-st-patricks-day-treats-to-make/)
+- [7-up cupcakes](https://cooking.allwomenstalk.com/scrumptious-and-fabulous-grown-up-cupcakes/)
+- [cake to impress](https://cooking.allwomenstalk.com/spring-treats-to-impress-your-friends/)
+- [egg-free cakes](https://cooking.allwomenstalk.com/awesome-egg-free-cakes/)
 - [mini desserts easy](https://cooking.allwomenstalk.com/easy-to-make-mini-desserts-your-guests-will-love/)
 - [decorating a cake ideas](https://cooking.allwomenstalk.com/fun-tips-for-fabulous-cake-decorating/)
-- [7 Faux-Pas for Dieters to Avoid ...](https://diet.allwomenstalk.com/faux-pas-for-dieters-to-avoid/)
-- [7 Definite Diet No-nos ...](https://diet.allwomenstalk.com/definite-diet-no-nos/)
+- [7 Faux-Pas for Dieters to Avoid](https://diet.allwomenstalk.com/faux-pas-for-dieters-to-avoid/)
+- [7 Definite Diet No-nos](https://diet.allwomenstalk.com/definite-diet-no-nos/)
 
 ## Site Information
 

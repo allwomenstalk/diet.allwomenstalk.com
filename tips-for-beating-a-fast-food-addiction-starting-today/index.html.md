@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for Beating a Fast Food Addiction Starting Today ..."
-description: "Go Cold Turkey; Create Healthy Versions at Home; Eat Healthier Foods Everyday; Use Mrs. Dash on Everything; Don’t Tempt Yourself"
+title: "7 Tips for Beating a Fast Food Addiction Starting Today"
+description: "When it comes to having a fast food addiction, I know first hand how hard it can be to break it."
 url: "https://diet.allwomenstalk.com/tips-for-beating-a-fast-food-addiction-starting-today/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Tips for Beating a Fast Food Addiction Starting Today ...
+# 7 Tips for Beating a Fast Food Addiction Starting Today
 
 When it comes to having a fast food addiction, I know first hand how hard it can be to break it. Let’s start with my childhood, when McDonald’s was a regular thing. Burger King’s number 6 combo ( chicken sandwich of course), was also a regular favorite. In high school, Baskin Robbins was a weekly treat for the Mocha Blast shake, and my go-to lunch was Chick-Fil-A with a fry, shake and sandwich. Pizza Hut’s personal pan pizza ( pepperoni, of course), Wendy’s Frosty and fries, McDonald’s Butterfinger Blast, Sonic’s Birthday Cake Shake and Little Caesar’s pepperoni pizza were all favorites of mine, and ones I indulged in regularly. I mean, by the time I was 18, it was abnormal for me not to visit one of these places at least three or four times a week. I grew up thinking this was natural, until my health took a serious toll at age 19. I had to fight off a fast food addiction, along with a mad sugar addiction, all for my health. I gave it up all cold turkey, and I’m here to tell you, you can too. The trick is, you have to really want to. Dieting won’t get you there. The will to be healthy, no matter what it takes for your body, mind and future’s sake must be the real motivator. If you’re suffering a fast food addiction, try these simple tips that worked for me. It wasn’t easy, but it did work, and I’ve been 13 years without one fast food meal. Trust me, I can’t even stand the smell of those places now, and I’m pretty sure if you felt as great as I do, you’d be the same way!
 
@@ -56,18 +56,18 @@ I know having a fast food addiction is real, and our country markets to people w
 
 ## Related Posts
 
-- [apple festival chicago](https://food.allwomenstalk.com/different-ways-to-eat-an-apple-a-day/)
-- [coconut flour side effects](https://health.allwomenstalk.com/ways-coconut-flour-can-help-you-ditch-those-sugar-cravings/)
-- [how to avoid food temptation](https://diet.allwomenstalk.com/ways-to-resist-temptation-when-it-comes-to-food/)
-- [how to eat healthy at chinese restaurant](https://food.allwomenstalk.com/tips-for-eating-healthy-at-a-chinese-restaurant/)
-- [cooking yourself thin recipes](https://diet.allwomenstalk.com/simple-ways-to-cook-yourself-thin/)
-- [eating healthy in disney world](https://food.allwomenstalk.com/ways-to-eat-healthy-at-disney-world/)
-- [navigate grocery store](https://lifestyle.allwomenstalk.com/simple-steps-for-navigating-through-the-grocery-store/)
-- [how to get your mind off eating](https://diet.allwomenstalk.com/ways-to-take-your-mind-off-food-when-youre-not-really-hungry/)
 - [eat differently](https://diet.allwomenstalk.com/ways-to-deal-with-eating-differently-than-others/)
+- [navigate grocery store](https://lifestyle.allwomenstalk.com/simple-steps-for-navigating-through-the-grocery-store/)
+- [cooking yourself thin recipes](https://diet.allwomenstalk.com/simple-ways-to-cook-yourself-thin/)
+- [how to avoid food temptation](https://diet.allwomenstalk.com/ways-to-resist-temptation-when-it-comes-to-food/)
+- [coconut flour side effects](https://health.allwomenstalk.com/ways-coconut-flour-can-help-you-ditch-those-sugar-cravings/)
+- [eating healthy in disney world](https://food.allwomenstalk.com/ways-to-eat-healthy-at-disney-world/)
+- [apple festival chicago](https://food.allwomenstalk.com/different-ways-to-eat-an-apple-a-day/)
+- [how to get your mind off eating](https://diet.allwomenstalk.com/ways-to-take-your-mind-off-food-when-youre-not-really-hungry/)
 - [tricks for eating less](https://diet.allwomenstalk.com/tricks-to-help-you-eat-less-all-day-long/)
-- [7 Ways to Control Your Cravings ...](https://cooking.allwomenstalk.com/7-ways-to-control-your-cravings/)
-- [5 Tips on Resisting the "Food Temptation" ...](https://allwomenstalk.com/resisting-the-food-temptation/)
+- [how to eat healthy at chinese restaurant](https://food.allwomenstalk.com/tips-for-eating-healthy-at-a-chinese-restaurant/)
+- [7 Ways to Control Your Cravings](https://cooking.allwomenstalk.com/7-ways-to-control-your-cravings/)
+- [5 Tips on Resisting the "Food Temptation"](https://allwomenstalk.com/resisting-the-food-temptation/)
 
 ## Site Information
 

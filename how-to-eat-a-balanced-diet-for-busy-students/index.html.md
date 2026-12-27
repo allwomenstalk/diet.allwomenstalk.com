@@ -1,12 +1,12 @@
 ---
-title: "How to Eat a Balanced Diet for Busy Students ..."
-description: "Your Freezer is Your Best Friend; Take Care of Leftovers; Fruit is the Brother You Always Wanted; Dried Foods Are Your Secret Lover"
+title: "How to Eat a Balanced Diet for Busy Students"
+description: "Stop thinking that healthy means no carbs, or no saturated fats. Stop thinking that healthy means eating green things and stuff that has grown."
 url: "https://diet.allwomenstalk.com/how-to-eat-a-balanced-diet-for-busy-students/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-04"
 ---
 
-# How to Eat a Balanced Diet for Busy Students ...
+# How to Eat a Balanced Diet for Busy Students
 
 Stop thinking that healthy means no carbs, or no saturated fats. Stop thinking that healthy means eating green things and stuff that has grown. You need to get over what the popular media is telling you. Just because we are supposed to eat five fruit and veg per day does not mean you have to be a vegetarian. A glass of OJ in the morning is one of them, and the lemons they put in your gin at the student night bars are your other, so you only need to find three during the day. And, given the fact that you are going to have to eat three meals per day, there is a good chance you are already getting your five per day.
 
@@ -34,18 +34,18 @@ A lot of scare stories have come out about tinned food, how eating too much does
 
 ## Related Posts
 
-- [The Importance of Eating as a Family](https://allwomenstalk.com/the-importance-of-eating-as-a-family/)
-- [easy ways to be healthy](https://health.allwomenstalk.com/easy-peasy-ways-to-stay-healthy/)
-- [does drinking water flatten stomach](https://weightloss.allwomenstalk.com/how-to-drink-water-for-a-flatter-stomach/)
-- [nutrition tips for improving your health](https://health.allwomenstalk.com/nutrition-tips-to-feel-better-look-better-and-live-your-best-life/)
-- [what is food diversification](https://food.allwomenstalk.com/how-to-diversify-your-everyday-meals/)
-- [ways to stop cravings](https://diet.allwomenstalk.com/ways-to-stop-cravings-for-unhealthy-foods-and-sugar/)
-- [Eat Well on Your Honeymoon](https://allwomenstalk.com/eat-well-on-your-honeymoon/)
-- [10 Ways Not to Gain Weight during the Holiday Seas...](https://allwomenstalk.com/10-ways-not-to-gain-weight-during-the-holiday-season/)
-- [maintaining water balance](https://health.allwomenstalk.com/how-to-maintain-body-water-balance-throughout-the-day/)
 - [stay healthy while you party](https://health.allwomenstalk.com/how-to-stay-healthy-during-party-season/)
-- [How to Eat Five Times a Day ...](https://weightloss.allwomenstalk.com/how-to-eat-five-times-a-day/)
-- [Helpful Ways to Find the Right Diet for You ...](https://diet.allwomenstalk.com/ways-to-find-the-right-diet-for-you/)
+- [maintaining water balance](https://health.allwomenstalk.com/how-to-maintain-body-water-balance-throughout-the-day/)
+- [easy ways to be healthy](https://health.allwomenstalk.com/easy-peasy-ways-to-stay-healthy/)
+- [ways to stop cravings](https://diet.allwomenstalk.com/ways-to-stop-cravings-for-unhealthy-foods-and-sugar/)
+- [does drinking water flatten stomach](https://weightloss.allwomenstalk.com/how-to-drink-water-for-a-flatter-stomach/)
+- [what is food diversification](https://food.allwomenstalk.com/how-to-diversify-your-everyday-meals/)
+- [nutrition tips for improving your health](https://health.allwomenstalk.com/nutrition-tips-to-feel-better-look-better-and-live-your-best-life/)
+- [Eat Well on Your Honeymoon](https://allwomenstalk.com/eat-well-on-your-honeymoon/)
+- [10 Ways Not to Gain Weight during the Holiday Season](https://allwomenstalk.com/10-ways-not-to-gain-weight-during-the-holiday-season/)
+- [The Importance of Eating as a Family](https://allwomenstalk.com/the-importance-of-eating-as-a-family/)
+- [How to Eat Five Times a Day](https://weightloss.allwomenstalk.com/how-to-eat-five-times-a-day/)
+- [Helpful Ways to Find the Right Diet for You](https://diet.allwomenstalk.com/ways-to-find-the-right-diet-for-you/)
 
 ## Site Information
 

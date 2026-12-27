@@ -1,12 +1,12 @@
 ---
-title: "7 Similarities between Paleo and Raw Vegan Diets ..."
-description: "No Dairy; Phytic Acid; Emphasis on Greens; No Processed Foods; No Soy"
+title: "7 Similarities between Paleo and Raw Vegan Diets"
+description: "Paleo and raw vegan diets appear to be at opposite ends of the spectrum; however, there are some key similarities between these two diets. D."
 url: "https://diet.allwomenstalk.com/similarities-between-paleo-and-raw-vegan-diets/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Similarities between Paleo and Raw Vegan Diets ...
+# 7 Similarities between Paleo and Raw Vegan Diets
 
 Paleo and raw vegan diets appear to be at opposite ends of the spectrum; however, there are some key similarities between these two diets. Loren Cordain, Ph.D. is at the forefront of the paleo diet, which postulates that humans are meant to eat a hunter-gatherer diet. People who follow this diet strictly limit their food consumption to grass-fed meat, fish and seafood, fresh fruits and vegetables, eggs, and healthy, cold pressed oils. Grains, legumes, dairy, refined sugar, potatoes, processed foods, salt, and refined vegetable oils are prohibited on the paleo diet. Like the paleo diet, the raw vegan diet has several key components. Raw vegans do not eat animal products of any kind. They also only eat raw, uncooked food, which they view as healthier because all of the vitamins, minerals, amino acids, and enzymes remain intact when they are raw. Additionally, raw vegans often cite Dr. Campbell’s China study to explain why lower protein intake is healthy. Dr. Campbell discovered in the 1980s that the rural Chinese had a protein intake between 5 and 10 percent and were much healthier than the people in the Western world. At first glance, you can see that paleo and raw vegan diets are very different. Yet, despite their differences there are similarities between the paleo diet and the raw vegan diet.
 
@@ -44,18 +44,18 @@ Paleo and raw vegan diets are vastly difference, but their emphasis on health ha
 
 ## Related Posts
 
-- [candida diet pumpkin seeds](https://food.allwomenstalk.com/fats-that-heal-can-candida-overgrowth/)
 - [how to make pizza healthier](https://food.allwomenstalk.com/ways-to-make-pizza-healthier-and-far-more-nutritional/)
-- [recipes our food cant](https://food.allwomenstalk.com/beans-with-benefits-that-cant-be-beat/)
 - [bad ingredients in protein bars](https://health.allwomenstalk.com/ingredients-to-avoid-when-choosing-a-protein-bar/)
-- [spring fruits and vegetables](https://food.allwomenstalk.com/fruits-and-vegetables-that-are-in-season-this-spring/)
-- [why is indian food unhealthy](https://food.allwomenstalk.com/indian-foods-that-are-delicious-and-healthy/)
-- [substitutes for wheat allergy](https://food.allwomenstalk.com/alternatives-to-wheat-that-are-healthy/)
+- [recipes our food cant](https://food.allwomenstalk.com/beans-with-benefits-that-cant-be-beat/)
 - [food labelling](https://food.allwomenstalk.com/most-important-things-to-look-for-on-food-labels/)
+- [substitutes for wheat allergy](https://food.allwomenstalk.com/alternatives-to-wheat-that-are-healthy/)
 - [healthy snacks for hotel room](https://food.allwomenstalk.com/healthy-snacks-to-eat-between-meals/)
+- [why is indian food unhealthy](https://food.allwomenstalk.com/indian-foods-that-are-delicious-and-healthy/)
 - [bloated stomach what to eat](https://food.allwomenstalk.com/foods-to-eat-when-your-stomach-is-bloated/)
-- [7 Ridiculous Fad Diets ...](https://allwomenstalk.com/7-ridiculous-fad-diets/)
-- [7 Superfoods to Add to Your Diet ...](https://allwomenstalk.com/superfoods-to-add-to-your-diet/)
+- [spring fruits and vegetables](https://food.allwomenstalk.com/fruits-and-vegetables-that-are-in-season-this-spring/)
+- [candida diet pumpkin seeds](https://food.allwomenstalk.com/fats-that-heal-can-candida-overgrowth/)
+- [7 Ridiculous Fad Diets](https://allwomenstalk.com/7-ridiculous-fad-diets/)
+- [7 Superfoods to Add to Your Diet](https://allwomenstalk.com/superfoods-to-add-to-your-diet/)
 
 ## Site Information
 

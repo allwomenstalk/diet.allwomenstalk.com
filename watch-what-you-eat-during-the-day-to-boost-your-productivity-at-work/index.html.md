@@ -1,12 +1,12 @@
 ---
-title: "Foods to Eat if You Want to Stay Productive at Work ..."
-description: "Breakfast; Brunch; Lunch; Snacks; Dinner"
+title: "Foods to Eat if You Want to Stay Productive at Work"
+description: "If you spend your morning dreaming of lunch or you hit an afternoon slump at work, it’s generally because you aren’t eating right: it might be what you…"
 url: "https://diet.allwomenstalk.com/watch-what-you-eat-during-the-day-to-boost-your-productivity-at-work/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Foods to Eat if You Want to Stay Productive at Work ...
+# Foods to Eat if You Want to Stay Productive at Work
 
 If you spend your morning dreaming of lunch or you hit an afternoon slump at work, it’s generally because you aren’t eating right: it might be what you eat or when you eat. Your brain and body needs fuel to be at its best and for you to function well at your job, so your food choices can have a big impact on your productivity. Here’s how to eat for productive days:
 
@@ -44,18 +44,18 @@ Would this plan work for you?
 
 ## Related Posts
 
-- [Who Knew These Packaged Foods Are Actually Healthy...](https://food.allwomenstalk.com/who-knew-these-packaged-foods-are-actually-healthy/)
-- [7 Foods to Eat if You Have Irritable Bowel Syndrom...](https://health.allwomenstalk.com/foods-to-eat-if-you-have-irritable-bowel-syndrome/)
-- [7 Foods That Contain All the Omega-3s You Need ...](https://health.allwomenstalk.com/foods-that-contain-all-the-omega-3s-you-need/)
-- [10 Foods That Will Give You a Flawless Complexion ...](https://skincare.allwomenstalk.com/these-foods-will-give-you-a-flawless-complexion/)
-- [Healthy Food Trends You Need in 2017 ...](https://food.allwomenstalk.com/follow-these-healthy-food-trends-in/)
+- [10 Foods That Will Give You a Flawless Complexion](https://skincare.allwomenstalk.com/these-foods-will-give-you-a-flawless-complexion/)
 - [These Delicious Foods Are Less than ⏬ 50 Calories!](https://weightloss.allwomenstalk.com/try-these-foods-that-are-under-50-calories/)
-- [Homemade Juicing Recipes 🥕 to Make to Stay Health...](https://health.allwomenstalk.com/these-homemade-juice-recipes-will-keep-you-healthy/)
 - [does quinoa fill you up](https://food.allwomenstalk.com/get-your-fill-of-fiber-with-these-quinoa-recipes/)
-- [10 Healthy Foods 🥑 You Can Regrow at Home ...](https://food.allwomenstalk.com/healthy-foods-you-can-regrow-at-home/)
-- [You've Got to Know about These Snack Delivery Serv...](https://food.allwomenstalk.com/youve-got-to-know-about-these-snack-delivery-services/)
-- [8 Ways to Eat Healthy While Being Stuck in a Cubic...](https://diet.allwomenstalk.com/ways-to-eat-healthy-while-being-stuck-in-a-cubicle/)
-- [8 Wonderful Snacks for a Work out ...](https://health.allwomenstalk.com/wonderful-snacks-for-a-work-out/)
+- [Who Knew These Packaged Foods Are Actually Healthy!](https://food.allwomenstalk.com/who-knew-these-packaged-foods-are-actually-healthy/)
+- [You've Got to Know about These Snack Delivery Services](https://food.allwomenstalk.com/youve-got-to-know-about-these-snack-delivery-services/)
+- [7 Foods That Contain All the Omega-3s You Need](https://health.allwomenstalk.com/foods-that-contain-all-the-omega-3s-you-need/)
+- [7 Foods to Eat if You Have Irritable Bowel Syndrome](https://health.allwomenstalk.com/foods-to-eat-if-you-have-irritable-bowel-syndrome/)
+- [Healthy Food Trends You Need in 2017](https://food.allwomenstalk.com/follow-these-healthy-food-trends-in/)
+- [Homemade Juicing Recipes 🥕 to Make to Stay Healthy 🤒](https://health.allwomenstalk.com/these-homemade-juice-recipes-will-keep-you-healthy/)
+- [10 Healthy Foods 🥑 You Can Regrow at Home](https://food.allwomenstalk.com/healthy-foods-you-can-regrow-at-home/)
+- [8 Ways to Eat Healthy While Being Stuck in a Cubicle](https://diet.allwomenstalk.com/ways-to-eat-healthy-while-being-stuck-in-a-cubicle/)
+- [8 Wonderful Snacks for a Work out](https://health.allwomenstalk.com/wonderful-snacks-for-a-work-out/)
 
 ## Site Information
 

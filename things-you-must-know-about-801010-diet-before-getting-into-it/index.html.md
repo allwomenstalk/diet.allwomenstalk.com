@@ -1,12 +1,12 @@
 ---
-title: "Everything You Ever Wanted to Know about the 80/10/10 Diet ..."
-description: "Two is Not Better than One; You Need to Increase Your Calorie Intake; No Cooked FOOD is Allowed; Energy Spike; It’s Best for Vegan Athletes"
+title: "Everything You Ever Wanted to Know about the 80/10/10 Diet"
+description: "You can’t really go a day without scrolling through Instagram and seeing pictures of delicious fruit organized in the most aesthetically pleasing manner…"
 url: "https://diet.allwomenstalk.com/things-you-must-know-about-801010-diet-before-getting-into-it/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Everything You Ever Wanted to Know about the 80/10/10 Diet ...
+# Everything You Ever Wanted to Know about the 80/10/10 Diet
 
 You can’t really go a day without scrolling through Instagram and seeing pictures of delicious fruit organized in the most aesthetically pleasing manner from people who are following the 80/10/10 diet. It seems like every person out there is jumping on the raw food train and feels ecstatically happy about it! This meal plan follows the rule of your diet consisting of 80 percent carbs from fruits and leafy vegetables, 10 percent protein from nuts and 10 percent fat from avocado and coconut. Whether you want to try out 80/10/10 diet is up to you, but here are some things you should know beforehand.
 
@@ -42,18 +42,18 @@ The 80/10/10 diet has blown up on the Internet and it’s gaining a lot of atten
 
 ## Related Posts
 
-- [why can't i get a six pack](https://fitness.allwomenstalk.com/reasons-six-pack-abs-are-really-overrated/)
-- [does the color of food affect your appetite](https://food.allwomenstalk.com/did-you-know-that-these-colors-affect-your-appetite/)
 - [strong skinny people](https://fitness.allwomenstalk.com/reasons-to-focus-on-being-strong-instead-of-skinny/)
-- [paula deen spanish rice](https://food.allwomenstalk.com/heres-why-you-should-never-run-out-of-rice/)
-- [is skipping meals bad](https://health.allwomenstalk.com/you-need-to-know-why-skipping-meals-is-bad-for-your-health/)
-- [orthorexics](https://health.allwomenstalk.com/eating-disorder-alert-see-if-you-could-be-orthorexic/)
-- [is macaroni and cheese good for acid reflux](https://food.allwomenstalk.com/fatty-foods-that-will-trigger-heartburn-or-at-least-ruin-your-diet/)
-- [156 calories](https://food.allwomenstalk.com/youll-learn-so-much-from-these-calorie-infographics/)
+- [why can't i get a six pack](https://fitness.allwomenstalk.com/reasons-six-pack-abs-are-really-overrated/)
 - [kinds of hunger](https://diet.allwomenstalk.com/types-of-hunger-you-should-be-able-to-distinguish/)
 - [low-fiber restaurant food](https://food.allwomenstalk.com/foods-to-avoid-if-youre-on-a-low-fiber-diet/)
-- [10 Foods to Eat to Lose Weight ...](https://allwomenstalk.com/10-foods-to-eat-to-lose-weight/)
-- [10 Tricks for Eating Less ...](https://allwomenstalk.com/10-tricks-for-eating-less/)
+- [is macaroni and cheese good for acid reflux](https://food.allwomenstalk.com/fatty-foods-that-will-trigger-heartburn-or-at-least-ruin-your-diet/)
+- [is skipping meals bad](https://health.allwomenstalk.com/you-need-to-know-why-skipping-meals-is-bad-for-your-health/)
+- [156 calories](https://food.allwomenstalk.com/youll-learn-so-much-from-these-calorie-infographics/)
+- [orthorexics](https://health.allwomenstalk.com/eating-disorder-alert-see-if-you-could-be-orthorexic/)
+- [paula deen spanish rice](https://food.allwomenstalk.com/heres-why-you-should-never-run-out-of-rice/)
+- [does the color of food affect your appetite](https://food.allwomenstalk.com/did-you-know-that-these-colors-affect-your-appetite/)
+- [10 Foods to Eat to Lose Weight](https://allwomenstalk.com/10-foods-to-eat-to-lose-weight/)
+- [10 Tricks for Eating Less](https://allwomenstalk.com/10-tricks-for-eating-less/)
 
 ## Site Information
 

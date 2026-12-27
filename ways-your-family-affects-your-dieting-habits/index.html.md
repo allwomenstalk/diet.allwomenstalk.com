@@ -1,12 +1,12 @@
 ---
-title: "7 Ways Your Family Affects Your Dieting Habits ..."
-description: "Tradition; Acceptance; Dieting Parents; Money; Love"
+title: "7 Ways Your Family Affects Your Dieting Habits"
+description: "I grew up in a typical southern household, where dieting habits were certainly never a discussion at the dinner table. On one hand, I’m grateful for this."
 url: "https://diet.allwomenstalk.com/ways-your-family-affects-your-dieting-habits/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Ways Your Family Affects Your Dieting Habits ...
+# 7 Ways Your Family Affects Your Dieting Habits
 
 I grew up in a typical southern household, where dieting habits were certainly never a discussion at the dinner table. On one hand, I’m grateful for this. It taught me not to look at food as calories, or dieting as a way to live. I loved my Kraft mac and cheese with a side of homemade mashed potatoes and fried cube steak or chicken, just like most kids my age. And my peanut butter and jelly sandwiches on white bread with a side of Pringles and a boxed juice drink were a daily favorite I'll never forget. I’m grateful I got to experience food freedom on one hand, but I never realized just how much my upbringing or my family, influenced my dieting habits for years to come. Later on, when I was a teen, I still saw junk food and fried food as true food, which clearly, they aren’t. I couldn’t understand why I gained weight when I hardly ate anything except a few pieces of fried chicken for lunch, or a fast food meal for dinner. Later on, this led me to unhealthy dieting habits that took years to overcome. Many people never think about how their family surroundings influence their dieting habits. Then, the evolution of this habit continues generation to generation, while diseases like diabetes and heart disease continue to rise. In good ways or bad, whether like mine or not, your family’s dieting habits can affect your own. To take care of yourself and not turn your back on your mom’s good cooking, just keep these little things in mind, and learn to strive for balance above all else.
 
@@ -42,18 +42,18 @@ Our family and even our friends can affect our dieting habits, all in different 
 
 ## Related Posts
 
-- [recover me yoga](https://health.allwomenstalk.com/ways-yoga-can-help-you-recover-from-your-eating-disorder/)
-- [froyo vs yogurt](https://food.allwomenstalk.com/ways-to-make-frozen-yogurt-healthier/)
-- [what to do when overeat](https://weightloss.allwomenstalk.com/things-to-do-after-you-overeat/)
+- [excuses for skipping](https://health.allwomenstalk.com/excuses-for-skipping-breakfast-and-how-to-overcome-that/)
+- [italian songs about food](https://food.allwomenstalk.com/ways-to-make-italian-food-healthier/)
 - [best way to get your greens](https://food.allwomenstalk.com/ways-to-get-more-greens-in-your-diet/)
 - [is olive oil bad for ibs](https://food.allwomenstalk.com/cooking-tips-for-minimizing-ibs-symptoms/)
-- [italian songs about food](https://food.allwomenstalk.com/ways-to-make-italian-food-healthier/)
-- [excuses for skipping](https://health.allwomenstalk.com/excuses-for-skipping-breakfast-and-how-to-overcome-that/)
+- [what to do when overeat](https://weightloss.allwomenstalk.com/things-to-do-after-you-overeat/)
 - [how to eat beetroot](https://food.allwomenstalk.com/ways-to-add-beets-into-your-diet/)
+- [froyo vs yogurt](https://food.allwomenstalk.com/ways-to-make-frozen-yogurt-healthier/)
 - [overeating when drunk](https://health.allwomenstalk.com/ways-to-prevent-overeating-when-drinking-alcohol/)
+- [recover me yoga](https://health.allwomenstalk.com/ways-yoga-can-help-you-recover-from-your-eating-disorder/)
 - [power up meal](https://food.allwomenstalk.com/ways-to-power-up-your-morning-meal-with-delicious-food/)
-- [7 Tips to Get Your Kids Eating Healthy ...](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
-- [7 Ways to Get Your Family to Eat Healthy ...](https://allwomenstalk.com/7-ways-to-get-your-family-to-eat-healthy/)
+- [7 Tips to Get Your Kids Eating Healthy](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
+- [7 Ways to Get Your Family to Eat Healthy](https://allwomenstalk.com/7-ways-to-get-your-family-to-eat-healthy/)
 
 ## Site Information
 

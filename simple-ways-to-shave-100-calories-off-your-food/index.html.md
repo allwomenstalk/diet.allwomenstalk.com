@@ -1,12 +1,12 @@
 ---
-title: "50 Simple Ways to Shave 100 Calories off Your Food ..."
-description: "Make an Omelet from 4 Egg Whites Instead of 2 Whole Eggs; Forget the Cone and Eat Ice Cream in a Bowl"
+title: "50 Simple Ways to Shave 100 Calories off Your Food"
+description: "Calories, calories, calories ... Cruel little things aren't they?"
 url: "https://diet.allwomenstalk.com/simple-ways-to-shave-100-calories-off-your-food/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2015-04-17"
 ---
 
-# 50 Simple Ways to Shave 100 Calories off Your Food ...
+# 50 Simple Ways to Shave 100 Calories off Your Food
 
 Calories, calories, calories ... Cruel little things aren't they? They are tenacious little buggers. Sweat like a sweaty thing through a half hour workout and you still might have only burned your way through 200 of them. So how valuable is it for you to know how easy it is to save 100 calories in various ways on your food and beverage choices through the day? I can hear you now - yes, yes! Yes please! Well here they are:
 
@@ -216,18 +216,18 @@ Just doing one or two of these things every day will do you good. Are you going 
 
 ## Related Posts
 
-- [How to Stay Your Healthiest when Going through the...](https://food.allwomenstalk.com/how-to-stay-your-healthiest-when-going-through-the-drive-thru/)
-- [7 Sneaky Ways to Add More Water into Your Diet ...](https://food.allwomenstalk.com/sneaky-ways-to-add-more-water-into-your-diet/)
-- [How do You Avoid Unhealthy Temptations at the Groc...](https://diet.allwomenstalk.com/how-do-you-avoid-unhealthy-temptations-at-the-grocery-store/)
-- [Back Away from the Fridge: 7 Ways to Prevent Stres...](https://health.allwomenstalk.com/back-away-from-the-fridge-ways-to-prevent-stress-eating/)
+- [Love Smoothies? How to Make Sure the Calorie Count Stays Low](https://diet.allwomenstalk.com/love-smoothies-how-to-make-sure-the-calorie-count-stays-low/)
+- [Back Away from the Fridge: 7 Ways to Prevent Stress Eating](https://health.allwomenstalk.com/back-away-from-the-fridge-ways-to-prevent-stress-eating/)
+- [Here's How You Can Enjoy Your Pasta without Sabotaging Your Diet](https://food.allwomenstalk.com/heres-how-you-can-enjoy-your-pasta-without-sabotaging-your-diet/)
+- [7 Sneaky Ways to Add More Water into Your Diet](https://food.allwomenstalk.com/sneaky-ways-to-add-more-water-into-your-diet/)
+- [Here's What You Should Reward Yourself with Instead of Food](https://weightloss.allwomenstalk.com/heres-what-you-should-reward-yourself-with-instead-of-food/)
 - [craving bl](https://food.allwomenstalk.com/heres-how-to-handle-food-cravings-without-starving-yourself/)
-- [Here's What You Should Reward Yourself with Instea...](https://weightloss.allwomenstalk.com/heres-what-you-should-reward-yourself-with-instead-of-food/)
-- [7 Ways to Get the Most out of Your Weekly Servings...](https://food.allwomenstalk.com/ways-to-get-the-most-out-of-your-weekly-servings-of-fish/)
-- [Here's How You Can Enjoy Your Pasta without Sabota...](https://food.allwomenstalk.com/heres-how-you-can-enjoy-your-pasta-without-sabotaging-your-diet/)
-- [Love Smoothies? How to Make Sure the Calorie Count...](https://diet.allwomenstalk.com/love-smoothies-how-to-make-sure-the-calorie-count-stays-low/)
-- [The 7 Habits of Healthy Eaters That You Need to Kn...](https://diet.allwomenstalk.com/the-habits-of-healthy-eaters-that-you-need-to-know/)
-- [9 Foods under 100 Calories ...](https://weightloss.allwomenstalk.com/foods-under-100-calories/)
-- [10 Quick Healthy Ways to Lose Weight ...](https://vityle.com/quick-healthy-ways-to-lose-weight/)
+- [7 Ways to Get the Most out of Your Weekly Servings of Fish](https://food.allwomenstalk.com/ways-to-get-the-most-out-of-your-weekly-servings-of-fish/)
+- [How do You Avoid Unhealthy Temptations at the Grocery Store?](https://diet.allwomenstalk.com/how-do-you-avoid-unhealthy-temptations-at-the-grocery-store/)
+- [The 7 Habits of Healthy Eaters That You Need to Know](https://diet.allwomenstalk.com/the-habits-of-healthy-eaters-that-you-need-to-know/)
+- [How to Stay Your Healthiest when Going through the Drive-Thru](https://food.allwomenstalk.com/how-to-stay-your-healthiest-when-going-through-the-drive-thru/)
+- [9 Foods under 100 Calories](https://weightloss.allwomenstalk.com/foods-under-100-calories/)
+- [10 Quick Healthy Ways to Lose Weight](https://vityle.com/quick-healthy-ways-to-lose-weight/)
 
 ## Site Information
 

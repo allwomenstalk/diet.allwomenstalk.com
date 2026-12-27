@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Deal with Eating Differently than Others ..."
-description: "Be Confident; Ignore Criticism; Give Your Testimony; Address Concerns; Be Open for Discussion"
+title: "7 Ways to Deal with Eating Differently than Others"
+description: "As someone who is in her third year of an eating disorder recovery, I can tell you that I'm more than familiar with having to learn many ways to deal…"
 url: "https://diet.allwomenstalk.com/ways-to-deal-with-eating-differently-than-others/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2024-02-03"
 ---
 
-# 7 Ways to Deal with Eating Differently than Others ...
+# 7 Ways to Deal with Eating Differently than Others
 
 As someone who is in her third year of an eating disorder recovery, I can tell you that I'm more than familiar with having to learn many ways to deal with eating differently than others. As a health food nut, nutrition major, and someone going through this recovery struggle, it can be so tough dealing with social situations, or even family situations where food is concerned. First, there’s the issue of me trying to eat healthy and get enough calories, while knowing that others might think I’m “dieting.” Because I choose not to eat junk food or a cheeseburger, people often see me as “perfectionist,” or someone who has a “problem.” The thing is, you can still choose to eat healthy, and even differently than others, without it becoming a social problem. Case in point? Though I eat the opposite of my family, I still eat with them and have stopped isolating myself from meal times because I eat differently. I also follow some ways to deal with eating differently than others that I began implementing three years ago at the beginning of my recovery. It wasn’t easy, but I found it to be very effective, and people accept me better for it, than me getting defensive. I hope they help you too, if you eat differently than your friends, family, or co-workers.
 
@@ -42,18 +42,18 @@ If you eat differently than others, how do you deal with it? I know it can be to
 
 ## Related Posts
 
-- [how to eat healthy at chinese restaurant](https://food.allwomenstalk.com/tips-for-eating-healthy-at-a-chinese-restaurant/)
-- [coconut flour side effects](https://health.allwomenstalk.com/ways-coconut-flour-can-help-you-ditch-those-sugar-cravings/)
-- [how to avoid food temptation](https://diet.allwomenstalk.com/ways-to-resist-temptation-when-it-comes-to-food/)
-- [cooking yourself thin recipes](https://diet.allwomenstalk.com/simple-ways-to-cook-yourself-thin/)
-- [food for extremely picky eaters toddler](https://food.allwomenstalk.com/tips-for-picky-eaters-to-get-them-to-enjoy-their-food/)
-- [eating healthy in disney world](https://food.allwomenstalk.com/ways-to-eat-healthy-at-disney-world/)
 - [navigate grocery store](https://lifestyle.allwomenstalk.com/simple-steps-for-navigating-through-the-grocery-store/)
+- [cooking yourself thin recipes](https://diet.allwomenstalk.com/simple-ways-to-cook-yourself-thin/)
+- [how to avoid food temptation](https://diet.allwomenstalk.com/ways-to-resist-temptation-when-it-comes-to-food/)
+- [coconut flour side effects](https://health.allwomenstalk.com/ways-coconut-flour-can-help-you-ditch-those-sugar-cravings/)
+- [eating healthy in disney world](https://food.allwomenstalk.com/ways-to-eat-healthy-at-disney-world/)
 - [apple festival chicago](https://food.allwomenstalk.com/different-ways-to-eat-an-apple-a-day/)
 - [how to get your mind off eating](https://diet.allwomenstalk.com/ways-to-take-your-mind-off-food-when-youre-not-really-hungry/)
 - [tricks for eating less](https://diet.allwomenstalk.com/tricks-to-help-you-eat-less-all-day-long/)
-- [7 Tips on Eating Well ...](https://allwomenstalk.com/7-tips-on-eating-well/)
-- [7 Ways to Curb Cravings ...](https://diet.allwomenstalk.com/ways-to-curb-cravings/)
+- [how to eat healthy at chinese restaurant](https://food.allwomenstalk.com/tips-for-eating-healthy-at-a-chinese-restaurant/)
+- [food for extremely picky eaters toddler](https://food.allwomenstalk.com/tips-for-picky-eaters-to-get-them-to-enjoy-their-food/)
+- [7 Tips on Eating Well](https://allwomenstalk.com/7-tips-on-eating-well/)
+- [7 Ways to Curb Cravings](https://diet.allwomenstalk.com/ways-to-curb-cravings/)
 
 ## Site Information
 

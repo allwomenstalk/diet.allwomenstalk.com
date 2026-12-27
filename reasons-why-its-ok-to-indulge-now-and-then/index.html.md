@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons Why It's OK to Indulge Now and then ..."
-description: "It Stops Feelings of Deprivation; It Satisfies Cravings; It’s Fun; It Makes You Happy; It’s a Reward"
+title: "7 Reasons Why It's OK to Indulge Now and then"
+description: "If you are dieting or just normally eat healthy, it’s important to understand why it’s OK to indulge once in awhile."
 url: "https://diet.allwomenstalk.com/reasons-why-its-ok-to-indulge-now-and-then/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2014-01-14"
 ---
 
-# 7 Reasons Why It's OK to Indulge Now and then ...
+# 7 Reasons Why It's OK to Indulge Now and then
 
 If you are dieting or just normally eat healthy, it’s important to understand why it’s OK to indulge once in awhile. No, you absolutely do not have to give up your [favorite foods](https://food.allwomenstalk.com/cuisines-of-the-world/), but it is vital to eat them in moderation. You’ll hear from many health experts that the occasional indulgence is actually beneficial in the long run. So check out these reasons why it’s OK to indulge, then get ready to enjoy it.
 
@@ -43,17 +43,17 @@ What do you indulge in? French fries are my indulgence. How do you keep it in mo
 ## Related Posts
 
 - [i will light candles this christmas](https://lifestyle.allwomenstalk.com/reasons-to-light-candles-more-often/)
-- [buying local art](https://lifestyle.allwomenstalk.com/reasons-to-buy-from-local-artists/)
-- [should i babysit](https://parenting.allwomenstalk.com/reasons-you-should-babysit/)
 - [moving accross country](https://lifestyle.allwomenstalk.com/wonderful-reasons-to-move-across-the-country/)
-- [festival sober](https://music.allwomenstalk.com/reasons-to-stay-sober-at-music-festivals/)
 - [ted ed why you should read](https://lifestyle.allwomenstalk.com/reasons-why-you-should-watch-ted-talks-more-often/)
-- [reasons to do pilates](https://fitness.allwomenstalk.com/convincing-reasons-to-do-pilates/)
 - [benefits of the library](https://books.allwomenstalk.com/benefits-of-going-to-your-local-libray/)
+- [reasons to do pilates](https://fitness.allwomenstalk.com/convincing-reasons-to-do-pilates/)
+- [should i babysit](https://parenting.allwomenstalk.com/reasons-you-should-babysit/)
 - [is scouts good for my son](https://parenting.allwomenstalk.com/reasons-your-son-should-be-a-boy-scout/)
+- [buying local art](https://lifestyle.allwomenstalk.com/reasons-to-buy-from-local-artists/)
+- [festival sober](https://music.allwomenstalk.com/reasons-to-stay-sober-at-music-festivals/)
 - [working out while on vacation](https://fitness.allwomenstalk.com/reasons-to-workout-while-on-vacation/)
-- [8 Ways to Reward Yourself when on a Diet ...](https://weightloss.allwomenstalk.com/ways-to-reward-yourself-when-on-a-diet/)
-- [8 Times when It's OK to Cheat on Your Diet ...](https://diet.allwomenstalk.com/times-when-its-ok-to-cheat-on-your-diet/)
+- [8 Ways to Reward Yourself when on a Diet](https://weightloss.allwomenstalk.com/ways-to-reward-yourself-when-on-a-diet/)
+- [8 Times when It's OK to Cheat on Your Diet](https://diet.allwomenstalk.com/times-when-its-ok-to-cheat-on-your-diet/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Essential Info on 6 Vitamins You Need in Your Diet ..."
-description: "Vitamin a; Vitamin B6; Vitamin B12; Vitamin C; Vitamin D"
+title: "Essential Info on 6 Vitamins You Need in Your Diet"
+description: "You're about to find out the 101 on the major vitamins you need in your diet . Many Americans don't have a very well-rounded dit."
 url: "https://diet.allwomenstalk.com/the-101-on-the-major-vitamins-you-need-in-your-diet/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Essential Info on 6 Vitamins You Need in Your Diet ...
+# Essential Info on 6 Vitamins You Need in Your Diet
 
 You're about to find out **the 101 on the major vitamins you need in your diet**. Many Americans don't have a very well-rounded dit.
 
@@ -40,18 +40,18 @@ Many find vitamin E in the foods in they eat. Medline Plus says vitamin E can be
 
 ## Related Posts
 
-- [How to save a Life: Signs of a Heart Attack in Wom...](https://health.allwomenstalk.com/signs-of-a-heart-attack-in-women/)
-- [Common Disabilities We Should All Know ...](https://health.allwomenstalk.com/common-disabilities-everyone-should-be-aware-of/)
-- [5 Doctor's Appointments You Shouldn't Skip ...](https://health.allwomenstalk.com/doctors-appointments-you-should-not-skip/)
-- [Important Facts about Condoms Every Girl Should Kn...](https://love.allwomenstalk.com/facts-about-condoms/)
-- [How Augmented Reality is Transforming Healthcare �...](https://health.allwomenstalk.com/how-augmented-reality-is-changing-health-care/)
-- [Basic Rules for Prime Oral Health ...](https://health.allwomenstalk.com/the-rules-of-basic-oral-health/)
-- [10 Things to Know about Collagen Supplements ...](https://skincare.allwomenstalk.com/things-to-know-about-collagen-supplements/)
-- [The 5 Secrets to Lifelong ⏳ Health 🤒 Everyone Nee...](https://health.allwomenstalk.com/secrets-to-lifelong-health/)
-- [Important Things to Know about Ocular Migraines .....](https://health.allwomenstalk.com/things-you-should-know-about-ocular-migraines/)
-- [6 Things to Consider to Know if Lipo is Right for ...](https://weightloss.allwomenstalk.com/how-to-decide-if-liposuction-is-for-you/)
-- [7 Vitamins You Might Be Lacking ...](https://health.allwomenstalk.com/vitamins-you-might-be-lacking/)
-- [6 Vitamins You Should Take ...](https://allwomenstalk.com/7-vitamins-you-should-take/)
+- [How to save a Life: Signs of a Heart Attack in Women](https://health.allwomenstalk.com/signs-of-a-heart-attack-in-women/)
+- [Important Facts about Condoms Every Girl Should Know](https://love.allwomenstalk.com/facts-about-condoms/)
+- [The 5 Secrets to Lifelong ⏳ Health 🤒 Everyone Needs to Know](https://health.allwomenstalk.com/secrets-to-lifelong-health/)
+- [Important Things to Know about Ocular Migraines](https://health.allwomenstalk.com/things-you-should-know-about-ocular-migraines/)
+- [Basic Rules for Prime Oral Health](https://health.allwomenstalk.com/the-rules-of-basic-oral-health/)
+- [How Augmented Reality is Transforming Healthcare 🤒](https://health.allwomenstalk.com/how-augmented-reality-is-changing-health-care/)
+- [6 Things to Consider to Know if Lipo is Right for You](https://weightloss.allwomenstalk.com/how-to-decide-if-liposuction-is-for-you/)
+- [5 Doctor's Appointments You Shouldn't Skip](https://health.allwomenstalk.com/doctors-appointments-you-should-not-skip/)
+- [10 Things to Know about Collagen Supplements](https://skincare.allwomenstalk.com/things-to-know-about-collagen-supplements/)
+- [Common Disabilities We Should All Know](https://health.allwomenstalk.com/common-disabilities-everyone-should-be-aware-of/)
+- [7 Vitamins You Might Be Lacking](https://health.allwomenstalk.com/vitamins-you-might-be-lacking/)
+- [6 Vitamins You Should Take](https://allwomenstalk.com/7-vitamins-you-should-take/)
 
 ## Site Information
 

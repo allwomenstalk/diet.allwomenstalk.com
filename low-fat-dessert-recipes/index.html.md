@@ -1,12 +1,12 @@
 ---
-title: "7 Low Fat Dessert Recipes ..."
-description: "Ginger Cake; Coconut Crème Caramel with Pineapple Concassé; Cream Cheese Brownies; Double Caramel Turtle Cake; Basil Plum Granita"
+title: "7 Low Fat Dessert Recipes"
+description: "There’s a reason I subscribe to Cooking Light magazine: their low fat dessert recipes are the best!"
 url: "https://diet.allwomenstalk.com/low-fat-dessert-recipes/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Low Fat Dessert Recipes ...
+# 7 Low Fat Dessert Recipes
 
 There’s a reason I subscribe to Cooking Light magazine: their low fat dessert recipes are the best! They’re always delicious, easy to prepare, and so unique! They refuse to use egg substitutes or apple puree, since those both have a big impact on taste and texture, and instead use low-fat ingredients to make spectacular desserts. If you’re ready to treat your sweet tooth to something decadent, without wrecking your diet, keep reading! Here are 7 of Cooking Light’s low fat dessert recipes. Notice that all of them have fewer than 10 grams of fat per serving.
 
@@ -65,18 +65,18 @@ Top Photo Credit: _Jurga M._
 
 ## Related Posts
 
-- [7 Cool Recipes to Try ...](https://cooking.allwomenstalk.com/7-cool-recipes-to-try/)
-- [8 Low Fat Dessert Ideas ...](https://thecrepescafe.com/low-fat-dessert-ideas/)
-- [7 Best No Bake Desserts ...](https://cooking.allwomenstalk.com/best-no-bake-desserts/)
-- [7 Top Vegan Desserts ...](https://cooking.allwomenstalk.com/top-vegan-desserts/)
-- [8 Amazingly Low-Fat Desserts for Health-Conscious ...](https://diet.allwomenstalk.com/amazingly-low-fat-desserts-for-health-conscious-eaters/)
-- [7 Top Chocolate Dessert Ideas ...](https://desserts.allwomenstalk.com/top-chocolate-dessert-ideas/)
-- [7 Organic Desserts to Indulge in ...](https://thecrepescafe.com/7-organic-desserts-to-indulge-in/)
-- [8 Low-Fat Sweet Treats ...](https://allwomenstalk.com/8-low-fat-sweet-treats/)
-- [7 Low-Fat Salty Treats ...](https://allwomenstalk.com/7-low-fat-salty-treats/)
-- [7 Low Calorie Fruit Dessert Recipes ...](https://food.allwomenstalk.com/low-calorie-fruit-dessert-recipes/)
-- [8 Delicious Healthy Desserts ...](https://health.allwomenstalk.com/delicious-healthy-desserts/)
-- [7 Yummy Desserts to Make with Candy ...](https://thecrepescafe.com/yummy-desserts-to-make-with-candy/)
+- [7 Cool Recipes to Try](https://cooking.allwomenstalk.com/7-cool-recipes-to-try/)
+- [8 Low Fat Dessert Ideas](https://thecrepescafe.com/low-fat-dessert-ideas/)
+- [7 Best No Bake Desserts](https://cooking.allwomenstalk.com/best-no-bake-desserts/)
+- [7 Top Vegan Desserts](https://cooking.allwomenstalk.com/top-vegan-desserts/)
+- [8 Amazingly Low-Fat Desserts for Health-Conscious Eaters](https://diet.allwomenstalk.com/amazingly-low-fat-desserts-for-health-conscious-eaters/)
+- [7 Top Chocolate Dessert Ideas](https://desserts.allwomenstalk.com/top-chocolate-dessert-ideas/)
+- [7 Organic Desserts to Indulge in](https://thecrepescafe.com/7-organic-desserts-to-indulge-in/)
+- [8 Low-Fat Sweet Treats](https://allwomenstalk.com/8-low-fat-sweet-treats/)
+- [7 Low-Fat Salty Treats](https://allwomenstalk.com/7-low-fat-salty-treats/)
+- [7 Low Calorie Fruit Dessert Recipes](https://food.allwomenstalk.com/low-calorie-fruit-dessert-recipes/)
+- [8 Delicious Healthy Desserts](https://health.allwomenstalk.com/delicious-healthy-desserts/)
+- [7 Yummy Desserts to Make with Candy](https://thecrepescafe.com/yummy-desserts-to-make-with-candy/)
 
 ## Site Information
 

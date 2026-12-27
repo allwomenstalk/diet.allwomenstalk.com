@@ -1,12 +1,12 @@
 ---
-title: "12 Swaps to Make You Thinner ..."
-description: "Save 110 Calories, 15.2g Fat; Save 295 Calories, 18.9g Fat; Save 60 Calories, 0.7g Fat; Save 99 Calories; Save 258 Calories, 16.8g Fat"
+title: "12 Swaps to Make You Thinner"
+description: "There are times when you don’t want to go on a diet but think you need to lose just a few pounds and there are times when you just think your diet can be…"
 url: "https://diet.allwomenstalk.com/swaps-to-make-you-thinner/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 12 Swaps to Make You Thinner ...
+# 12 Swaps to Make You Thinner
 
 There are times when you don’t want to go on a diet but think you need to lose just a few pounds and there are times when you just think your diet can be a little healthier. By making a few changes and some simple alternative choices you can decrease your calorie intake and lose 2lb a week. For example using semi-skimmed milk in your coffee instead of full fat milk will save you 3 calories per cup. Not a lot, but it all adds up.
 
@@ -66,18 +66,18 @@ Top Photo Credit: [damopabe](https://www.flickr.com/photos/damopabe/2844088048/)
 
 ## Related Posts
 
-- [8 Weight Loss Links to Stalk ...](https://diet.allwomenstalk.com/weight-loss-links-to-stalk/)
-- [20 Diet and Exercise Tips That Work ...](https://vityle.com/diet-and-exercise-tips-that-work/)
-- [20 Amazingly Effective Tips on How to Gain Weight ...](https://health.allwomenstalk.com/amazingly-effective-tips-on-how-to-gain-weight-fast/)
+- [8 Healthy Foods for a Successful Weight Loss](https://diet.allwomenstalk.com/healthy-foods-for-a-successful-weight-loss/)
+- [20 Diet and Exercise Tips That Work](https://vityle.com/diet-and-exercise-tips-that-work/)
+- [8 Weight Loss Links to Stalk](https://diet.allwomenstalk.com/weight-loss-links-to-stalk/)
 - [holistic metabolism boosters](https://diet.allwomenstalk.com/natural-metabolism-boosters-that-work-100/)
-- [3 Overweight Beginner Running Tips ...](https://health.allwomenstalk.com/overweight-beginner-running-tips/)
-- [4 Tips for Maximum Weight Loss Running Results ...](https://fitene.com/tips-for-maximum-weight-loss-running-results/)
-- [8 Healthy Foods for a Successful Weight Loss ...](https://diet.allwomenstalk.com/healthy-foods-for-a-successful-weight-loss/)
-- [8 Fabulous Tips for Losing Weight in a Week ...](https://health.allwomenstalk.com/fabulous-tips-for-losing-weight-in-a-week/)
+- [3 Overweight Beginner Running Tips](https://health.allwomenstalk.com/overweight-beginner-running-tips/)
+- [20 Amazingly Effective Tips on How to Gain Weight Fast](https://health.allwomenstalk.com/amazingly-effective-tips-on-how-to-gain-weight-fast/)
+- [4 Tips for Maximum Weight Loss Running Results](https://fitene.com/tips-for-maximum-weight-loss-running-results/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/steps-for-healthy-weight-gain/)
-- [5 Tips to Winning the Weight Loss Battle...](https://health.allwomenstalk.com/tips-to-winning-the-weight-loss-battle/)
-- [12 Best Ways to Lose Weight ...](https://allwomenstalk.com/12-best-ways-to-lose-weight/)
-- [12 Easy Ways to Not Put Weight during Holidays ...](https://allwomenstalk.com/12-easy-ways-not-to-put-weight-during-holidays/)
+- [5 Tips to Winning the Weight Loss Battle](https://health.allwomenstalk.com/tips-to-winning-the-weight-loss-battle/)
+- [8 Fabulous Tips for Losing Weight in a Week](https://health.allwomenstalk.com/fabulous-tips-for-losing-weight-in-a-week/)
+- [12 Best Ways to Lose Weight](https://allwomenstalk.com/12-best-ways-to-lose-weight/)
+- [12 Easy Ways to Not Put Weight during Holidays](https://allwomenstalk.com/12-easy-ways-not-to-put-weight-during-holidays/)
 
 ## Site Information
 

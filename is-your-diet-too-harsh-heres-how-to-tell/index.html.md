@@ -1,12 +1,12 @@
 ---
-title: "How to Tell if Your Diet is Too Harsh for Your Body ..."
-description: "Do You Avoid Eating with Other People; You're Not Feeling 100%; Have You Cut a Lot of Foods out of Your Diet; You're Losing Weight Very Fast"
+title: "How to Tell if Your Diet is Too Harsh for Your Body"
+description: "It's good to eat well and avoid junk food, but some people take it too far and cut too many foods out of their diet."
 url: "https://diet.allwomenstalk.com/is-your-diet-too-harsh-heres-how-to-tell/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Tell if Your Diet is Too Harsh for Your Body ...
+# How to Tell if Your Diet is Too Harsh for Your Body
 
 It's good to eat well and avoid junk food, but some people take it too far and cut too many foods out of their diet. And this can be unhealthy in its own way. Eating a diet that's too harsh can mean you don't get the essential nutrients that your body needs, which is both physically and mentally unhealthy. These are some indications that your diet could be too extreme …
 
@@ -42,18 +42,18 @@ While it's good to eat a healthy diet, you shouldn't be too extreme. So make sur
 
 ## Related Posts
 
-- [7 Struggles That Exist after Hitting Your Weight L...](https://weightloss.allwomenstalk.com/struggles-that-exist-after-hitting-your-weight-loss-goal/)
+- [The Truth on Sports Drinks and Why You Should Ditch Them Today!](https://health.allwomenstalk.com/heres-why-you-should-ditch-sports-drinks/)
+- [Foods That Might Be Hindering Your Weight Loss Efforts](https://weightloss.allwomenstalk.com/you-wont-lose-weight-if-you-keep-eating-these-foods/)
+- [This is How Soda Makes You Gain Weight for Girl Who Just Can't Quit](https://diet.allwomenstalk.com/how-does-soda-make-you-gain-weight/)
 - [eating small meals throughout the day](https://diet.allwomenstalk.com/why-you-should-eat-several-small-meals-throughout-the-day/)
-- [The Truth on Sports Drinks and Why You Should Ditc...](https://health.allwomenstalk.com/heres-why-you-should-ditch-sports-drinks/)
-- [Foods That Might Be Hindering Your Weight Loss Eff...](https://weightloss.allwomenstalk.com/you-wont-lose-weight-if-you-keep-eating-these-foods/)
-- [This is How Soda Makes You Gain Weight for Girl Wh...](https://diet.allwomenstalk.com/how-does-soda-make-you-gain-weight/)
-- [Are You Eating Enough to Fuel Your Workout ?](https://fitness.allwomenstalk.com/are-you-eating-enough-to-fuel-your-workout/)
-- [7 Ways to Combat Your Workout Ruining Your Diet .....](https://weightloss.allwomenstalk.com/ways-to-combat-your-workout-ruining-your-diet/)
+- [7 Ways to Combat Your Workout Ruining Your Diet](https://weightloss.allwomenstalk.com/ways-to-combat-your-workout-ruining-your-diet/)
 - [what food cravings mean emotionally](https://food.allwomenstalk.com/what-your-food-cravings-say-about-you/)
-- [7 Difficult Diet Decisions for Those Who Want to L...](https://weightloss.allwomenstalk.com/difficult-diet-decisions-for-those-who-want-to-lose-weight/)
-- [Avoid These 7 People when You're Trying to Lose We...](https://weightloss.allwomenstalk.com/avoid-these-people-when-youre-trying-to-lose-weight/)
-- [7 Signs That Your Diet Has Gone Too Far ...](https://diet.allwomenstalk.com/signs-that-your-diet-has-gone-too-far/)
-- [7 Reasons the Paleo Diet Isn't for Everyone and Ho...](https://diet.allwomenstalk.com/reasons-the-paleo-diet-isnt-for-everyone-and-how-to-decide-if-it-will-work-for-you/)
+- [7 Difficult Diet Decisions for Those Who Want to Lose Weight](https://weightloss.allwomenstalk.com/difficult-diet-decisions-for-those-who-want-to-lose-weight/)
+- [7 Struggles That Exist after Hitting Your Weight Loss Goal](https://weightloss.allwomenstalk.com/struggles-that-exist-after-hitting-your-weight-loss-goal/)
+- [Are You Eating Enough to Fuel Your Workout ?](https://fitness.allwomenstalk.com/are-you-eating-enough-to-fuel-your-workout/)
+- [Avoid These 7 People when You're Trying to Lose Weight](https://weightloss.allwomenstalk.com/avoid-these-people-when-youre-trying-to-lose-weight/)
+- [7 Signs That Your Diet Has Gone Too Far](https://diet.allwomenstalk.com/signs-that-your-diet-has-gone-too-far/)
+- [7 Reasons the Paleo Diet Isn't for Everyone and How to Decide if It Will Work for You](https://diet.allwomenstalk.com/reasons-the-paleo-diet-isnt-for-everyone-and-how-to-decide-if-it-will-work-for-you/)
 
 ## Site Information
 

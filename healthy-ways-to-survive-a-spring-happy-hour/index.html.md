@@ -1,12 +1,12 @@
 ---
-title: "7 Healthy Ways to Survive a Spring Happy Hour ..."
-description: "Eat a Snack before You Go; Try Walking to the Bar; Use Club Soda as a Mixer; Drink Water in between Drinks; Avoid Salty or Fried Appetizers"
+title: "7 Healthy Ways to Survive a Spring Happy Hour"
+description: "One of the events everyone looks forward to is a spring happy hour."
 url: "https://diet.allwomenstalk.com/healthy-ways-to-survive-a-spring-happy-hour/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2014-04-10"
 ---
 
-# 7 Healthy Ways to Survive a Spring Happy Hour ...
+# 7 Healthy Ways to Survive a Spring Happy Hour
 
 One of the events everyone looks forward to is a spring happy hour. The sun is shining, there’s not a cloud in the sky, and the bar patio is just begging you to enjoy your drink outside. Sometimes, we might think that a spring happy hour can’t fit into our weight loss or health goals as we prepare for bikini season, but all it takes is tweaking a few drink recipes and modifying a few habits. This way you can enjoy your happy hour without having to slave away at the gym the next day. To survive happy hours and other social events this season, try these seven easy tips.
 
@@ -42,18 +42,18 @@ Dieting doesn’t need to be anti-social. Just because bikini season is around t
 
 ## Related Posts
 
+- [7 Slimming Ingredients to Add to Your Summer Drinks](https://diet.allwomenstalk.com/slimming-ingredients-to-add-to-your-summer-drinks/)
+- [7 Make-your-own Sports and Energy Drinks](https://food.allwomenstalk.com/make-your-own-sports-and-energy-drinks/)
+- [7 Napa Valley Wines You Can Tempt Your Palate with](https://food.allwomenstalk.com/napa-valley-wines-you-can-tempt-your-palate-with/)
+- [7 Kid Friendly Smoothies That Adults Will Love Too](https://food.allwomenstalk.com/kid-friendly-smoothies-that-adults-will-love-too/)
+- [If You Are Juicing, These Juicing Secrets Will Make a World of a Difference](https://diet.allwomenstalk.com/secrets-of-detox-juicing/)
 - [witty mugs](https://funny.allwomenstalk.com/witty-mugs-to-have-your-morning-coffee-or-tea-in/)
-- [7 Make-your-own Sports and Energy Drinks ...](https://food.allwomenstalk.com/make-your-own-sports-and-energy-drinks/)
-- [7 Ways to Drink Safely in the Holidays ...](https://health.allwomenstalk.com/ways-to-drink-safely-in-the-holidays/)
-- [7 Things You Should Know about Drinking Juice ...](https://food.allwomenstalk.com/things-you-should-know-about-drinking-juice/)
-- [7 Kid Friendly Smoothies That Adults Will Love Too...](https://food.allwomenstalk.com/kid-friendly-smoothies-that-adults-will-love-too/)
-- [If You Are Juicing, These Juicing Secrets Will Mak...](https://diet.allwomenstalk.com/secrets-of-detox-juicing/)
+- [Curb Your Monthly Cravings with Feeling Beverages](https://food.allwomenstalk.com/beverages-that-curb-your-appetite-during-monthly-cravings/)
 - [fruit merge all combinations](https://food.allwomenstalk.com/tantalizing-fruit-smoothies-to-make-your-day/)
-- [7 Slimming Ingredients to Add to Your Summer Drink...](https://diet.allwomenstalk.com/slimming-ingredients-to-add-to-your-summer-drinks/)
-- [7 Napa Valley Wines You Can Tempt Your Palate with...](https://food.allwomenstalk.com/napa-valley-wines-you-can-tempt-your-palate-with/)
-- [Curb Your Monthly Cravings with Feeling Beverages ...](https://food.allwomenstalk.com/beverages-that-curb-your-appetite-during-monthly-cravings/)
-- [10 Simple but Surefire Tips for Responsible Drinki...](https://health.allwomenstalk.com/simple-but-surefire-tips-for-responsible-drinking-during-the-holiday-season/)
-- [7 Sure Ways to Have Fun without Drinking ...](https://allwomenstalk.com/8-sure-ways-to-have-fun-without-drinking/)
+- [7 Ways to Drink Safely in the Holidays](https://health.allwomenstalk.com/ways-to-drink-safely-in-the-holidays/)
+- [7 Things You Should Know about Drinking Juice](https://food.allwomenstalk.com/things-you-should-know-about-drinking-juice/)
+- [10 Simple but Surefire Tips for Responsible Drinking during the Holiday Season](https://health.allwomenstalk.com/simple-but-surefire-tips-for-responsible-drinking-during-the-holiday-season/)
+- [7 Sure Ways to Have Fun without Drinking](https://allwomenstalk.com/8-sure-ways-to-have-fun-without-drinking/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Delicious Holiday Treats under 200 Calories ..."
-description: "Hot Chocolate with Skim Milk; Cake Pops; A Piece of Fudge; Gingerbread Men; A Handful of Chex Mix"
+title: "7 Delicious Holiday Treats under 200 Calories"
+description: "Are you dreaming of holiday treats under 200 calories? I don’t blame you."
 url: "https://diet.allwomenstalk.com/delicious-holiday-treats-under-200-calories/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Delicious Holiday Treats under 200 Calories ...
+# 7 Delicious Holiday Treats under 200 Calories
 
 Are you dreaming of holiday treats under 200 calories? I don’t blame you. You shouldn’t have to miss out on all the fun stuff just because you’re on a diet or trying to live a healthier lifestyle. Those are good goals but a treat now and then is okay, too. These are holiday treats under 200 calories that you can enjoy without feeling guilty.
 
@@ -54,18 +54,18 @@ These are 7 holiday treats you can enjoy under 200 calories. What’s your favor
 
 ## Related Posts
 
-- [9 Foods under 100 Calories ...](https://weightloss.allwomenstalk.com/foods-under-100-calories/)
-- [7 Delicious Desserts under 200 Calories ...](https://cooking.allwomenstalk.com/delicious-desserts-under-200-calories/)
-- [9 Quick & Easy Low Calorie Holiday Treats ...](https://cooking.allwomenstalk.com/quick-easy-low-calorie-holiday-treats/)
-- [6 Tasty Frozen Treats under 200 Calories ...](https://lifestyle.allwomenstalk.com/tasty-frozen-treats-under-200-calories/)
-- [10 Delicious Desserts with Least Calories ...](https://allwomenstalk.com/delicious-desserts-with-least-calories/)
-- [8 Low-Fat Sweet Treats ...](https://allwomenstalk.com/8-low-fat-sweet-treats/)
-- [7 Low-Fat Salty Treats ...](https://allwomenstalk.com/7-low-fat-salty-treats/)
-- [7 Yummy Christmas Treats ...](https://allwomenstalk.com/7-yummy-christmas-treats/)
-- [9 Delicious Holiday Desserts ...](https://allwomenstalk.com/9-delicious-holiday-desserts/)
-- [7 Best Homemade Holiday Treats ...](https://allwomenstalk.com/7-best-homemade-holiday-treats/)
-- [7 Best Low Cal Treats ...](https://weightloss.allwomenstalk.com/best-low-cal-treats/)
-- [7 Low Calorie Fruit Dessert Recipes ...](https://food.allwomenstalk.com/low-calorie-fruit-dessert-recipes/)
+- [9 Foods under 100 Calories](https://weightloss.allwomenstalk.com/foods-under-100-calories/)
+- [7 Delicious Desserts under 200 Calories](https://cooking.allwomenstalk.com/delicious-desserts-under-200-calories/)
+- [9 Quick & Easy Low Calorie Holiday Treats](https://cooking.allwomenstalk.com/quick-easy-low-calorie-holiday-treats/)
+- [6 Tasty Frozen Treats under 200 Calories](https://lifestyle.allwomenstalk.com/tasty-frozen-treats-under-200-calories/)
+- [10 Delicious Desserts with Least Calories](https://allwomenstalk.com/delicious-desserts-with-least-calories/)
+- [8 Low-Fat Sweet Treats](https://allwomenstalk.com/8-low-fat-sweet-treats/)
+- [7 Low-Fat Salty Treats](https://allwomenstalk.com/7-low-fat-salty-treats/)
+- [7 Yummy Christmas Treats](https://allwomenstalk.com/7-yummy-christmas-treats/)
+- [9 Delicious Holiday Desserts](https://allwomenstalk.com/9-delicious-holiday-desserts/)
+- [7 Best Homemade Holiday Treats](https://allwomenstalk.com/7-best-homemade-holiday-treats/)
+- [7 Best Low Cal Treats](https://weightloss.allwomenstalk.com/best-low-cal-treats/)
+- [7 Low Calorie Fruit Dessert Recipes](https://food.allwomenstalk.com/low-calorie-fruit-dessert-recipes/)
 
 ## Site Information
 

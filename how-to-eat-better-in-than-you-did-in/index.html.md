@@ -1,12 +1,12 @@
 ---
-title: "How to Eat Better in 2019 than You Did in 2018 ..."
-description: "Drink More Water; Don't do the Diet; Don't Skip Breakfast; Eat More Often; Don't Buy It"
+title: "How to Eat Better in 2019 than You Did in 2018"
+description: "If one of your New Year's resolutions was to enjoy a more healthful diet, you might be feeling a little overwhelmed (and deprived) right now."
 url: "https://diet.allwomenstalk.com/how-to-eat-better-in-than-you-did-in/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2019-01-13"
 ---
 
-# How to Eat Better in 2019 than You Did in 2018 ...
+# How to Eat Better in 2019 than You Did in 2018
 
 If one of your New Year's resolutions was to enjoy a more healthful diet, you might be feeling a little overwhelmed (and deprived) right now. I know exactly how you feel! But no worries. Here are a few easy ways you can eat better in 2019 than you did in 2018, without deprivation.
 
@@ -50,18 +50,18 @@ See? Eating better doesn't have to mean giving up the tasty foods you love. A fe
 
 ## Related Posts
 
-- [Don't Let These Sneaky Menu Words Make You Eat Unh...](https://health.allwomenstalk.com/dont-let-these-sneaky-menu-words-make-you-eat-unhealthy/)
+- [Make Your Diet Easier to Stick to with These Simple Steps](https://weightloss.allwomenstalk.com/make-your-diet-easier-to-stick-to-with-these-simple-steps/)
 - [making a meal healthier involves eating foods in](https://food.allwomenstalk.com/how-to-cook-healthier-in-the-upcoming-year/)
-- [Make Your Diet Easier to Stick to with These Simpl...](https://weightloss.allwomenstalk.com/make-your-diet-easier-to-stick-to-with-these-simple-steps/)
-- [7 Ways to Reverse Bad Diet Decisions ...](https://weightloss.allwomenstalk.com/ways-to-reverse-bad-diet-decisions/)
-- [Here's How to Know if You Eat Enough Veggies ...](https://health.allwomenstalk.com/heres-how-to-know-if-you-eat-enough-veggies/)
+- [How to Make the Switch to Whole Grains for a Better Body](https://diet.allwomenstalk.com/how-to-make-the-switch-to-whole-grains-for-a-better-body/)
 - [how to curb cravings](https://weightloss.allwomenstalk.com/this-is-how-athletes-curb-their-food-cravings/)
-- [How to Make the Switch to Whole Grains for a Bette...](https://diet.allwomenstalk.com/how-to-make-the-switch-to-whole-grains-for-a-better-body/)
-- [Kick These Unhealthy Eating Habits to the Curb ...](https://money.allwomenstalk.com/kick-these-unhealthy-eating-habits-to-the-curb/)
-- [How to Eat Fish to Get Maximum Health Benefits ...](https://diet.allwomenstalk.com/how-to-eat-fish-to-get-maximum-health-benefits/)
-- [7 Healthy Things to do While Binge Watching 🤤 Net...](https://health.allwomenstalk.com/healthy-things-to-do-while-watching-netflix/)
-- [13 Ways to Eat Better in the New Year …](https://diet.allwomenstalk.com/ways-to-eat-better-in-the-new-year/)
-- [Top 9 Ways to Keep to Your Diet ...](https://diet.allwomenstalk.com/top-ways-to-keep-to-your-diet/)
+- [Here's How to Know if You Eat Enough Veggies](https://health.allwomenstalk.com/heres-how-to-know-if-you-eat-enough-veggies/)
+- [7 Ways to Reverse Bad Diet Decisions](https://weightloss.allwomenstalk.com/ways-to-reverse-bad-diet-decisions/)
+- [7 Healthy Things to do While Binge Watching 🤤 Netflix](https://health.allwomenstalk.com/healthy-things-to-do-while-watching-netflix/)
+- [Kick These Unhealthy Eating Habits to the Curb](https://money.allwomenstalk.com/kick-these-unhealthy-eating-habits-to-the-curb/)
+- [Don't Let These Sneaky Menu Words Make You Eat Unhealthy](https://health.allwomenstalk.com/dont-let-these-sneaky-menu-words-make-you-eat-unhealthy/)
+- [How to Eat Fish to Get Maximum Health Benefits](https://diet.allwomenstalk.com/how-to-eat-fish-to-get-maximum-health-benefits/)
+- [13 Ways to Eat Better in the New Year](https://diet.allwomenstalk.com/ways-to-eat-better-in-the-new-year/)
+- [Top 9 Ways to Keep to Your Diet](https://diet.allwomenstalk.com/top-ways-to-keep-to-your-diet/)
 
 ## Site Information
 

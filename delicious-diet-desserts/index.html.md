@@ -1,12 +1,12 @@
 ---
-title: "7 Delicious Diet Desserts ..."
-description: "Vegan Banana Peanut Butter Ice Cream; Honey Baked Pears; Indoor S’mores; Lemon Cake; Diet Coke Brownies"
+title: "7 Delicious Diet Desserts"
+description: "These diet desserts are the only way I can keep my sweet tooth under control without totally wrecking my diet."
 url: "https://diet.allwomenstalk.com/delicious-diet-desserts/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Delicious Diet Desserts ...
+# 7 Delicious Diet Desserts
 
 These diet desserts are the only way I can keep my sweet tooth under control without totally wrecking my diet. These aren’t your bland or flavor-lacking diet desserts; these are tasty, decadent confections that will satisfy your desire for a sweet treat. Try a few of these diet desserts and let me know what you think.
 
@@ -157,18 +157,18 @@ When I make my own “healthier” desserts I try to keep one major thing in min
 
 ## Related Posts
 
-- [7 Delicious Desserts under 200 Calories ...](https://cooking.allwomenstalk.com/delicious-desserts-under-200-calories/)
-- [7 Top Vegan Desserts ...](https://cooking.allwomenstalk.com/top-vegan-desserts/)
-- [8 Chocolate Desserts for Those on a Diet ...](https://diet.allwomenstalk.com/chocolate-desserts-for-those-on-a-diet/)
-- [7 Low Fat Dessert Recipes ...](https://diet.allwomenstalk.com/low-fat-dessert-recipes/)
-- [9 Delightful and Easy-to-Make Desserts ...](https://food.allwomenstalk.com/delightful-and-easy-to-make-desserts/)
-- [7 Top Chocolate Dessert Ideas ...](https://desserts.allwomenstalk.com/top-chocolate-dessert-ideas/)
-- [10 Delicious Desserts with Least Calories ...](https://allwomenstalk.com/delicious-desserts-with-least-calories/)
-- [7 Organic Desserts to Indulge in ...](https://thecrepescafe.com/7-organic-desserts-to-indulge-in/)
-- [9 Delicious Holiday Desserts ...](https://allwomenstalk.com/9-delicious-holiday-desserts/)
-- [7 Low Calorie Fruit Dessert Recipes ...](https://food.allwomenstalk.com/low-calorie-fruit-dessert-recipes/)
-- [7 Sweet Dessert Food Trends ...](https://cooking.allwomenstalk.com/sweet-dessert-food-trends/)
-- [8 Delicious Healthy Desserts ...](https://health.allwomenstalk.com/delicious-healthy-desserts/)
+- [7 Delicious Desserts under 200 Calories](https://cooking.allwomenstalk.com/delicious-desserts-under-200-calories/)
+- [7 Top Vegan Desserts](https://cooking.allwomenstalk.com/top-vegan-desserts/)
+- [8 Chocolate Desserts for Those on a Diet](https://diet.allwomenstalk.com/chocolate-desserts-for-those-on-a-diet/)
+- [7 Low Fat Dessert Recipes](https://diet.allwomenstalk.com/low-fat-dessert-recipes/)
+- [9 Delightful and Easy-to-Make Desserts](https://food.allwomenstalk.com/delightful-and-easy-to-make-desserts/)
+- [7 Top Chocolate Dessert Ideas](https://desserts.allwomenstalk.com/top-chocolate-dessert-ideas/)
+- [10 Delicious Desserts with Least Calories](https://allwomenstalk.com/delicious-desserts-with-least-calories/)
+- [7 Organic Desserts to Indulge in](https://thecrepescafe.com/7-organic-desserts-to-indulge-in/)
+- [9 Delicious Holiday Desserts](https://allwomenstalk.com/9-delicious-holiday-desserts/)
+- [7 Low Calorie Fruit Dessert Recipes](https://food.allwomenstalk.com/low-calorie-fruit-dessert-recipes/)
+- [7 Sweet Dessert Food Trends](https://cooking.allwomenstalk.com/sweet-dessert-food-trends/)
+- [8 Delicious Healthy Desserts](https://health.allwomenstalk.com/delicious-healthy-desserts/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Things That Will Happen if You Eat Too Much Fast Food ..."
-description: "All Those Calories Can Lead to Lots of Weight Gain; Too Much Salty Fast Food is Bad for Your Heart; There Aren’t Enough Nutrients in Fast Food"
+title: "7 Things That Will Happen if You Eat Too Much Fast Food"
+description: "Fast food can be quite handy when time gets tight and you have to eat."
 url: "https://diet.allwomenstalk.com/things-that-will-happen-if-you-eat-too-much-fast-food/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things That Will Happen if You Eat Too Much Fast Food ...
+# 7 Things That Will Happen if You Eat Too Much Fast Food
 
 Fast food can be quite handy when time gets tight and you have to eat. I’ve been known to make a run to the drive-thru to feed my kids when I run out of time to cook something at home. The occasional fast food meal probably won’t hurt you, but make it a habit and you could be suffering a wide range of unpleasant consequences. If you’re a fast food addict, check out this information and I think you’ll be ready to make a switch in no time.
 
@@ -42,18 +42,18 @@ Do you notice any of these issues when you eat too much fast food? How do you cu
 
 ## Related Posts
 
-- [reverse freshman 15](https://weightloss.allwomenstalk.com/stress-not-these-cleanses-will-reverse-your-freshman-fifteen/)
-- [you cant outrun a bad diet](https://weightloss.allwomenstalk.com/the-real-reasons-why-you-cant-outrun-a-bad-diet/)
-- [girl that eats a lot](https://food.allwomenstalk.com/the-problems-for-girls-who-eat-a-lot/)
-- [what foods are totally fat free](https://diet.allwomenstalk.com/why-you-never-want-to-go-on-a-totally-fat-free-diet/)
-- [choose your belly](https://weightloss.allwomenstalk.com/unexpected-things-that-keep-your-belly-flabby/)
-- [am i skinny fat or skinny](https://fitness.allwomenstalk.com/do-you-suffer-from-skinny-fat-syndrome/)
-- [good fat comebacks](https://weightloss.allwomenstalk.com/comebacks-for-sneaks-trying-to-sabotage-your-weight-loss/)
 - [gear hormones gain mode](https://weightloss.allwomenstalk.com/causes-of-weight-gain-that-will-shock-you/)
+- [you cant outrun a bad diet](https://weightloss.allwomenstalk.com/the-real-reasons-why-you-cant-outrun-a-bad-diet/)
 - [is eating too much fruit bad for you](https://diet.allwomenstalk.com/can-eating-too-much-fruit-actually-be-a-bad-thing/)
+- [what foods are totally fat free](https://diet.allwomenstalk.com/why-you-never-want-to-go-on-a-totally-fat-free-diet/)
+- [reverse freshman 15](https://weightloss.allwomenstalk.com/stress-not-these-cleanses-will-reverse-your-freshman-fifteen/)
+- [am i skinny fat or skinny](https://fitness.allwomenstalk.com/do-you-suffer-from-skinny-fat-syndrome/)
 - [lose last 10 pounds](https://weightloss.allwomenstalk.com/why-those-last-pounds-are-the-hardest-to-lose/)
-- [7 Fast Foods to Avoid Altogether ...](https://diet.allwomenstalk.com/fast-foods-to-avoid-altogether/)
-- [8 Reasons to Avoid Fast Food ...](https://allwomenstalk.com/reasons-to-avoid-fast-food/)
+- [choose your belly](https://weightloss.allwomenstalk.com/unexpected-things-that-keep-your-belly-flabby/)
+- [good fat comebacks](https://weightloss.allwomenstalk.com/comebacks-for-sneaks-trying-to-sabotage-your-weight-loss/)
+- [girl that eats a lot](https://food.allwomenstalk.com/the-problems-for-girls-who-eat-a-lot/)
+- [7 Fast Foods to Avoid Altogether](https://diet.allwomenstalk.com/fast-foods-to-avoid-altogether/)
+- [8 Reasons to Avoid Fast Food](https://allwomenstalk.com/reasons-to-avoid-fast-food/)
 
 ## Site Information
 

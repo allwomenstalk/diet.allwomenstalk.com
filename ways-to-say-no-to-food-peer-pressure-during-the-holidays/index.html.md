@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Say No to Food Peer Pressure during the Holidays ..."
-description: "Ask the Host/Hostess What is Being Served; Eat Ahead of Time; Bring Healthy Dishes for Everyone; Distract Yourself Away from the Food; Hydrate More Often"
+title: "7 Ways to Say No to Food Peer Pressure during the Holidays"
+description: "Are you suffering from food peer pressure this holiday season? Food peer pressure is no joke by any means."
 url: "https://diet.allwomenstalk.com/ways-to-say-no-to-food-peer-pressure-during-the-holidays/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Say No to Food Peer Pressure during the Holidays ...
+# 7 Ways to Say No to Food Peer Pressure during the Holidays
 
 Are you suffering from food peer pressure this holiday season? Food peer pressure is no joke by any means. Between the holiday gatherings with family, friends, and coworkers, it’s easy to get tempted by all the naughty but nice foods and treats this season. Next time a holiday function occurs, try some of these tips so that you can enjoy the party without feeling any guilt over what you ate.
 
@@ -42,18 +42,18 @@ The holiday season doesn’t mean you need to bid your diet farewell! Play your 
 
 ## Related Posts
 
-- [7 Ways to Lower Your Cholesterol ...](https://health.allwomenstalk.com/ways-to-lower-your-cholesterol/)
-- [7 Ways to Eat Healthy during the Holidays ...](https://diet.allwomenstalk.com/ways-to-eat-healthy-during-the-holidays/)
-- [You Need to Adopt These 7 Ways to Get the Most Nut...](https://food.allwomenstalk.com/you-need-to-adopt-these-ways-to-get-the-most-nutritional-value-from-your-food/)
-- [7 Ways to Avoid Gaining Weight from Eating out of ...](https://weightloss.allwomenstalk.com/ways-to-avoid-gaining-weight-from-eating-out-of-boredom/)
-- [7 Things to Give up for a Healthier Life ...](https://health.allwomenstalk.com/things-to-give-up-for-a-healthier-life/)
-- [7 Healthy Spending Habits ...](https://money.allwomenstalk.com/healthy-spending-habits/)
+- [7 Healthy Spending Habits](https://money.allwomenstalk.com/healthy-spending-habits/)
+- [7 Healthy Cooking Resolutions to Make in 2019](https://food.allwomenstalk.com/healthy-cooking-resolutions-to-make-in/)
+- [7 Ways to Eat Healthy during the Holidays](https://diet.allwomenstalk.com/ways-to-eat-healthy-during-the-holidays/)
+- [9 Realistic Ways to Start and Stick to Healthier Habits](https://health.allwomenstalk.com/realistic-ways-to-start-and-stick-to-healthier-habits/)
+- [7 Ways to Lower Your Cholesterol](https://health.allwomenstalk.com/ways-to-lower-your-cholesterol/)
 - [stock up groceries](https://food.allwomenstalk.com/ways-to-plan-your-meals-and-stick-to-it/)
-- [9 Realistic Ways to Start and Stick to Healthier H...](https://health.allwomenstalk.com/realistic-ways-to-start-and-stick-to-healthier-habits/)
-- [7 Healthy Cooking Resolutions to Make in 2019 ...](https://food.allwomenstalk.com/healthy-cooking-resolutions-to-make-in/)
-- [7 Tips for Starting and Keeping a Food Journal ...](https://weightloss.allwomenstalk.com/tips-for-starting-and-keeping-a-food-journal/)
-- [12 Tips on Watching What You Eat during Holidays ....](https://allwomenstalk.com/12-tips-on-watching-what-you-eat-during-holidays/)
-- [5 Tips on Resisting the "Food Temptation" ...](https://allwomenstalk.com/resisting-the-food-temptation/)
+- [You Need to Adopt These 7 Ways to Get the Most Nutritional Value from Your Food](https://food.allwomenstalk.com/you-need-to-adopt-these-ways-to-get-the-most-nutritional-value-from-your-food/)
+- [7 Tips for Starting and Keeping a Food Journal](https://weightloss.allwomenstalk.com/tips-for-starting-and-keeping-a-food-journal/)
+- [7 Things to Give up for a Healthier Life](https://health.allwomenstalk.com/things-to-give-up-for-a-healthier-life/)
+- [7 Ways to Avoid Gaining Weight from Eating out of Boredom](https://weightloss.allwomenstalk.com/ways-to-avoid-gaining-weight-from-eating-out-of-boredom/)
+- [12 Tips on Watching What You Eat during Holidays](https://allwomenstalk.com/12-tips-on-watching-what-you-eat-during-holidays/)
+- [5 Tips on Resisting the "Food Temptation"](https://allwomenstalk.com/resisting-the-food-temptation/)
 
 ## Site Information
 

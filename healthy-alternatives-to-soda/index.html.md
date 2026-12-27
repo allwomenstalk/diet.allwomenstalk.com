@@ -1,12 +1,12 @@
 ---
-title: "3 Healthy Alternatives to Soda ..."
-description: "Sparkling Water with Lemon; Kombucha; Steaze Iced Green Tea"
+title: "3 Healthy Alternatives to Soda"
+description: "There are alternatives to soda! You can quit now for better health!"
 url: "https://diet.allwomenstalk.com/healthy-alternatives-to-soda/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 3 Healthy Alternatives to Soda ...
+# 3 Healthy Alternatives to Soda
 
 There are alternatives to soda! You can quit now for better health!
 
@@ -30,18 +30,18 @@ I hope you found this video to your liking! Here is to drinking for good health!
 
 ## Related Posts
 
-- [juicing versus blending](https://diet.allwomenstalk.com/juicing-or-blending-which-is-better-for-detox-find-out-here/)
-- [A Tea That is Extravagant Yet Easy ...](https://food.allwomenstalk.com/a-tea-that-is-extravagant-yet-easy/)
-- [holiday slimming drink](https://food.allwomenstalk.com/diet-friendly-drinks-to-celebrate-with-this-holiday-season/)
-- [coffee creamer cost](https://food.allwomenstalk.com/frugal-and-delicious-diy-coffee-creamer/)
-- [tea with splenda](https://food.allwomenstalk.com/southern-inspired-sweet-tea-with-splenda/)
-- [loreal paris la palette maximalist eyeshadow bling...](https://food.allwomenstalk.com/fall-drinks-you-cant-get-enough-of/)
-- [spur drinks](https://food.allwomenstalk.com/a-tasty-summer-drink-youll-want-to-have-in-the-middle-of-winter/)
+- [All You Need to Know about Your Drink Being Spiked](https://health.allwomenstalk.com/all-you-need-to-know-about-your-drink-being-spiked/)
 - [fat flush drink recipe](https://weightloss.allwomenstalk.com/fat-flush-drink-recipe-for-weight-loss/)
-- [Homemade Pumpkin Spice Latte in the Crockpot ...](https://food.allwomenstalk.com/homemade-pumpkin-spice-latte-in-the-crockpot/)
-- [All You Need to Know about Your Drink Being Spiked...](https://health.allwomenstalk.com/all-you-need-to-know-about-your-drink-being-spiked/)
-- [7 Drinks That do Not Substitute for Water ...](https://weightloss.allwomenstalk.com/7-drinks-that-do-not-substitute-for-water/)
-- [7 Healthy and Diet-Friendly Alternatives to Your F...](https://diet.allwomenstalk.com/healthy-and-diet-friendly-alternatives-to-your-favorite-comfort-foods/)
+- [loreal paris la palette maximalist eyeshadow blinged brilliant](https://food.allwomenstalk.com/fall-drinks-you-cant-get-enough-of/)
+- [Homemade Pumpkin Spice Latte in the Crockpot](https://food.allwomenstalk.com/homemade-pumpkin-spice-latte-in-the-crockpot/)
+- [coffee creamer cost](https://food.allwomenstalk.com/frugal-and-delicious-diy-coffee-creamer/)
+- [A Tea That is Extravagant Yet Easy](https://food.allwomenstalk.com/a-tea-that-is-extravagant-yet-easy/)
+- [spur drinks](https://food.allwomenstalk.com/a-tasty-summer-drink-youll-want-to-have-in-the-middle-of-winter/)
+- [holiday slimming drink](https://food.allwomenstalk.com/diet-friendly-drinks-to-celebrate-with-this-holiday-season/)
+- [juicing versus blending](https://diet.allwomenstalk.com/juicing-or-blending-which-is-better-for-detox-find-out-here/)
+- [tea with splenda](https://food.allwomenstalk.com/southern-inspired-sweet-tea-with-splenda/)
+- [7 Drinks That do Not Substitute for Water](https://weightloss.allwomenstalk.com/7-drinks-that-do-not-substitute-for-water/)
+- [7 Healthy and Diet-Friendly Alternatives to Your Favorite Comfort Foods](https://diet.allwomenstalk.com/healthy-and-diet-friendly-alternatives-to-your-favorite-comfort-foods/)
 
 ## Site Information
 

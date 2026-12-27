@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons You Should Give up Dieting in 2014 ..."
-description: "ChOOSE a Lifestyle, Not a Diet; Too Restrictive; Not Listening to Your Body; Hard to Maintain; Food is Not the Enemy"
+title: "7 Reasons You Should Give up Dieting in 2014"
+description: "There are several reasons you should give up dieting in 2014, and the lack of your favorite foods isn’t the only one!"
 url: "https://diet.allwomenstalk.com/reasons-your-should-give-up-dieting-in/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons You Should Give up Dieting in 2014 ...
+# 7 Reasons You Should Give up Dieting in 2014
 
 There are several reasons you should give up dieting in 2014, and the lack of your [favorite foods](https://food.allwomenstalk.com/cuisines-of-the-world/) isn’t the only one! As a registered dietitian, I help people lose weight every single day without ever “going on a diet.” Diets are not only hard to maintain but they don’t work either! I want you to think about something: who are the people that generally "go on diets?" Overweight folks. Who would never (or should never) go on a diet? A person with a healthy weight. We should all take notes from the healthy weight folks and kiss diets goodbye regardless of what the scale says. Today I am going to free you from ever proclaiming that you are “going on a diet” again and give you 7 reasons you should give up dieting not only in 2014 but forever!
 
@@ -42,18 +42,18 @@ As you see, even a dietitian like myself doesn’t recommend dieting. I hope you
 
 ## Related Posts
 
-- [7 Reasons Why People Gain Weight in a Committed Re...](https://diet.allwomenstalk.com/reasons-why-people-gain-weight-in-a-committed-relationship-and-how-to-battle-it/)
-- [7 Things You Need to Know about Juice Fasts ...](https://diet.allwomenstalk.com/things-you-need-to-know-about-juice-fasts/)
-- [9 Reasons Not to do a Detox Diet This Year ...](https://vityle.com/reasons-not-to-do-a-detox-diet-this-year/)
-- [7 Reasons Fat Shaming Sucks ...](https://health.allwomenstalk.com/reasons-fat-shaming-sucks/)
-- [7 Reasons It's More than Calories in versus Calori...](https://weightloss.allwomenstalk.com/reasons-its-more-than-calories-in-versus-calories-out/)
-- [7 Causes of Poor Digestion You Shouldn't Ignore .....](https://vityle.com/causes-of-poor-digestion-you-shouldnt-ignore/)
-- [7 Unfair Myths about Being Fit ...](https://fitness.allwomenstalk.com/unfair-myths-about-being-fit/)
-- [7 Reasons There Are No Fast Weight Loss Solutions ...](https://weightloss.allwomenstalk.com/reasons-there-are-no-fast-weight-loss-solutions/)
-- [9 Common Myths about Being Vegan ...](https://food.allwomenstalk.com/common-myths-about-being-vegan/)
-- [7 Reasons to Eat when Your Eating Disorder Tells Y...](https://health.allwomenstalk.com/reasons-to-eat-when-your-eating-disorder-tells-you-not-to/)
-- [7 Reasons You Might Be Struggling to Lose Weight ....](https://weightloss.allwomenstalk.com/7-reasons-you-might-be-struggling-to-lose-weight/)
-- [10 Reasons Why You Are Not Losing Weight ...](https://weightloss.allwomenstalk.com/reasons-why-you-are-not-losing-weight/)
+- [9 Reasons Not to do a Detox Diet This Year](https://vityle.com/reasons-not-to-do-a-detox-diet-this-year/)
+- [7 Reasons Fat Shaming Sucks](https://health.allwomenstalk.com/reasons-fat-shaming-sucks/)
+- [7 Reasons There Are No Fast Weight Loss Solutions](https://weightloss.allwomenstalk.com/reasons-there-are-no-fast-weight-loss-solutions/)
+- [7 Reasons It's More than Calories in versus Calories out](https://weightloss.allwomenstalk.com/reasons-its-more-than-calories-in-versus-calories-out/)
+- [7 Unfair Myths about Being Fit](https://fitness.allwomenstalk.com/unfair-myths-about-being-fit/)
+- [9 Common Myths about Being Vegan](https://food.allwomenstalk.com/common-myths-about-being-vegan/)
+- [7 Reasons Why People Gain Weight in a Committed Relationship and How to Battle It](https://diet.allwomenstalk.com/reasons-why-people-gain-weight-in-a-committed-relationship-and-how-to-battle-it/)
+- [7 Reasons to Eat when Your Eating Disorder Tells You Not to](https://health.allwomenstalk.com/reasons-to-eat-when-your-eating-disorder-tells-you-not-to/)
+- [7 Causes of Poor Digestion You Shouldn't Ignore](https://vityle.com/causes-of-poor-digestion-you-shouldnt-ignore/)
+- [7 Things You Need to Know about Juice Fasts](https://diet.allwomenstalk.com/things-you-need-to-know-about-juice-fasts/)
+- [7 Reasons You Might Be Struggling to Lose Weight](https://weightloss.allwomenstalk.com/7-reasons-you-might-be-struggling-to-lose-weight/)
+- [10 Reasons Why You Are Not Losing Weight](https://weightloss.allwomenstalk.com/reasons-why-you-are-not-losing-weight/)
 
 ## Site Information
 

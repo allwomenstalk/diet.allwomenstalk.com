@@ -1,12 +1,12 @@
 ---
-title: "7 Signs Your Diet is Unhealthy and Too Extreme ..."
-description: "Your Menstrual Cycle Stopped; You Fear Fat; It’s Highly Processed; You Mirror Inspect; Your Hair is Thinning or Falling out"
+title: "7 Signs Your Diet is Unhealthy and Too Extreme"
+description: "While you’re eating a healthy diet this year, be sure you’re aware of some possible signs your diet is unhealthy, no matter how great it might seem."
 url: "https://diet.allwomenstalk.com/signs-your-diet-is-unhealthy-and-might-be-too-extreme/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2023-03-27"
 ---
 
-# 7 Signs Your Diet is Unhealthy and Too Extreme ...
+# 7 Signs Your Diet is Unhealthy and Too Extreme
 
 While you’re eating a healthy diet this year, be sure you’re aware of some possible signs your diet is unhealthy, no matter how great it might seem. I know when you’re losing weight, you really don’t care how it comes off, but you should. Certain routes to losing weight can cause a lot of health problems that end up hurting you later. Let go of the skinny jeans obsession and learn to embrace healthy over skinny. These **signs your diet is unhealthy** are easy to spot, but you do have to be honest with yourself to make the right changes.
 
@@ -42,18 +42,18 @@ Are you making any of these dieting mistakes? I hope not, but if so, just make a
 
 ## Related Posts
 
-- [is onion soup good for weight loss](https://food.allwomenstalk.com/foods-to-stay-away-from-when-eating-out-so-you-can-lose-weight/)
-- [worst food for weight loss](https://food.allwomenstalk.com/worst-foods-to-eat-for-breakfast-if-youre-trying-to-lose-weight/)
-- [grains and leaky gut](https://health.allwomenstalk.com/reasons-to-reconsider-grains-if-you-have-leaky-gut-syndrome/)
-- [what happens when you skip a meal](https://diet.allwomenstalk.com/things-that-happen-to-your-body-when-you-skip-a-meal/)
-- [eating junk food after workout](https://food.allwomenstalk.com/worst-foods-to-eat-after-a-workout/)
 - [diet makeover](https://diet.allwomenstalk.com/signs-your-diet-desperately-needs-a-makeover/)
-- [can you live off of honey](https://diet.allwomenstalk.com/reasons-the-paleo-diet-doesnt-work-for-everyone/)
-- [what kind of toast for brat diet](https://diet.allwomenstalk.com/benefits-of-the-brat-diet-for-belly-woes/)
 - [how to stop binge eating at night](https://health.allwomenstalk.com/reasons-you-crave-nut-butter-and-cant-stop-binging-on-it/)
 - [is mcdonald's food unhealthy](https://food.allwomenstalk.com/reasons-to-avoid-fast-food-like-its-the-plague/)
-- [7 Most Unhealthy Foods to Avoid ...](https://health.allwomenstalk.com/most-unhealthy-foods-to-avoid/)
-- [13 Signs Your Diet Isn't Working ...](https://allwomenstalk.com/13-signs-your-diet-isnt-working/)
+- [what kind of toast for brat diet](https://diet.allwomenstalk.com/benefits-of-the-brat-diet-for-belly-woes/)
+- [can you live off of honey](https://diet.allwomenstalk.com/reasons-the-paleo-diet-doesnt-work-for-everyone/)
+- [grains and leaky gut](https://health.allwomenstalk.com/reasons-to-reconsider-grains-if-you-have-leaky-gut-syndrome/)
+- [is onion soup good for weight loss](https://food.allwomenstalk.com/foods-to-stay-away-from-when-eating-out-so-you-can-lose-weight/)
+- [what happens when you skip a meal](https://diet.allwomenstalk.com/things-that-happen-to-your-body-when-you-skip-a-meal/)
+- [worst food for weight loss](https://food.allwomenstalk.com/worst-foods-to-eat-for-breakfast-if-youre-trying-to-lose-weight/)
+- [eating junk food after workout](https://food.allwomenstalk.com/worst-foods-to-eat-after-a-workout/)
+- [7 Most Unhealthy Foods to Avoid](https://health.allwomenstalk.com/most-unhealthy-foods-to-avoid/)
+- [13 Signs Your Diet Isn't Working](https://allwomenstalk.com/13-signs-your-diet-isnt-working/)
 
 ## Site Information
 

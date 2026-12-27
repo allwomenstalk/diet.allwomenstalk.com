@@ -1,12 +1,12 @@
 ---
-title: "10 New Year's Diet Resolutions That'll Get You the Body You've Always Wanted ..."
-description: "I Will Eat More Fruits and Vegetables; I Will Stop Drinking Soda; I Will Stay Hydrated; I Will Avoid Processed Foods; I Will Ban Fast Food"
+title: "10 New Year's Diet Resolutions That'll Get You the Body You've Always Wanted"
+description: "It's that time of the year again: time for New Year's diet resolutions."
 url: "https://diet.allwomenstalk.com/new-years-diet-resolutions-thatll-get-you-the-body-youve-always-wanted/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2024-01-10"
 ---
 
-# 10 New Year's Diet Resolutions That'll Get You the Body You've Always Wanted ...
+# 10 New Year's Diet Resolutions That'll Get You the Body You've Always Wanted
 
 It's that time of the year again: time for New Year's diet resolutions. While everyone else is making resolutions to get their finances or houses in order, why don't we get a little healthier and make some really good New Year’s diet resolutions? Here's my list of 10 New Year's resolutions that'll get you the body you've always wanted in 2019!
 
@@ -54,18 +54,18 @@ These are all such marvelously healthy (and simple!) New Year's diet resolutions
 
 ## Related Posts
 
-- [5 Tips to Winning the Weight Loss Battle...](https://health.allwomenstalk.com/tips-to-winning-the-weight-loss-battle/)
-- [site:health.allwomenstalk.com](https://health.allwomenstalk.com/steps-for-healthy-weight-gain/)
-- [4 Tips for Maximum Weight Loss Running Results ...](https://fitene.com/tips-for-maximum-weight-loss-running-results/)
-- [12 Swaps to Make You Thinner ...](https://diet.allwomenstalk.com/swaps-to-make-you-thinner/)
-- [8 Healthy Foods for a Successful Weight Loss ...](https://diet.allwomenstalk.com/healthy-foods-for-a-successful-weight-loss/)
-- [3 Overweight Beginner Running Tips ...](https://health.allwomenstalk.com/overweight-beginner-running-tips/)
-- [8 Weight Loss Links to Stalk ...](https://diet.allwomenstalk.com/weight-loss-links-to-stalk/)
-- [20 Diet and Exercise Tips That Work ...](https://vityle.com/diet-and-exercise-tips-that-work/)
+- [12 Swaps to Make You Thinner](https://diet.allwomenstalk.com/swaps-to-make-you-thinner/)
+- [8 Healthy Foods for a Successful Weight Loss](https://diet.allwomenstalk.com/healthy-foods-for-a-successful-weight-loss/)
+- [20 Diet and Exercise Tips That Work](https://vityle.com/diet-and-exercise-tips-that-work/)
+- [8 Weight Loss Links to Stalk](https://diet.allwomenstalk.com/weight-loss-links-to-stalk/)
 - [holistic metabolism boosters](https://diet.allwomenstalk.com/natural-metabolism-boosters-that-work-100/)
-- [20 Amazingly Effective Tips on How to Gain Weight ...](https://health.allwomenstalk.com/amazingly-effective-tips-on-how-to-gain-weight-fast/)
-- [10 Quick Healthy Ways to Lose Weight ...](https://vityle.com/quick-healthy-ways-to-lose-weight/)
-- [20 Best Dieting Tips ...](https://allwomenstalk.com/20-best-dieting-tips/)
+- [3 Overweight Beginner Running Tips](https://health.allwomenstalk.com/overweight-beginner-running-tips/)
+- [20 Amazingly Effective Tips on How to Gain Weight Fast](https://health.allwomenstalk.com/amazingly-effective-tips-on-how-to-gain-weight-fast/)
+- [4 Tips for Maximum Weight Loss Running Results](https://fitene.com/tips-for-maximum-weight-loss-running-results/)
+- [site:health.allwomenstalk.com](https://health.allwomenstalk.com/steps-for-healthy-weight-gain/)
+- [5 Tips to Winning the Weight Loss Battle](https://health.allwomenstalk.com/tips-to-winning-the-weight-loss-battle/)
+- [10 Quick Healthy Ways to Lose Weight](https://vityle.com/quick-healthy-ways-to-lose-weight/)
+- [20 Best Dieting Tips](https://allwomenstalk.com/20-best-dieting-tips/)
 
 ## Site Information
 

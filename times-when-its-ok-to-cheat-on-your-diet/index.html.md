@@ -1,12 +1,12 @@
 ---
-title: "8 Times when It's OK to Cheat on Your Diet ..."
-description: "When You’re Sick; When You’re on Vacation; When You’re Having a Craving; When You’re at a Birthday Party; When You’re at a Holiday Party"
+title: "8 Times when It's OK to Cheat on Your Diet"
+description: "Cheat on your diet - do these words alone make you feel guilty? They shouldn’t!"
 url: "https://diet.allwomenstalk.com/times-when-its-ok-to-cheat-on-your-diet/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2020-12-14"
 ---
 
-# 8 Times when It's OK to Cheat on Your Diet ...
+# 8 Times when It's OK to Cheat on Your Diet
 
 Cheat on your diet - do these words alone make you feel guilty? They shouldn’t! There are lots of times when it’s okay to cheat on your diet, because after all, isn’t a healthy diet about more than losing weight? It’s a lifelong habit, a lifestyle, so it’s okay to cheat once in a while, really! But when is it okay to cheat on your diet, you ask? Here are some examples…
 
@@ -48,18 +48,18 @@ Top Photo Credit: [psp-video.org](https://goo.gl/bgKeft)
 
 ## Related Posts
 
-- [how does dieting work](https://allwomenstalk.com/everything-about-dieting-1-how-dieting-works/)
-- [8 Most Annoying Factors about Being Vegetarian ...](https://cooking.allwomenstalk.com/most-annoying-factors-about-being-vegetarian/)
-- [The Idea behind Dieting - Real Facts ...](https://allwomenstalk.com/the-idea-behind-dieting-real-facts/)
-- [7 Faux-Pas for Dieters to Avoid ...](https://diet.allwomenstalk.com/faux-pas-for-dieters-to-avoid/)
-- [7 Reasons to Go on a Detox Diet ...](https://health.allwomenstalk.com/reasons-to-go-on-a-detox-diet/)
-- [7 Ways to Blow Your Diet without Even Realizing It...](https://lifestyle.allwomenstalk.com/ways-to-blow-your-diet-without-even-realizing-it/)
-- [dangers of over](https://health.allwomenstalk.com/8-dangers-of-over-snacking/)
-- [7 Most over-Rated Diet Supplements ...](https://diet.allwomenstalk.com/most-over-rated-diet-supplements/)
 - [eating white bread](https://baking.allwomenstalk.com/good-reasons-to-stop-eating-white-bread/)
+- [7 Most over-Rated Diet Supplements](https://diet.allwomenstalk.com/most-over-rated-diet-supplements/)
+- [8 Most Annoying Factors about Being Vegetarian](https://cooking.allwomenstalk.com/most-annoying-factors-about-being-vegetarian/)
+- [7 Faux-Pas for Dieters to Avoid](https://diet.allwomenstalk.com/faux-pas-for-dieters-to-avoid/)
+- [dangers of over](https://health.allwomenstalk.com/8-dangers-of-over-snacking/)
+- [7 Reasons to Go on a Detox Diet](https://health.allwomenstalk.com/reasons-to-go-on-a-detox-diet/)
+- [7 Ways to Blow Your Diet without Even Realizing It](https://lifestyle.allwomenstalk.com/ways-to-blow-your-diet-without-even-realizing-it/)
+- [how does dieting work](https://allwomenstalk.com/everything-about-dieting-1-how-dieting-works/)
+- [The Idea behind Dieting - Real Facts](https://allwomenstalk.com/the-idea-behind-dieting-real-facts/)
 - [CAUTION!!! Things That Increase Your Appetite!](https://allwomenstalk.com/caution-things-that-increase-your-appetite/)
-- [8 Ways to Know when You're Taking Weight Loss Too ...](https://weightloss.allwomenstalk.com/8-ways-to-know-when-youre-taking-weight-loss-too-far/)
-- [8 Ways to Reward Yourself when on a Diet ...](https://weightloss.allwomenstalk.com/ways-to-reward-yourself-when-on-a-diet/)
+- [8 Ways to Know when You're Taking Weight Loss Too Far](https://weightloss.allwomenstalk.com/8-ways-to-know-when-youre-taking-weight-loss-too-far/)
+- [8 Ways to Reward Yourself when on a Diet](https://weightloss.allwomenstalk.com/ways-to-reward-yourself-when-on-a-diet/)
 
 ## Site Information
 

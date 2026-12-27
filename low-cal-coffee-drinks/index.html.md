@@ -1,12 +1,12 @@
 ---
-title: "7 Low-Cal Coffee Drinks ..."
-description: "Black Coffee, No Sweetener; Café Au Lait; Cappuccino; Salted Caramel Latte; Caffè Vanilla Frappuccino® Light"
+title: "7 Low-Cal Coffee Drinks"
+description: "If you’re a coffee lover who’s trying to diet, you’ll be thrilled to see this list of my favorite low-cal coffee drinks."
 url: "https://diet.allwomenstalk.com/low-cal-coffee-drinks/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 7 Low\-Cal Coffee Drinks ...
+# 7 Low\-Cal Coffee Drinks
 
 If you’re a coffee lover who’s trying to diet, you’ll be thrilled to see this list of my favorite low-cal coffee drinks. There’s something on my list for everyone, black coffee drinkers and fr0ufrou coffee lovers alike. Where does your favorite coffee drink fall on my list? Let’s find out! Here are 7 low-cal coffee drinks (one for every day of the week), listed lowest-cal to highest, based on a 16-ounce serving size.
 
@@ -51,18 +51,18 @@ With so many tasty coffee drinks to choose from, none of which will destroy your
 
 ## Related Posts
 
-- [persona 3 portable drink sharing my name](https://food.allwomenstalk.com/magnificent-breakfast-smoothies-that-will-make-your-tummy-smile/)
-- [herbal tea that tastes like coffee](https://health.allwomenstalk.com/delicious-herbal-alternatives-to-tea-and-coffee-that-taste-divine/)
-- [coffee replacement drinks](https://health.allwomenstalk.com/healthy-drinks-to-substitute-for-your-coffee-this-week/)
-- [10 Healthy and Yummy Juice Recipes You Should Try ...](https://health.allwomenstalk.com/juice-recipes-to-try/)
-- [7 Tasty Juicing Ingredients for Your Parched Palat...](https://health.allwomenstalk.com/tasty-juicing-ingredients-for-your-parched-palate/)
+- [7 Interesting Uses for Kool Aid](https://diy.allwomenstalk.com/interesting-uses-for-kool-aid/)
+- [9 Coffee Flavors to Try](https://food.allwomenstalk.com/coffee-flavors-to-try/)
 - [low calorie cocktails](https://diet.allwomenstalk.com/best-low-calorie-cocktails/)
-- [9 Coffee Flavors to Try ...](https://food.allwomenstalk.com/coffee-flavors-to-try/)
-- [7 Interesting Uses for Kool Aid ...](https://diy.allwomenstalk.com/interesting-uses-for-kool-aid/)
+- [10 Healthy and Yummy Juice Recipes You Should Try](https://health.allwomenstalk.com/juice-recipes-to-try/)
+- [persona 3 portable drink sharing my name](https://food.allwomenstalk.com/magnificent-breakfast-smoothies-that-will-make-your-tummy-smile/)
+- [7 Tasty Juicing Ingredients for Your Parched Palate](https://health.allwomenstalk.com/tasty-juicing-ingredients-for-your-parched-palate/)
+- [7 Raw Juices to Try This Fall to Reboot Your System and Help You Feel Brand New](https://health.allwomenstalk.com/raw-juices-to-try-this-fall-to-reboot-your-system-and-help-you-feel-brand-new/)
+- [herbal tea that tastes like coffee](https://health.allwomenstalk.com/delicious-herbal-alternatives-to-tea-and-coffee-that-taste-divine/)
 - [recipes with apple cider](https://food.allwomenstalk.com/apple-cider-recipes-to-lust-over-this-fall/)
-- [7 Raw Juices to Try This Fall to Reboot Your Syste...](https://health.allwomenstalk.com/raw-juices-to-try-this-fall-to-reboot-your-system-and-help-you-feel-brand-new/)
-- [7 Steps to a Delicious Iced Coffee ...](https://cooking.allwomenstalk.com/steps-to-a-delicious-iced-coffee/)
-- [7 Low-Calorie Coffee Drinks ...](https://diet.allwomenstalk.com/low-calorie-coffee-drinks/)
+- [coffee replacement drinks](https://health.allwomenstalk.com/healthy-drinks-to-substitute-for-your-coffee-this-week/)
+- [7 Steps to a Delicious Iced Coffee](https://cooking.allwomenstalk.com/steps-to-a-delicious-iced-coffee/)
+- [7 Low-Calorie Coffee Drinks](https://diet.allwomenstalk.com/low-calorie-coffee-drinks/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Healthy Foods to Indulge in While Dieting ..."
-description: "Fruit Smoothies; Salads; Baked Chicken; Whole Grain Bread; Baked Potatoes"
+title: "7 Healthy Foods to Indulge in While Dieting"
+description: "While for some, dieting is about deprivation, for me, it’s all about perspective and a few simple swaps - which unhealthy foods to purge, and which…"
 url: "https://diet.allwomenstalk.com/healthy-foods-to-indulge-in-while-dieting/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2012-12-29"
 ---
 
-# 7 Healthy Foods to Indulge in While Dieting ...
+# 7 Healthy Foods to Indulge in While Dieting
 
 While for some, dieting is about deprivation, for me, it’s all about perspective and a few simple swaps - which unhealthy foods to purge, and which healthy foods to indulge in. That’s right, I used the words “indulge” and “diet” in the same sentence! And it’s true. A diet can be all about indulging, if you’re doing it right. Are you intrigued? Keep reading. Here are 7 healthy foods to indulge in while you’re dieting.
 
@@ -42,18 +42,18 @@ It’s completely possible to diet but still enjoy so many tasty foods! I especi
 
 ## Related Posts
 
-- [8 Smart Ways to Survive the Holidays without Gaini...](https://diet.allwomenstalk.com/smart-ways-to-survive-the-holidays-without-gaining-weight/)
-- [9 Tips for Dealing with Fussy Eaters ...](https://food.allwomenstalk.com/tips-for-dealing-with-fussy-eaters/)
-- [7 Ways to Make Healthy Pasta ...](https://food.allwomenstalk.com/ways-to-make-healthy-pasta/)
-- [8 Ways to Be Better at Dieting ...](https://diet.allwomenstalk.com/ways-to-be-better-at-dieting/)
-- [7 Ways to Add More Fiber to Your Diet ...](https://health.allwomenstalk.com/ways-to-add-more-fiber-to-your-diet/)
-- [7 Tips to Stay Motivated to Be Healthy ...](https://health.allwomenstalk.com/tips-to-stay-motivated-to-be-healthy/)
-- [7 Tips on How to Recover from a Food Binge ...](https://health.allwomenstalk.com/tips-on-how-to-recover-from-a-food-binge/)
-- [7 Ways to Tell Your Diet is Working ...](https://diet.allwomenstalk.com/ways-to-tell-your-diet-is-working/)
-- [7 Tips on How to Add More Whole Grains to Your Die...](https://lifestyle.allwomenstalk.com/tips-on-how-to-add-more-whole-grains-to-your-diet/)
-- [8 Tips for Handling Emotinal Eating ...](https://health.allwomenstalk.com/tips-for-handling-emotinal-eating/)
-- [7 Healthiest Foods for Losing Weight ...](https://weightloss.allwomenstalk.com/healthiest-foods-for-losing-weight/)
-- [7 Healthy and Diet-Friendly Alternatives to Your F...](https://diet.allwomenstalk.com/healthy-and-diet-friendly-alternatives-to-your-favorite-comfort-foods/)
+- [8 Tips for Handling Emotinal Eating](https://health.allwomenstalk.com/tips-for-handling-emotinal-eating/)
+- [7 Ways to Tell Your Diet is Working](https://diet.allwomenstalk.com/ways-to-tell-your-diet-is-working/)
+- [7 Tips to Stay Motivated to Be Healthy](https://health.allwomenstalk.com/tips-to-stay-motivated-to-be-healthy/)
+- [7 Ways to Make Healthy Pasta](https://food.allwomenstalk.com/ways-to-make-healthy-pasta/)
+- [8 Smart Ways to Survive the Holidays without Gaining Weight](https://diet.allwomenstalk.com/smart-ways-to-survive-the-holidays-without-gaining-weight/)
+- [7 Ways to Add More Fiber to Your Diet](https://health.allwomenstalk.com/ways-to-add-more-fiber-to-your-diet/)
+- [9 Tips for Dealing with Fussy Eaters](https://food.allwomenstalk.com/tips-for-dealing-with-fussy-eaters/)
+- [7 Tips on How to Recover from a Food Binge](https://health.allwomenstalk.com/tips-on-how-to-recover-from-a-food-binge/)
+- [8 Ways to Be Better at Dieting](https://diet.allwomenstalk.com/ways-to-be-better-at-dieting/)
+- [7 Tips on How to Add More Whole Grains to Your Diet](https://lifestyle.allwomenstalk.com/tips-on-how-to-add-more-whole-grains-to-your-diet/)
+- [7 Healthiest Foods for Losing Weight](https://weightloss.allwomenstalk.com/healthiest-foods-for-losing-weight/)
+- [7 Healthy and Diet-Friendly Alternatives to Your Favorite Comfort Foods](https://diet.allwomenstalk.com/healthy-and-diet-friendly-alternatives-to-your-favorite-comfort-foods/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Rules to Stay Lean According to the Body Coach ..."
-description: "HIIT; Water; Cook; Eat out Twice; Limit Booze"
+title: "7 Awesome Rules to Stay Lean According to the Body Coach"
+description: "If you don’t know who Joe Wicks is at this point in the game, then you must have been living under a rock for the past five years!"
 url: "https://diet.allwomenstalk.com/awesome-rules-to-stay-lean-according-to-the-body-coach/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-06-25"
 ---
 
-# 7 Awesome Rules to Stay Lean According to the Body Coach ...
+# 7 Awesome Rules to Stay Lean According to the Body Coach
 
 If you don’t know who Joe Wicks is at this point in the game, then you must have been living under a rock for the past five years! The self titled ‘Body Coach’ is one of the internet’s most popular fitness and nutrition gurus, with bestselling books and even a prime time TV show to his name. Joe’s focus is on living and eating the right way in order to stay fit and lean, and his methods have proven successful for millions of fans all over the world. If you are looking to start a new fitness journey of your own, then why not get on the Joe Wicks train? Here are the **rules to staying lean,** according to the Body Coach!
 
@@ -40,18 +40,18 @@ Once you have completed a week of Joe’s regime, then all you have to do is com
 
 ## Related Posts
 
-- [7 Reasons Why Your Workout Isn't Working out ...](https://fitness.allwomenstalk.com/reasons-why-your-workout-isnt-working-out/)
-- [How to Reignite Your Love for Working out ...](https://fitness.allwomenstalk.com/how-to-reignite-your-love-for-working-out/)
-- [How to Write and Follow an Exercise Timetable ...](https://fitness.allwomenstalk.com/how-to-write-and-follow-an-exercise-timetable/)
-- [7 Awesome Ways to Get Exercise into Your Everyday ...](https://fitness.allwomenstalk.com/awesome-ways-to-get-exercise-into-your-everyday-routine/)
-- [8 Pro Tips for Women Who Want to Start Exercising ...](https://fitness.allwomenstalk.com/pro-tips-for-women-who-want-to-start-exercising/)
-- [The Best Cardio Workouts for Fat Loss ...](https://weightloss.allwomenstalk.com/the-best-cardio-workouts-for-fat-loss/)
-- [Video Guide on How to Make Exercise More Fun 🤗 .....](https://fitness.allwomenstalk.com/video-guide-on-how-to-make-exercise-more-fun/)
-- [The Best Workouts to do on the Beach ...](https://fitness.allwomenstalk.com/the-best-workouts-to-do-on-the-beach/)
-- [How to Go Jogging with Your Dog ...](https://running.allwomenstalk.com/how-to-go-jogging-with-your-dog/)
-- [5 Exercises for Your Eyes ...](https://health.allwomenstalk.com/exercises-for-your-eyes/)
-- [7 Step Training Schedule to Shed Those Pounds ...](https://health.allwomenstalk.com/step-training-schedule-to-shed-those-pounds/)
-- [7 Steps to Getting a Leaner Body This Summer ...](https://allwomenstalk.com/7-steps-to-getting-a-leaner-body-this-summer/)
+- [8 Pro Tips for Women Who Want to Start Exercising](https://fitness.allwomenstalk.com/pro-tips-for-women-who-want-to-start-exercising/)
+- [Video Guide on How to Make Exercise More Fun 🤗](https://fitness.allwomenstalk.com/video-guide-on-how-to-make-exercise-more-fun/)
+- [The Best Workouts to do on the Beach](https://fitness.allwomenstalk.com/the-best-workouts-to-do-on-the-beach/)
+- [The Best Cardio Workouts for Fat Loss](https://weightloss.allwomenstalk.com/the-best-cardio-workouts-for-fat-loss/)
+- [7 Reasons Why Your Workout Isn't Working out](https://fitness.allwomenstalk.com/reasons-why-your-workout-isnt-working-out/)
+- [How to Go Jogging with Your Dog](https://running.allwomenstalk.com/how-to-go-jogging-with-your-dog/)
+- [7 Awesome Ways to Get Exercise into Your Everyday Routine](https://fitness.allwomenstalk.com/awesome-ways-to-get-exercise-into-your-everyday-routine/)
+- [How to Reignite Your Love for Working out](https://fitness.allwomenstalk.com/how-to-reignite-your-love-for-working-out/)
+- [How to Write and Follow an Exercise Timetable](https://fitness.allwomenstalk.com/how-to-write-and-follow-an-exercise-timetable/)
+- [5 Exercises for Your Eyes](https://health.allwomenstalk.com/exercises-for-your-eyes/)
+- [7 Step Training Schedule to Shed Those Pounds](https://health.allwomenstalk.com/step-training-schedule-to-shed-those-pounds/)
+- [7 Steps to Getting a Leaner Body This Summer](https://allwomenstalk.com/7-steps-to-getting-a-leaner-body-this-summer/)
 
 ## Site Information
 

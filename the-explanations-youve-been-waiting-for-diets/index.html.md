@@ -1,9 +1,9 @@
 ---
 title: "The Explanations You've Been Waiting for: Diets!"
-description: "Weight Watchers; Rosemary Conley Diet; South Beach; Cambridge Diet; Atkins Diet"
+description: "With so many diets and weight loss plans, how do you choose the best one for you?"
 url: "https://diet.allwomenstalk.com/the-explanations-youve-been-waiting-for-diets/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
 # The Explanations You've Been Waiting for: Diets!
@@ -96,18 +96,18 @@ The full sized version of the infographic is available at [chrismorleydesign.com
 
 ## Related Posts
 
-- [Nobody Tells You These 7 Things about Weight Loss ...](https://weightloss.allwomenstalk.com/nobody-tells-you-these-things-about-weight-loss/)
-- [This is Why That Fretted Scale is Showing More tha...](https://weightloss.allwomenstalk.com/did-you-know-that-this-affects-the-number-on-the-scale/)
-- [Trying to Flatten Your Stomach? Reasons Why You Ca...](https://weightloss.allwomenstalk.com/trying-to-flatten-your-stomach-reasons-why-you-cant-lose-the-bulge/)
-- [You Will Not Believe What Trans Fats Are Doing to ...](https://diet.allwomenstalk.com/you-will-not-believe-what-trans-fats-are-doing-to-your-body/)
-- [Don't Lose Weight if These Apply to You 🤔!](https://weightloss.allwomenstalk.com/you-do-not-need-to-lose-weight-if-these-are-true-for-you/)
-- [Why Your Fitness Plan Always Fails ...](https://fitness.allwomenstalk.com/why-your-fitness-plan-always-fails/)
-- [Hard-Hitting Reasons for Giving up Soda for Girls ...](https://health.allwomenstalk.com/and-this-is-why-they-gave-up-diet-soda/)
-- [Are You Eating More than You Realize?](https://weightloss.allwomenstalk.com/are-you-eating-more-than-you-realize/)
+- [Trying to Flatten Your Stomach? Reasons Why You Can't Lose the Bulge](https://weightloss.allwomenstalk.com/trying-to-flatten-your-stomach-reasons-why-you-cant-lose-the-bulge/)
+- [Why Your Fitness Plan Always Fails](https://fitness.allwomenstalk.com/why-your-fitness-plan-always-fails/)
 - [the lies we tell ourselves about weight loss](https://weightloss.allwomenstalk.com/blatant-lies-we-tell-ourselves-about-dieting/)
+- [Are You Eating More than You Realize?](https://weightloss.allwomenstalk.com/are-you-eating-more-than-you-realize/)
+- [You Will Not Believe What Trans Fats Are Doing to Your Body](https://diet.allwomenstalk.com/you-will-not-believe-what-trans-fats-are-doing-to-your-body/)
+- [Nobody Tells You These 7 Things about Weight Loss](https://weightloss.allwomenstalk.com/nobody-tells-you-these-things-about-weight-loss/)
 - [Why Are You Always so Hungry?](https://diet.allwomenstalk.com/why-are-you-always-so-hungry/)
+- [This is Why That Fretted Scale is Showing More than You Actually Weigh](https://weightloss.allwomenstalk.com/did-you-know-that-this-affects-the-number-on-the-scale/)
+- [Hard-Hitting Reasons for Giving up Soda for Girls Who Aren't Convinced Yet](https://health.allwomenstalk.com/and-this-is-why-they-gave-up-diet-soda/)
+- [Don't Lose Weight if These Apply to You 🤔!](https://weightloss.allwomenstalk.com/you-do-not-need-to-lose-weight-if-these-are-true-for-you/)
 - [Everything about Dieting:  #1 How Dieting Works](https://allwomenstalk.com/everything-about-dieting-1-how-dieting-works/)
-- [The Idea behind Dieting - Real Facts ...](https://allwomenstalk.com/the-idea-behind-dieting-real-facts/)
+- [The Idea behind Dieting - Real Facts](https://allwomenstalk.com/the-idea-behind-dieting-real-facts/)
 
 ## Site Information
 

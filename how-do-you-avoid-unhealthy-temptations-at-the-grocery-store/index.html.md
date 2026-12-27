@@ -1,9 +1,9 @@
 ---
 title: "How do You Avoid Unhealthy Temptations at the Grocery Store?"
-description: "Follow the Age Old Advice of Not Shopping when You’re Hungry; Be Intentional about Eating a Healthy Snack or Meal before You Shop"
+description: "Avoiding unhealthy temptations at the grocery store isn’t easy. There so many of them that it’s difficult to escape."
 url: "https://diet.allwomenstalk.com/how-do-you-avoid-unhealthy-temptations-at-the-grocery-store/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
 # How do You Avoid Unhealthy Temptations at the Grocery Store?
@@ -42,17 +42,17 @@ These are some tips to help you avoid temptation at the grocery store. What tips
 
 ## Related Posts
 
+- [The 7 Habits of Healthy Eaters That You Need to Know](https://diet.allwomenstalk.com/the-habits-of-healthy-eaters-that-you-need-to-know/)
+- [How to Stay Your Healthiest when Going through the Drive-Thru](https://food.allwomenstalk.com/how-to-stay-your-healthiest-when-going-through-the-drive-thru/)
+- [How to Rid Yourself of Crankiness by Changing Your Diet](https://diet.allwomenstalk.com/how-to-rid-yourself-of-crankiness-by-changing-your-diet/)
 - [Do You Follow These Rules of Good Nutrition?](https://food.allwomenstalk.com/do-you-follow-these-rules-of-good-nutrition/)
-- [7 Tips to Make Your Coffee a Healthy Obsession ...](https://health.allwomenstalk.com/tips-to-make-your-coffee-a-healthy-obsession/)
-- [why was popcorn banned in 1920](https://food.allwomenstalk.com/popcorn-heres-how-you-should-be-eating-it/)
-- [Ways to Beat Sugar Cravings for Women Severely Add...](https://diet.allwomenstalk.com/the-secret-to-beating-your-sugar-craving-is-simple/)
-- [How to Stay Your Healthiest when Going through the...](https://food.allwomenstalk.com/how-to-stay-your-healthiest-when-going-through-the-drive-thru/)
+- [Here's How You Can Eat Clean on the Cheap](https://diet.allwomenstalk.com/heres-how-you-can-eat-clean-on-the-cheap/)
 - [healthy restaurant appetizers](https://food.allwomenstalk.com/heres-how-to-serve-appetizers-that-are-healthy-and-delicious/)
-- [Here's How You Can Eat Clean on the Cheap ...](https://diet.allwomenstalk.com/heres-how-you-can-eat-clean-on-the-cheap/)
-- [How to Rid Yourself of Crankiness by Changing Your...](https://diet.allwomenstalk.com/how-to-rid-yourself-of-crankiness-by-changing-your-diet/)
-- [How to Become a Clean Eating Master, for Girls Loo...](https://diet.allwomenstalk.com/how-to-be-a-jedi-of-clean-eating/)
-- [The 7 Habits of Healthy Eaters That You Need to Kn...](https://diet.allwomenstalk.com/the-habits-of-healthy-eaters-that-you-need-to-know/)
-- [8 Ways to Fight Fast Food Cravings ...](https://food.allwomenstalk.com/ways-to-fight-fast-food-cravings/)
+- [7 Tips to Make Your Coffee a Healthy Obsession](https://health.allwomenstalk.com/tips-to-make-your-coffee-a-healthy-obsession/)
+- [why was popcorn banned in 1920](https://food.allwomenstalk.com/popcorn-heres-how-you-should-be-eating-it/)
+- [How to Become a Clean Eating Master, for Girls Looking to Bump up Their Health](https://diet.allwomenstalk.com/how-to-be-a-jedi-of-clean-eating/)
+- [Ways to Beat Sugar Cravings for Women Severely Addicted to Sweets](https://diet.allwomenstalk.com/the-secret-to-beating-your-sugar-craving-is-simple/)
+- [8 Ways to Fight Fast Food Cravings](https://food.allwomenstalk.com/ways-to-fight-fast-food-cravings/)
 - [How do I Stop Binge Eating?](https://diet.allwomenstalk.com/easy-ways-to-control-overeating-and-stop-binging/)
 
 ## Site Information

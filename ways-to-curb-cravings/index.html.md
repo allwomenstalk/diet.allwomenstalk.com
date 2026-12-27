@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Curb Cravings ..."
-description: "Distract Yourself; Kill Temptation; Stay Hydrated; Freshen up; Get Caffeinated"
+title: "7 Ways to Curb Cravings"
+description: "Beyonce does it. So does Cameron Diaz."
 url: "https://diet.allwomenstalk.com/ways-to-curb-cravings/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Ways to Curb Cravings ...
+# 7 Ways to Curb Cravings
 
 Beyonce does it. So does Cameron Diaz. Eating five or more «small meals,» (or snacks) per day has become the norm for many celebrities (along with owning small dogs and going gluten-free). But for us normal girls, the standard breakfast, lunch and dinner combination seems to work well enough-and unnecessary snacking in between meals only leads to disappointment and a tighter fit in our skinny jeans. To curb even the toughest cravings, follow the steps below!
 
@@ -40,22 +40,20 @@ Salivating over a leftover piece of cake in your fridge is no way to spend your 
 
 If all else fails, «repeat this to yourself: a minute at the lips, but a lifetime on the hips.» Giving in is NOT worth it! Have you used any of these tips before? What works for you?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/12470238)
-
 ## Related Posts
 
-- [10 Tips on How to Stick to Your Diet at Work ...](https://diet.allwomenstalk.com/tips-on-how-to-stick-to-your-diet-at-work/)
-- [7 Smart Steps to Making a Daily Diet ...](https://diet.allwomenstalk.com/smart-steps-to-making-a-daily-diet/)
-- [8 Amazing Tips for Healthier Living ...](https://health.allwomenstalk.com/amazing-tips-for-healthier-living/)
-- [8 Ways to Start Eating Vegetables ...](https://health.allwomenstalk.com/ways-to-start-eating-vegetables/)
+- [9 Effective Ways to Stop Eating All the Time](https://diet.allwomenstalk.com/effective-ways-to-stop-eating-all-the-time/)
+- [7 Healthy Ways to Cut down Your Sugar Intake](https://weightloss.allwomenstalk.com/healthy-ways-to-cut-down-your-sugar-intake/)
 - [overeat photos](https://health.allwomenstalk.com/excellent-tips-to-help-you-not-overeat/)
-- [8 Efficient Ways to Jump Start Your Diet ...](https://diet.allwomenstalk.com/efficient-ways-to-jump-start-your-diet/)
-- [7 Healthy Ways to Cut down Your Sugar Intake ...](https://weightloss.allwomenstalk.com/healthy-ways-to-cut-down-your-sugar-intake/)
-- [9 Effective Ways to Stop Eating All the Time ...](https://diet.allwomenstalk.com/effective-ways-to-stop-eating-all-the-time/)
-- [8 Bad Eating Habits to Break Now ...](https://diet.allwomenstalk.com/bad-eating-habits-to-break-now/)
-- [8 Ways to Reduce Your Carbon Footprint at the Dinn...](https://food.allwomenstalk.com/ways-to-reduce-your-carbon-footprint-at-the-dinner-table/)
-- [7 Ways to Control Your Cravings ...](https://cooking.allwomenstalk.com/7-ways-to-control-your-cravings/)
-- [7 Ways to Stop Snacking ...](https://health.allwomenstalk.com/7-ways-to-stop-snacking/)
+- [8 Amazing Tips for Healthier Living](https://health.allwomenstalk.com/amazing-tips-for-healthier-living/)
+- [8 Ways to Reduce Your Carbon Footprint at the Dinner Table](https://food.allwomenstalk.com/ways-to-reduce-your-carbon-footprint-at-the-dinner-table/)
+- [8 Ways to Start Eating Vegetables](https://health.allwomenstalk.com/ways-to-start-eating-vegetables/)
+- [7 Smart Steps to Making a Daily Diet](https://diet.allwomenstalk.com/smart-steps-to-making-a-daily-diet/)
+- [10 Tips on How to Stick to Your Diet at Work](https://diet.allwomenstalk.com/tips-on-how-to-stick-to-your-diet-at-work/)
+- [8 Efficient Ways to Jump Start Your Diet](https://diet.allwomenstalk.com/efficient-ways-to-jump-start-your-diet/)
+- [8 Bad Eating Habits to Break Now](https://diet.allwomenstalk.com/bad-eating-habits-to-break-now/)
+- [7 Ways to Control Your Cravings](https://cooking.allwomenstalk.com/7-ways-to-control-your-cravings/)
+- [7 Ways to Stop Snacking](https://health.allwomenstalk.com/7-ways-to-stop-snacking/)
 
 ## Site Information
 

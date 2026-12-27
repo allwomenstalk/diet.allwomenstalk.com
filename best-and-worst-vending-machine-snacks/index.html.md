@@ -1,12 +1,12 @@
 ---
-title: "The Best and Worst Vending Machine Snacks for Your Afternoon Slump ..."
-description: "Best - Nuts; Best - Baked Chips; Best - Popcorn; Best - Sunflower Seeds; Best - Peanut M&Ms"
+title: "The Best and Worst Vending Machine Snacks for Your Afternoon Slump"
+description: "It happens to everyone - that midafternoon energy slump that drives you to the office vending machine for chips and a soda."
 url: "https://diet.allwomenstalk.com/best-and-worst-vending-machine-snacks/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# The Best and Worst Vending Machine Snacks for Your Afternoon Slump ...
+# The Best and Worst Vending Machine Snacks for Your Afternoon Slump
 
 It happens to everyone - that midafternoon energy slump that drives you to the office vending machine for chips and a soda. You know it's not healthy, but when that feeling hits, you only want to get through the rest of the day, which can easily drive you to make unhealthy choices. So, what are the **best and worst vending machine snacks**? We went straight to the experts and bring you the **top snacks from the vending machine** to keep you on track with your goals, even when you're ravenous and tired.
 
@@ -50,18 +50,18 @@ What's your go-to afternoon snack?
 
 ## Related Posts
 
-- [dr tea weight loss](https://weightloss.allwomenstalk.com/the-ultimate-tea-diet-by-mark-dr-tea-ukra/)
 - [coffee girl aesthetic wallpaper](https://food.allwomenstalk.com/video-guide-for-super-easy-and-cheap-iced-coffee/)
-- [50g mango calories](https://food.allwomenstalk.com/recipes-for-marvelous-mango-drinks-that-are-healthy-and-delicious/)
-- [coconut oil creamer](https://food.allwomenstalk.com/dairy-free-fat-burning-coconut-oil-coffee-creamer-recipe/)
-- [dollar tree cocoa powder](https://food.allwomenstalk.com/dollar-tree-coffee-station-and-hot-cocoa-bar/)
-- [what is a mocktail party](https://lifestyle.allwomenstalk.com/why-not-throw-a-mocktail-party/)
 - [twilight tea](https://food.allwomenstalk.com/cold-brew-tea-recipes/)
 - [paranormal activity 3 bloody mary](https://food.allwomenstalk.com/bloody-mary-recipes/)
+- [what is a mocktail party](https://lifestyle.allwomenstalk.com/why-not-throw-a-mocktail-party/)
 - [how to make sassafras tea](https://food.allwomenstalk.com/delicious-recipe-for-iced-coffee/)
+- [50g mango calories](https://food.allwomenstalk.com/recipes-for-marvelous-mango-drinks-that-are-healthy-and-delicious/)
 - [dollar tree coffee bar ideas](https://food.allwomenstalk.com/dollar-store-coffee-bar-ideas-for-holidays-or-every-day/)
-- [8 Healthy Vending Machine Snacks ...](https://cooking.allwomenstalk.com/healthy-vending-machine-snacks/)
-- [6 Best Low Calorie Snacks ...](https://allwomenstalk.com/top-10-low-calorie-snacks/)
+- [coconut oil creamer](https://food.allwomenstalk.com/dairy-free-fat-burning-coconut-oil-coffee-creamer-recipe/)
+- [dr tea weight loss](https://weightloss.allwomenstalk.com/the-ultimate-tea-diet-by-mark-dr-tea-ukra/)
+- [dollar tree cocoa powder](https://food.allwomenstalk.com/dollar-tree-coffee-station-and-hot-cocoa-bar/)
+- [8 Healthy Vending Machine Snacks](https://cooking.allwomenstalk.com/healthy-vending-machine-snacks/)
+- [6 Best Low Calorie Snacks](https://allwomenstalk.com/top-10-low-calorie-snacks/)
 
 ## Site Information
 

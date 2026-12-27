@@ -1,12 +1,12 @@
 ---
-title: "Easy Vegan Food Swaps for Carnivores Who Want to Eat Fewer Animal Products ..."
-description: "Yoghurt; Butter; Eggs; Milk; Cream"
+title: "Easy Vegan Food Swaps for Carnivores Who Want to Eat Fewer Animal Products"
+description: "Here’s the thing."
 url: "https://diet.allwomenstalk.com/easy-vegan-food-swaps-for-carnivores-who-want-to-eat-fewer-animal-products/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2019-04-04"
 ---
 
-# Easy Vegan Food Swaps for Carnivores Who Want to Eat Fewer Animal Products ...
+# Easy Vegan Food Swaps for Carnivores Who Want to Eat Fewer Animal Products
 
 Here’s the thing. I think at this point in the game, all of us are aware of the fact that as a population, we eat way too much meat and far too many animal-based products both in terms of our health and in terms of the health of the environment. More and more people are turning to vegetarianism and veganism these days, and whilst I can’t tell you to make a complete switch, what I can do is make a few suggestions for your diet! Here are some **easy vegan food swaps for carnivores who want to eat fewer animal products**.
 
@@ -44,18 +44,18 @@ Cheese is one of the hardest things to give up, but once again nuts can come to 
 
 ## Related Posts
 
-- [What You Put on Your Plate is Even More Important ...](https://allwomenstalk.com/what-you-put-on-your-plate-is-even-more-important-than-what-you-put-on-your-skin/)
-- [12 of Today's Flavorsome Healthy Eats for Girls Wh...](https://diet.allwomenstalk.com/of-todays-flavorsome-healthy-eats-for-girls-who-love-nutritious-foods/)
-- [23 of Today's Lush Healthy Eats for Ladies Who Are...](https://diet.allwomenstalk.com/of-todays-lush-healthy-eats-for-ladies-who-are-committed-to-a-healthy-lifestyle/)
-- [12 Healthy Foods All Women Should Be Eating ...](https://food.allwomenstalk.com/healthy-foods-all-women-should-be-eating/)
-- [14 of Today's Full of Taste Healthy Eats for Girls...](https://diet.allwomenstalk.com/of-todays-full-of-taste-healthy-eats-for-girls-who-want-to-eat-only-whats-healthy/)
-- [5 Best Foods to Eat during Withdrawal ...](https://health.allwomenstalk.com/best-foods-to-eat-during-withdrawal/)
-- [19 of Today's Fabulous Healthy Eats for Ladies Who...](https://health.allwomenstalk.com/of-todays-fabulous-healthy-eats-for-ladies-who-want-to-fuel-their-workouts/)
 - [food that you can eat without gaining weight](https://weightloss.allwomenstalk.com/foods-you-can-eat-a-lot-of-and-not-gain-weight-2/)
-- [16 of Today's Lush Healthy Eats for Ladies Who Wan...](https://diet.allwomenstalk.com/of-todays-lush-healthy-eats-for-ladies-who-want-to-be-healthy/)
-- [19 of Today's Yummy Healthy Eats for Women Who Wan...](https://diet.allwomenstalk.com/of-todays-yummy-healthy-eats-for-women-who-want-to-be-as-healthy-as-possible/)
-- [8 Low Carb Vegan Veg out Recipes ...](https://cooking.allwomenstalk.com/low-carb-vegan-veg-out-recipes/)
-- [7 Reasons Why You Should Become Vegetarian ...](https://diet.allwomenstalk.com/reasons-why-you-should-become-vegetarian/)
+- [5 Best Foods to Eat during Withdrawal](https://health.allwomenstalk.com/best-foods-to-eat-during-withdrawal/)
+- [12 Healthy Foods All Women Should Be Eating](https://food.allwomenstalk.com/healthy-foods-all-women-should-be-eating/)
+- [What You Put on Your Plate is Even More Important than What You Put on Your Skin](https://allwomenstalk.com/what-you-put-on-your-plate-is-even-more-important-than-what-you-put-on-your-skin/)
+- [19 of Today's Fabulous Healthy Eats for Ladies Who Want to Fuel Their Workouts](https://health.allwomenstalk.com/of-todays-fabulous-healthy-eats-for-ladies-who-want-to-fuel-their-workouts/)
+- [14 of Today's Full of Taste Healthy Eats for Girls Who Want to Eat Only What's Healthy 🥗](https://diet.allwomenstalk.com/of-todays-full-of-taste-healthy-eats-for-girls-who-want-to-eat-only-whats-healthy/)
+- [16 of Today's Lush Healthy Eats for Ladies Who Want to Be Healthy](https://diet.allwomenstalk.com/of-todays-lush-healthy-eats-for-ladies-who-want-to-be-healthy/)
+- [19 of Today's Yummy Healthy Eats for Women Who Want to Be as Healthy as Possible](https://diet.allwomenstalk.com/of-todays-yummy-healthy-eats-for-women-who-want-to-be-as-healthy-as-possible/)
+- [12 of Today's Flavorsome Healthy Eats for Girls Who Love Nutritious Foods](https://diet.allwomenstalk.com/of-todays-flavorsome-healthy-eats-for-girls-who-love-nutritious-foods/)
+- [23 of Today's Lush Healthy Eats for Ladies Who Are Committed to a Healthy Lifestyle](https://diet.allwomenstalk.com/of-todays-lush-healthy-eats-for-ladies-who-are-committed-to-a-healthy-lifestyle/)
+- [8 Low Carb Vegan Veg out Recipes](https://cooking.allwomenstalk.com/low-carb-vegan-veg-out-recipes/)
+- [7 Reasons Why You Should Become Vegetarian](https://diet.allwomenstalk.com/reasons-why-you-should-become-vegetarian/)
 
 ## Site Information
 

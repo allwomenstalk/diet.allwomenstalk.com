@@ -1,9 +1,9 @@
 ---
 title: "Can Eating Too Much Fruit Actually Be a Bad Thing?"
-description: "Fruit Still Contains Calories, Even if It’s a Health Food; You Can’t Cover Bad Food Choices by Eating Fruit; Fruit Contains Sugar so You Must Balance It"
+description: "You’ve no doubt heard about all the health benefits of eating fruit. It’s loaded with fiber, vitamins and minerals that you need to stay healthy."
 url: "https://diet.allwomenstalk.com/can-eating-too-much-fruit-actually-be-a-bad-thing/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
 # Can Eating Too Much Fruit Actually Be a Bad Thing?
@@ -42,18 +42,18 @@ How much fruit do you eat? Will you be cutting back now that you’ve read this?
 
 ## Related Posts
 
-- [lose last 10 pounds](https://weightloss.allwomenstalk.com/why-those-last-pounds-are-the-hardest-to-lose/)
-- [am i skinny fat or skinny](https://fitness.allwomenstalk.com/do-you-suffer-from-skinny-fat-syndrome/)
-- [good fat comebacks](https://weightloss.allwomenstalk.com/comebacks-for-sneaks-trying-to-sabotage-your-weight-loss/)
-- [new relationship weight gain](https://love.allwomenstalk.com/why-you-gain-more-weight-when-you-have-a-boyfriend/)
-- [reverse freshman 15](https://weightloss.allwomenstalk.com/stress-not-these-cleanses-will-reverse-your-freshman-fifteen/)
-- [what causes a muffin top?](https://diet.allwomenstalk.com/you-dont-have-muffin-top-this-is-whats-really-causing-that-roll/)
-- [choose your belly](https://weightloss.allwomenstalk.com/unexpected-things-that-keep-your-belly-flabby/)
-- [things that slow down your metabolism](https://diet.allwomenstalk.com/everyday-things-that-make-your-metabolism-sluggish/)
 - [what foods are totally fat free](https://diet.allwomenstalk.com/why-you-never-want-to-go-on-a-totally-fat-free-diet/)
+- [reverse freshman 15](https://weightloss.allwomenstalk.com/stress-not-these-cleanses-will-reverse-your-freshman-fifteen/)
+- [am i skinny fat or skinny](https://fitness.allwomenstalk.com/do-you-suffer-from-skinny-fat-syndrome/)
+- [lose last 10 pounds](https://weightloss.allwomenstalk.com/why-those-last-pounds-are-the-hardest-to-lose/)
+- [choose your belly](https://weightloss.allwomenstalk.com/unexpected-things-that-keep-your-belly-flabby/)
+- [good fat comebacks](https://weightloss.allwomenstalk.com/comebacks-for-sneaks-trying-to-sabotage-your-weight-loss/)
 - [girl that eats a lot](https://food.allwomenstalk.com/the-problems-for-girls-who-eat-a-lot/)
-- [8 Healthy Foods That Actually Aren't That Good for...](https://allwomenstalk.com/8-healthy-foods-that-actually-arent-that-good-for-you/)
-- [7 Reasons Why a Crash Diet is a Bad Idea ...](https://allwomenstalk.com/7-reasons-why-a-crash-diet-is-a-bad-idea/)
+- [things that slow down your metabolism](https://diet.allwomenstalk.com/everyday-things-that-make-your-metabolism-sluggish/)
+- [new relationship weight gain](https://love.allwomenstalk.com/why-you-gain-more-weight-when-you-have-a-boyfriend/)
+- [what causes a muffin top?](https://diet.allwomenstalk.com/you-dont-have-muffin-top-this-is-whats-really-causing-that-roll/)
+- [8 Healthy Foods That Actually Aren't That Good for You](https://allwomenstalk.com/8-healthy-foods-that-actually-arent-that-good-for-you/)
+- [7 Reasons Why a Crash Diet is a Bad Idea](https://allwomenstalk.com/7-reasons-why-a-crash-diet-is-a-bad-idea/)
 
 ## Site Information
 

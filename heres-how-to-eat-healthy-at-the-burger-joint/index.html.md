@@ -1,12 +1,12 @@
 ---
-title: "Here's How to Eat Healthy for Girls Who Love Eating out ..."
-description: "Order Your Patty on a Whole Wheat Bun; Pile Your Burger with Veggies; If You Aren’t Set on Beef, Try an Alternative Type of Patty; Go Easy on the Condiments"
+title: "Here's How to Eat Healthy for Girls Who Love Eating out"
+description: "There’s no reason why you have to give up a burger just because you are trying to eat healthy."
 url: "https://diet.allwomenstalk.com/heres-how-to-eat-healthy-at-the-burger-joint/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Here's How to Eat Healthy for Girls Who Love Eating out ...
+# Here's How to Eat Healthy for Girls Who Love Eating out
 
 There’s no reason why you have to give up a burger just because you are trying to eat healthy. There are lots of ways to make your weekly trek to the burger joint without wrecking your diet. A burger can actually be a healthy choice as beef is loaded with protein, iron and B vitamins. You have to be careful about how it’s served though or you could easily wreck all your goals. Here’s how to have that burger you’re craving without feeling any guilt later.
 
@@ -42,18 +42,18 @@ What’s your favorite way to eat a burger? Will you try any of these tips next 
 
 ## Related Posts
 
+- [egg mufins](https://food.allwomenstalk.com/the-healthiest-ways-to-eat-an-egg-muffin/)
+- [healthy food infographics](https://diet.allwomenstalk.com/healthy-eating-infographics-you-are-going-to-use-every-single-day/)
 - [healthy recipe tips](https://diet.allwomenstalk.com/tips-for-healthier-cooking/)
 - [how to trick brain into feeling full](https://diet.allwomenstalk.com/ways-to-trick-your-brain-into-feeling-full/)
-- [healthy food infographics](https://diet.allwomenstalk.com/healthy-eating-infographics-you-are-going-to-use-every-single-day/)
-- [egg mufins](https://food.allwomenstalk.com/the-healthiest-ways-to-eat-an-egg-muffin/)
-- [how to get your stomach to stop rumbling in class](https://health.allwomenstalk.com/how-to-stop-your-stomach-from-grumbling-in-quiet-places/)
-- [ways to eat pizza](https://weightloss.allwomenstalk.com/tricks-to-consume-fewer-calories-when-eating-pizza/)
 - [i wait for you easy](https://food.allwomenstalk.com/wait-til-you-see-these-easy-hacks-to-make-your-food-healthier/)
-- [healthiest snacks at movie theater](https://food.allwomenstalk.com/how-to-eat-healthy-at-the-movie-theater/)
+- [how to get your stomach to stop rumbling in class](https://health.allwomenstalk.com/how-to-stop-your-stomach-from-grumbling-in-quiet-places/)
 - [eat clean challenge](https://diet.allwomenstalk.com/heres-how-to-challenge-yourself-to-eat-clean/)
+- [ways to eat pizza](https://weightloss.allwomenstalk.com/tricks-to-consume-fewer-calories-when-eating-pizza/)
+- [healthiest snacks at movie theater](https://food.allwomenstalk.com/how-to-eat-healthy-at-the-movie-theater/)
 - [clean eating casseroles](https://weightloss.allwomenstalk.com/low-calorie-casseroles-thatll-let-you-stick-to-your-diet/)
-- [9 Helpful Tips for Eating out While on a Diet ...](https://diet.allwomenstalk.com/delicious-tips-for-eating-out-while-on-a-diet/)
-- [Too Tired to Cook? Here's How to Eat Healthy when ...](https://food.allwomenstalk.com/too-tired-to-cook-heres-how-to-eat-healthy-when-you-go-out/)
+- [9 Helpful Tips for Eating out While on a Diet](https://diet.allwomenstalk.com/delicious-tips-for-eating-out-while-on-a-diet/)
+- [Too Tired to Cook? Here's How to Eat Healthy when You Go out](https://food.allwomenstalk.com/too-tired-to-cook-heres-how-to-eat-healthy-when-you-go-out/)
 
 ## Site Information
 

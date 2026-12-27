@@ -1,12 +1,12 @@
 ---
-title: "9 Inspirational Quotes to Help You Stick to Your Health Regime ..."
-description: "Taste Vs. Feeling; Mind Vs. Body; Willpower Vs. Change; Now Vs. Later; Tough Love"
+title: "9 Inspirational Quotes to Help You Stick to Your Health Regime"
+description: "Lately I have been making a conscious effort to eat healthy, exercise and generally be good to my body."
 url: "https://diet.allwomenstalk.com/inspirational-quotes-to-help-you-stick-to-your-health-regime/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2023-12-05"
 ---
 
-# 9 Inspirational Quotes to Help You Stick to Your Health Regime ...
+# 9 Inspirational Quotes to Help You Stick to Your Health Regime
 
 Lately I have been making a conscious effort to eat healthy, exercise and generally be good to my body. However, there are some days that I feel like I have lost all control and literally want to eat my way through London. On these days I have taken to looking up inspirational quotes about healthy living to help pull me through. If you want to stay on the wagon and need a little support or motivation, check out these nuggets of inspiration...
 
@@ -50,18 +50,18 @@ If you have decided to make some healthy changes to your diet and lifestyle then
 
 ## Related Posts
 
-- [9 Quotes to Help You Get through the Day ...](https://inspiration.allwomenstalk.com/quotes-to-help-you-get-through-the-day/)
-- [9 Inspirational Quotes to Get You Running ...](https://health.allwomenstalk.com/inspirational-quotes-to-get-you-running/)
-- [21 Quotes on Love That Will Give You Hope ...](https://love.allwomenstalk.com/quotes-on-love-that-will-give-you-hope/)
-- [21 Inspirational Celebrity Quotes That Will Change...](https://inspiration.allwomenstalk.com/inspirational-celebrity-quotes/)
-- [7 Inspirational Fitness Quotes ...](https://weightloss.allwomenstalk.com/inspirational-fitness-quotes/)
-- [20 Quotes to Keep You Living Happy and Healthy ...](https://inspiration.allwomenstalk.com/quotes-to-keep-you-living-happy-and-healthy/)
+- [9 Inspirational Quotes to Get You Running](https://health.allwomenstalk.com/inspirational-quotes-to-get-you-running/)
+- [7 Inspirational Fitness Quotes](https://weightloss.allwomenstalk.com/inspirational-fitness-quotes/)
+- [9 Quotes to Help You Get through the Day](https://inspiration.allwomenstalk.com/quotes-to-help-you-get-through-the-day/)
+- [20 Quotes to Keep You Living Happy and Healthy](https://inspiration.allwomenstalk.com/quotes-to-keep-you-living-happy-and-healthy/)
+- [21 Inspirational Celebrity Quotes That Will Change Your Life](https://inspiration.allwomenstalk.com/inspirational-celebrity-quotes/)
+- [nothing worth having was ever achieved without effort meaning](https://inspiration.allwomenstalk.com/wonderful-quotes-about-success-to-motivate-you-every-day/)
+- [21 Quotes on Love That Will Give You Hope](https://love.allwomenstalk.com/quotes-on-love-that-will-give-you-hope/)
 - [perfect your craft quotes](https://books.allwomenstalk.com/inspirational-quotes-about-writing-by-authors/)
-- [7 Great Quotes about Self-Esteem for when You're i...](https://inspiration.allwomenstalk.com/great-quotes-about-self-esteem-for-when-youre-in-need-of-a-boost/)
-- [nothing worth having was ever achieved without eff...](https://inspiration.allwomenstalk.com/wonderful-quotes-about-success-to-motivate-you-every-day/)
-- [7 Inspirational Quotes for the School Year to Help...](https://inspiration.allwomenstalk.com/inspirational-quotes-for-the-school-year-to-help-you-get-through/)
-- [7 Tips to Maintain Good Health ...](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
-- [10 Things to Know to Stay Healthy ...](https://health.allwomenstalk.com/things-to-know-to-stay-healthy/)
+- [7 Inspirational Quotes for the School Year to Help You Get through](https://inspiration.allwomenstalk.com/inspirational-quotes-for-the-school-year-to-help-you-get-through/)
+- [7 Great Quotes about Self-Esteem for when You're in Need of a Boost](https://inspiration.allwomenstalk.com/great-quotes-about-self-esteem-for-when-youre-in-need-of-a-boost/)
+- [7 Tips to Maintain Good Health](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
+- [10 Things to Know to Stay Healthy](https://health.allwomenstalk.com/things-to-know-to-stay-healthy/)
 
 ## Site Information
 

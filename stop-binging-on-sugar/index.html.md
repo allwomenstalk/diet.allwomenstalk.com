@@ -1,12 +1,12 @@
 ---
-title: "Health Tip: Stop Binging on Sugar ..."
-description: "Sugar is Bad for You; Its Super Addictive; So What Should Be Avoided?; Can I Eat Fruit?; I Will Starve to Death!"
+title: "Health Tip: Stop Binging on Sugar"
+description: "It seems like everyone is addicted to the white stuff, and no I’m not talking about cocaine."
 url: "https://diet.allwomenstalk.com/stop-binging-on-sugar/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Health Tip: Stop Binging on Sugar ...
+# Health Tip: Stop Binging on Sugar
 
 It seems like everyone is addicted to the white stuff, and no I’m not talking about cocaine. Everyone is consuming way too much sugar and its makes us fatter and is sending us on an emotional roller coaster. So, I randomly bet my mum that if she could drop down and give me 20 push-ups, I would give up sugar for one month. My mum is in remission from cancer, so I thought I was safe from losing any bets. I was SO wrong, and here I am 3 weeks into my new sugar free diet. We are talking NO cake, NO sugar in my tea, NO white Bread and NO more candy. I admit for the first week I was very angry by my new sugar free situation... but as the days have gone by I am starting to feel so much happier and full of energy. Besides I think to myself if mum can beat cancer, I should be able to beat my sugar addiction. Read on to find out why it’s time to kick the habit and stop binging on the white stuff.
 
@@ -42,18 +42,18 @@ I am not the sort of girl that normally goes on diets and I don’t pretend to b
 
 ## Related Posts
 
-- [healthy recipe tips](https://diet.allwomenstalk.com/tips-for-healthier-cooking/)
-- [healthy food infographics](https://diet.allwomenstalk.com/healthy-eating-infographics-you-are-going-to-use-every-single-day/)
-- [eat clean challenge](https://diet.allwomenstalk.com/heres-how-to-challenge-yourself-to-eat-clean/)
-- [egg mufins](https://food.allwomenstalk.com/the-healthiest-ways-to-eat-an-egg-muffin/)
-- [healthy burger place](https://diet.allwomenstalk.com/heres-how-to-eat-healthy-at-the-burger-joint/)
-- [piastrella pizzaria](https://food.allwomenstalk.com/unique-foods-to-use-as-your-pizza-crust/)
 - [does pizza cause weight gain](https://diet.allwomenstalk.com/heres-how-to-eat-pizza-without-wrecking-your-waistline/)
+- [piastrella pizzaria](https://food.allwomenstalk.com/unique-foods-to-use-as-your-pizza-crust/)
+- [healthy burger place](https://diet.allwomenstalk.com/heres-how-to-eat-healthy-at-the-burger-joint/)
+- [egg mufins](https://food.allwomenstalk.com/the-healthiest-ways-to-eat-an-egg-muffin/)
+- [healthy food infographics](https://diet.allwomenstalk.com/healthy-eating-infographics-you-are-going-to-use-every-single-day/)
+- [healthy recipe tips](https://diet.allwomenstalk.com/tips-for-healthier-cooking/)
 - [how to trick brain into feeling full](https://diet.allwomenstalk.com/ways-to-trick-your-brain-into-feeling-full/)
-- [how to get your stomach to stop rumbling in class](https://health.allwomenstalk.com/how-to-stop-your-stomach-from-grumbling-in-quiet-places/)
 - [i wait for you easy](https://food.allwomenstalk.com/wait-til-you-see-these-easy-hacks-to-make-your-food-healthier/)
-- [7 Tips to Kick the Sugar Habit ...](https://allwomenstalk.com/7-tips-to-kick-the-sugar-habit/)
-- [9 Helpful Ways to Cut Sugar from Your Diet ...](https://allwomenstalk.com/9-helpful-ways-to-cut-sugar-from-your-diet/)
+- [how to get your stomach to stop rumbling in class](https://health.allwomenstalk.com/how-to-stop-your-stomach-from-grumbling-in-quiet-places/)
+- [eat clean challenge](https://diet.allwomenstalk.com/heres-how-to-challenge-yourself-to-eat-clean/)
+- [7 Tips to Kick the Sugar Habit](https://allwomenstalk.com/7-tips-to-kick-the-sugar-habit/)
+- [9 Helpful Ways to Cut Sugar from Your Diet](https://allwomenstalk.com/9-helpful-ways-to-cut-sugar-from-your-diet/)
 
 ## Site Information
 

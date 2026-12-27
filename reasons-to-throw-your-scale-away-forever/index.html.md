@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Throw Your Scale Away Forever ..."
-description: "It Ruins Your Day; It Alters Your Hunger Cues; It Isn’t Always Right; It Can Cause an Eating Disorder; It Devalues You"
+title: "7 Reasons to Throw Your Scale Away Forever"
+description: "Ten years ago, I quit weighing myself for good, and never looked back, so I’d like to share some reasons to throw your scale away if you live by the…"
 url: "https://diet.allwomenstalk.com/reasons-to-throw-your-scale-away-forever/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons to Throw Your Scale Away Forever ...
+# 7 Reasons to Throw Your Scale Away Forever
 
 Ten years ago, I quit weighing myself for good, and never looked back, so I’d like to share some reasons to throw your scale away if you live by the number it tells you each day. Scales can be helpful for people that are overweight, and losing at first. It helps them keep progress of how they are doing. Or, for someone who is at a deathly low weight and gaining weight, it might be helpful for allowing them to see progress. Yet, for most of us, the scale is nothing more than an instrument of numerical torture. I prefer to go by how my clothes fit to see if I’m losing or gaining weight, and adjust accordingly. I have actually held a more steady weight the last two years of my life than ever, and haven’t done it through watching a scale needle hover, I promise. Getting rid of your scale has tons of benefits. Join me in celebrating all the reasons to throw your scale away, right this minute!
 
@@ -42,18 +42,18 @@ If you’re struggling with throwing the scale away, why? What’s the number on
 
 ## Related Posts
 
-- [7 Clinical Signs and Causes of Obesity to Be Aware...](https://vityle.com/clinical-signs-and-causes-of-obesity-to-be-aware-of-and-what-to-do/)
-- [7 Things You Should Know about a Loved One with an...](https://health.allwomenstalk.com/things-you-should-know-about-a-loved-one-with-an-eating-disorder/)
-- [7 Weight Gain Traps to Avoid at Work ...](https://weightloss.allwomenstalk.com/weight-gain-traps-to-avoid-at-work/)
-- [11 Facts about Binge Eating All Women Should Know ...](https://vityle.com/facts-about-binge-eating-all-women-should-know-and-understand/)
-- [7 Worst Diet Tips That You Should Ignore Now ...](https://diet.allwomenstalk.com/worst-diet-tips-that-you-should-ignore-now/)
-- [7 Important Factors to Consider before Losing Weig...](https://weightloss.allwomenstalk.com/important-factors-to-consider-before-losing-weight/)
-- [7 Signs Your Diet is Ruining Your Thyroid ...](https://diet.allwomenstalk.com/signs-your-diet-is-ruining-your-thyroid/)
-- [7 Worst Weight Loss Myths That You Should Lose For...](https://weightloss.allwomenstalk.com/worst-weight-loss-myths-that-you-should-lose-forever/)
-- [9 Things You Should Know about Brain Chemistry and...](https://vityle.com/things-you-should-know-about-brain-chemistry-and-your-diet/)
-- [9 Things to Try when Diets Don't Work ...](https://diet.allwomenstalk.com/things-to-try-when-diets-dont-work/)
-- [7 Reasons You Might Be Struggling to Lose Weight ....](https://weightloss.allwomenstalk.com/7-reasons-you-might-be-struggling-to-lose-weight/)
-- [7 Reasons Not to Diet ...](https://diet.allwomenstalk.com/7-reasons-not-to-diet/)
+- [9 Things to Try when Diets Don't Work](https://diet.allwomenstalk.com/things-to-try-when-diets-dont-work/)
+- [7 Important Factors to Consider before Losing Weight](https://weightloss.allwomenstalk.com/important-factors-to-consider-before-losing-weight/)
+- [7 Worst Diet Tips That You Should Ignore Now](https://diet.allwomenstalk.com/worst-diet-tips-that-you-should-ignore-now/)
+- [7 Things You Should Know about a Loved One with an Eating Disorder](https://health.allwomenstalk.com/things-you-should-know-about-a-loved-one-with-an-eating-disorder/)
+- [7 Weight Gain Traps to Avoid at Work](https://weightloss.allwomenstalk.com/weight-gain-traps-to-avoid-at-work/)
+- [11 Facts about Binge Eating All Women Should Know and Understand](https://vityle.com/facts-about-binge-eating-all-women-should-know-and-understand/)
+- [9 Things You Should Know about Brain Chemistry and Your Diet](https://vityle.com/things-you-should-know-about-brain-chemistry-and-your-diet/)
+- [7 Worst Weight Loss Myths That You Should Lose Forever](https://weightloss.allwomenstalk.com/worst-weight-loss-myths-that-you-should-lose-forever/)
+- [7 Signs Your Diet is Ruining Your Thyroid](https://diet.allwomenstalk.com/signs-your-diet-is-ruining-your-thyroid/)
+- [7 Clinical Signs and Causes of Obesity to Be Aware of and What to do](https://vityle.com/clinical-signs-and-causes-of-obesity-to-be-aware-of-and-what-to-do/)
+- [7 Reasons You Might Be Struggling to Lose Weight](https://weightloss.allwomenstalk.com/7-reasons-you-might-be-struggling-to-lose-weight/)
+- [7 Reasons Not to Diet](https://diet.allwomenstalk.com/7-reasons-not-to-diet/)
 
 ## Site Information
 

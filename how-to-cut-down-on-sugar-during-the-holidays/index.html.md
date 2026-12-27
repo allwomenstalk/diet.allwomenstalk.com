@@ -1,12 +1,12 @@
 ---
-title: "How to Cut down on Sugar during the Holidays ..."
-description: "Think before You Drink; Bake with Coconut Sugar Instead of Refined Sugar; Drink Water before, during and after; Have a Healthy Breakfast; Avoid the Soda"
+title: "How to Cut down on Sugar during the Holidays"
+description: "As the holidays quickly approach it seems like you are surrounded by sugar."
 url: "https://diet.allwomenstalk.com/how-to-cut-down-on-sugar-during-the-holidays/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Cut down on Sugar during the Holidays ...
+# How to Cut down on Sugar during the Holidays
 
 As the holidays quickly approach it seems like you are surrounded by sugar. Nearly every appetizer, dessert, dinner and drink is laden in sugar and you feel doomed. Are you destined to pack on pounds during the holidays? Does weight gain go hand in hand with celebrating a holiday? As a certified trainer I like to think definitely not but to combat this it does take strategy, planning and some simple common sense. So let me help you to cut down the sugar this holiday season and stay slim!
 
@@ -42,18 +42,18 @@ So are you ready to stay strong this holiday season and avoid overconsuming suga
 
 ## Related Posts
 
-- [You Can Control Your Appetite if You do These Simp...](https://weightloss.allwomenstalk.com/you-can-control-your-appetite-if-you-do-these-simple-things/)
-- [These 7 Tips Will Help You Tackle Comfort Food Cra...](https://diet.allwomenstalk.com/these-tips-will-help-you-tackle-comfort-food-cravings/)
-- [Eat Healthier by Setting These New Year's Resoluti...](https://diet.allwomenstalk.com/eat-healthier-by-setting-these-new-years-resolutions-for-yourself/)
-- [7 Tips to Snack Smarter and Gain Less ...](https://food.allwomenstalk.com/tips-to-snack-smarter-and-gain-less/)
-- [How to Stick to Your New Year's Resolution of Eati...](https://diet.allwomenstalk.com/how-to-stick-to-your-new-years-resolution-of-eating-more-healthily/)
-- [How to Eat Better in 2019 than You Did in 2018 ...](https://diet.allwomenstalk.com/how-to-eat-better-in-than-you-did-in/)
-- [How to Start the New Year off on a Healthier Foot ...](https://health.allwomenstalk.com/how-to-start-the-new-year-off-on-a-healthier-foot/)
-- [How to Prevent Sugar from Sneaking into Your Food ...](https://diet.allwomenstalk.com/how-to-prevent-sugar-from-sneaking-into-your-food/)
-- [Make Your Diet Easier to Stick to with These Simpl...](https://weightloss.allwomenstalk.com/make-your-diet-easier-to-stick-to-with-these-simple-steps/)
-- [Don't Forget to do These 7 Heathy Things before th...](https://health.allwomenstalk.com/dont-forget-to-do-these-heathy-things-before-the-years-end/)
-- [10 Ways Not to Gain Weight during the Holiday Seas...](https://allwomenstalk.com/10-ways-not-to-gain-weight-during-the-holiday-season/)
-- [12 Easy Ways to Not Put Weight during Holidays ...](https://allwomenstalk.com/12-easy-ways-not-to-put-weight-during-holidays/)
+- [These 7 Tips Will Help You Tackle Comfort Food Cravings](https://diet.allwomenstalk.com/these-tips-will-help-you-tackle-comfort-food-cravings/)
+- [7 Tips to Snack Smarter and Gain Less](https://food.allwomenstalk.com/tips-to-snack-smarter-and-gain-less/)
+- [How to Stick to Your New Year's Resolution of Eating Better](https://diet.allwomenstalk.com/how-to-stick-to-your-new-years-resolution-of-eating-more-healthily/)
+- [Eat Healthier by Setting These New Year's Resolutions for Yourself](https://diet.allwomenstalk.com/eat-healthier-by-setting-these-new-years-resolutions-for-yourself/)
+- [How to Start the New Year off on a Healthier Foot](https://health.allwomenstalk.com/how-to-start-the-new-year-off-on-a-healthier-foot/)
+- [How to Prevent Sugar from Sneaking into Your Food](https://diet.allwomenstalk.com/how-to-prevent-sugar-from-sneaking-into-your-food/)
+- [You Can Control Your Appetite if You do These Simple Things](https://weightloss.allwomenstalk.com/you-can-control-your-appetite-if-you-do-these-simple-things/)
+- [Don't Forget to do These 7 Heathy Things before the Year's End](https://health.allwomenstalk.com/dont-forget-to-do-these-heathy-things-before-the-years-end/)
+- [How to Eat Better in 2019 than You Did in 2018](https://diet.allwomenstalk.com/how-to-eat-better-in-than-you-did-in/)
+- [Make Your Diet Easier to Stick to with These Simple Steps](https://weightloss.allwomenstalk.com/make-your-diet-easier-to-stick-to-with-these-simple-steps/)
+- [10 Ways Not to Gain Weight during the Holiday Season](https://allwomenstalk.com/10-ways-not-to-gain-weight-during-the-holiday-season/)
+- [12 Easy Ways to Not Put Weight during Holidays](https://allwomenstalk.com/12-easy-ways-not-to-put-weight-during-holidays/)
 
 ## Site Information
 

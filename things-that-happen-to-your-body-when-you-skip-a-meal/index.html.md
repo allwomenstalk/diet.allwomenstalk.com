@@ -1,12 +1,12 @@
 ---
-title: "7 Things That Happen to Your Body when You Skip a Meal ..."
-description: "Your Hormones Change; Digestive Problems; Fat Storage; Fatigue; You Become Moody"
+title: "7 Things That Happen to Your Body when You Skip a Meal"
+description: "I probably don’t have to tell you that skipping meals is a poor choice, but you should still be aware of some things that happen to your body when you…"
 url: "https://diet.allwomenstalk.com/things-that-happen-to-your-body-when-you-skip-a-meal/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2014-05-05"
 ---
 
-# 7 Things That Happen to Your Body when You Skip a Meal ...
+# 7 Things That Happen to Your Body when You Skip a Meal
 
 I probably don’t have to tell you that skipping meals is a poor choice, but you should still be aware of some things that happen to your body when you skip a meal. Skipping meals, for some reason, is quite popular in our culture. We’re either on a diet, in a rush, or just not hungry at meal time. Whatever the case, be sure you’re aware of these things that happen to your body when you skip a meal. Then I hope you can sacrifice 30 minutes three times throughout your day to sit down and have a proper meal. Eating is a natural pleasure, so enjoy it in the healthiest way you can through regular meal times. Your diet and your health will thank you for it!
 
@@ -42,18 +42,18 @@ The best way to prevent skipping meals is to have an easy breakfast, such as a s
 
 ## Related Posts
 
+- [worst food for weight loss](https://food.allwomenstalk.com/worst-foods-to-eat-for-breakfast-if-youre-trying-to-lose-weight/)
+- [eating junk food after workout](https://food.allwomenstalk.com/worst-foods-to-eat-after-a-workout/)
+- [how to gain back weight after being sick](https://health.allwomenstalk.com/tips-for-gaining-weight-after-an-illness/)
+- [cracklin' oat bran cereal nutrition](https://food.allwomenstalk.com/cereals-you-should-avoid-if-youre-on-a-diet/)
 - [eliminating grains from diet](https://health.allwomenstalk.com/reasons-to-eliminate-grains-from-your-diet/)
 - [dr oz rice diet](https://diet.allwomenstalk.com/things-you-need-to-know-about-dr-ozs-ultimate-diet/)
-- [cracklin' oat bran cereal nutrition](https://food.allwomenstalk.com/cereals-you-should-avoid-if-youre-on-a-diet/)
-- [pros and cons of the jenny craig diet](https://diet.allwomenstalk.com/surprising-cons-of-prepackaged-food-diets/)
-- [things i will stop doing to achieve my fitness goa...](https://funny.allwomenstalk.com/things-to-stop-doing-if-you-want-to-get-in-shape/)
-- [how to gain back weight after being sick](https://health.allwomenstalk.com/tips-for-gaining-weight-after-an-illness/)
 - [is wendy's unhealthy](https://food.allwomenstalk.com/of-the-worst-fast-food-chains-you-should-avoid-on-a-diet/)
-- [worst food for weight loss](https://food.allwomenstalk.com/worst-foods-to-eat-for-breakfast-if-youre-trying-to-lose-weight/)
 - [why is the number on the scale not going down](https://weightloss.allwomenstalk.com/reasons-why-the-number-on-the-scale-doesnt-matter/)
-- [eating junk food after workout](https://food.allwomenstalk.com/worst-foods-to-eat-after-a-workout/)
-- [10 Signs You Will Lose Weight Fast ...](https://allwomenstalk.com/10-signs-you-will-lose-weight-fast/)
-- [7 Reasons You Must Eat Breakfast for Your Health ....](https://health.allwomenstalk.com/reasons-you-must-eat-breakfast-for-your-health/)
+- [things i will stop doing to achieve my fitness goal](https://funny.allwomenstalk.com/things-to-stop-doing-if-you-want-to-get-in-shape/)
+- [pros and cons of the jenny craig diet](https://diet.allwomenstalk.com/surprising-cons-of-prepackaged-food-diets/)
+- [10 Signs You Will Lose Weight Fast](https://allwomenstalk.com/10-signs-you-will-lose-weight-fast/)
+- [7 Reasons You Must Eat Breakfast for Your Health](https://health.allwomenstalk.com/reasons-you-must-eat-breakfast-for-your-health/)
 
 ## Site Information
 

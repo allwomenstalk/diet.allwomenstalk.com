@@ -1,12 +1,12 @@
 ---
-title: "10 Worst Foods to Eat before Bed ..."
-description: "Coffee; Chocolate; Cheese; Spicy Thai; Cookies, Cake, Ice Cream…"
+title: "10 Worst Foods to Eat before Bed"
+description: "It’s bedtime, and you’re feeling snacky."
 url: "https://diet.allwomenstalk.com/worst-foods-to-eat-before-bed/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Worst Foods to Eat before Bed ...
+# 10 Worst Foods to Eat before Bed
 
 It’s bedtime, and you’re feeling snacky. But as you stand in front of the fridge, you’re a little worried your snack choice might end up keeping you awake all night, so what to do? No worries. Here is a list of the worst [foods to eat](https://food.allwomenstalk.com/frugal-foods-you-can-eat-everyday-to-save-money-and-still-eat-healthy/) before bed. As long as your snack choice in under 200 calories, and doesn’t have caffeine, and as long as it’s not on my list, give it a go, and satisfy that salty or sweet craving! Here are the 10 worst foods to eat before bed.
 
@@ -52,22 +52,20 @@ They’re greasy and salty and oh-so-delicious, but French fries are another of 
 
 See, sweetie? You can still snack at bedtime, but try to keep the snack light, not overly sweet or caffeinated, and under 200 calories (so it doesn’t sit heavy in your belly). As long as your snack doesn’t appear on my list, and as long as it meets the other criteria, dig in… then go scrub your teeth, wash your hands and face, grab your snuggly blanket, and get ready for dreamland! What’s your favorite bedtime snack, and why? Does it help you sleep? Do tell!
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/145241156703201012/)
-
 ## Related Posts
 
-- [tastiest exotic fruits](https://food.allwomenstalk.com/awesome-exotic-fruits-to-try/)
+- [how much calories are in a salad](https://food.allwomenstalk.com/fresh-salads-under-100-calories/)
 - [filling healthy lunches for work](https://food.allwomenstalk.com/healthy-and-delicious-lunch-ideas-for-work/)
+- [tastiest exotic fruits](https://food.allwomenstalk.com/awesome-exotic-fruits-to-try/)
+- [fast food desserts under 300 calories](https://diet.allwomenstalk.com/fast-food-favorites-under-400-calories-to-have-occasionally/)
+- [healthies grains](https://food.allwomenstalk.com/healthiest-whole-grains-to-enjoy/)
 - [healthy fall habits](https://food.allwomenstalk.com/healthiest-fall-foods-to-add-to-your-table/)
 - [sushi options](https://diet.allwomenstalk.com/healthiest-sushi-options-to-enjoy/)
-- [how much calories are in a salad](https://food.allwomenstalk.com/fresh-salads-under-100-calories/)
+- [what salad dressing has the least calories](https://diet.allwomenstalk.com/high-calorie-salad-dressings-to-avoid/)
 - [low calorie cereal bars](https://diet.allwomenstalk.com/healthy-alternatives-to-not-so-healthy-cereal-bars/)
 - [best late night junk food](https://health.allwomenstalk.com/healthy-late-night-alternatives-to-junk-food/)
-- [fast food desserts under 300 calories](https://diet.allwomenstalk.com/fast-food-favorites-under-400-calories-to-have-occasionally/)
-- [what salad dressing has the least calories](https://diet.allwomenstalk.com/high-calorie-salad-dressings-to-avoid/)
-- [healthies grains](https://food.allwomenstalk.com/healthiest-whole-grains-to-enjoy/)
-- [7 Healthy Snacks to Have before Dinner ...](https://diet.allwomenstalk.com/healthy-snacks-to-have-before-dinner/)
-- [7 Most Unhealthy Foods to Avoid ...](https://health.allwomenstalk.com/most-unhealthy-foods-to-avoid/)
+- [7 Healthy Snacks to Have before Dinner](https://diet.allwomenstalk.com/healthy-snacks-to-have-before-dinner/)
+- [7 Most Unhealthy Foods to Avoid](https://health.allwomenstalk.com/most-unhealthy-foods-to-avoid/)
 
 ## Site Information
 

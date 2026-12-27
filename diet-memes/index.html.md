@@ -1,12 +1,12 @@
 ---
-title: "45 Diet Memes to Laugh Your Way through Your Salad ..."
-description: "#1; #2; #3; #4; #5"
+title: "45 Diet Memes to Laugh Your Way through Your Salad"
+description: "We've probably all been there at one point or another-salads, chicken, veggies, and other healthy foods that we're silently crying into as we try to eat…"
 url: "https://diet.allwomenstalk.com/diet-memes/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2024-03-07"
 ---
 
-# 45 Diet Memes to Laugh Your Way through Your Salad ...
+# 45 Diet Memes to Laugh Your Way through Your Salad
 
 We've probably all been there at one point or another-salads, chicken, veggies, and other healthy foods that we're silently crying into as we try to eat our way skinny. Dieting sucks a lot of the time and that's where these awesome and hilarious diet memes will help you eat your healthy food with a smile on your face.
 
@@ -192,18 +192,18 @@ We've probably all been there at one point or another-salads, chicken, veggies, 
 
 ## Related Posts
 
-- [What Exactly Are Superfoods?](https://allwomenstalk.com/what-exactly-are-superfoods/)
-- [Foods to Snack on Even when You're Dieting ...](https://allwomenstalk.com/foods-to-snack-on-even-when-youre-dieting/)
-- [Top 10 Cancer Fighting Foods](https://allwomenstalk.com/top-10-cancer-fighting-foods/)
-- [cheapest meal replacement shakes](https://health.allwomenstalk.com/best-meal-replacement-shakes-for-women/)
-- [foods to avoid if you want clear skin](https://allwomenstalk.com/clear-skin-diet-foods-to-avoid/)
-- [fall foods for kids](https://food.allwomenstalk.com/fun-fall-foods-your-kids-will-love/)
 - [benefits of smoked salmon](https://diet.allwomenstalk.com/is-smoked-salmon-healthy-smokeysteakranch/)
+- [fall foods for kids](https://food.allwomenstalk.com/fun-fall-foods-your-kids-will-love/)
+- [foods to avoid if you want clear skin](https://allwomenstalk.com/clear-skin-diet-foods-to-avoid/)
+- [cheapest meal replacement shakes](https://health.allwomenstalk.com/best-meal-replacement-shakes-for-women/)
 - [california whey](https://allwomenstalk.com/animal-free-whey-protein-california-performance-co/)
+- [Top 10 Cancer Fighting Foods](https://allwomenstalk.com/top-10-cancer-fighting-foods/)
 - [Plum Baby Organic Superfoods](https://allwomenstalk.com/plum-baby-organic-superfoods/)
-- [And Eating It Too ...](https://allwomenstalk.com/and-eating-it-too/)
-- [10 Yummy Salads to Cool down Your Summer ...](https://cooking.allwomenstalk.com/10-yummy-salads-to-cool-down-your-summer/)
-- [7 Delightfully Easy and Unbelievably Tasty Salad R...](https://food.allwomenstalk.com/delightfully-easy-and-unbelievably-tasty-salad-recipes/)
+- [And Eating It Too](https://allwomenstalk.com/and-eating-it-too/)
+- [What Exactly Are Superfoods?](https://allwomenstalk.com/what-exactly-are-superfoods/)
+- [Foods to Snack on Even when You're Dieting](https://allwomenstalk.com/foods-to-snack-on-even-when-youre-dieting/)
+- [10 Yummy Salads to Cool down Your Summer](https://cooking.allwomenstalk.com/10-yummy-salads-to-cool-down-your-summer/)
+- [7 Delightfully Easy and Unbelievably Tasty Salad Recipes](https://food.allwomenstalk.com/delightfully-easy-and-unbelievably-tasty-salad-recipes/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Choosing to Go Vegetarian as a Student ..."
-description: "Protein; Calcium; Vitamin D; Iron; Vitamin B-12"
+title: "Choosing to Go Vegetarian as a Student"
+description: "The period in which you apply to, get accepted to, and move to university can be one some of the most exciting and formative years of your life."
 url: "https://diet.allwomenstalk.com/choosing-to-go-vegetarian-as-a-student/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2019-04-06"
 ---
 
-# Choosing to Go Vegetarian as a Student ...
+# Choosing to Go Vegetarian as a Student
 
 The period in which you apply to, get accepted to, and move to university can be one some of the most exciting and formative years of your life. There are big decisions to be made all round from education to social life to personal health, and one particular personal health choice that is becoming more and more popular with today’s student body is going vegetarian. This decision can stem from a health perspective, a financial perspective or indeed an ethical perspective, but the truth of the matter is that for any student planning on going veggie at college, there can often be a lack of choices and variety, particularly in catered halls and campus cafeterias.
 
@@ -51,18 +51,18 @@ The key thing to remember whether you are a meat eater or a vegetarian is that i
 
 ## Related Posts
 
-- [healthy habits for college students](https://lifestyle.allwomenstalk.com/healthy-habits-to-start-in-college/)
-- [6 Tips for Managing the Stress of Nursing School ....](https://lifestyle.allwomenstalk.com/tips-for-managing-the-stress-of-nursing-school/)
-- [+8 ways you can cut the cost of college](https://money.allwomenstalk.com/ways-to-cut-the-cost-of-college/)
-- [10 Supplies for College You Will Really Need ...](https://lifestyle.allwomenstalk.com/supplies-for-college-you-will-really-need/)
-- [How to Get the Most out of a College Visit ...](https://lifestyle.allwomenstalk.com/how-to-get-the-most-out-of-a-college-visit/)
-- [Back to School in Style - A Guide to Looking and F...](https://allwomenstalk.com/back-to-school-in-style-guide/)
-- [7 Ways to Prep for College ...](https://lifestyle.allwomenstalk.com/7-ways-to-prep-for-college/)
+- [How to Get the Most out of a College Visit](https://lifestyle.allwomenstalk.com/how-to-get-the-most-out-of-a-college-visit/)
+- [6 Tips for Managing the Stress of Nursing School](https://lifestyle.allwomenstalk.com/tips-for-managing-the-stress-of-nursing-school/)
+- [Back to School in Style - A Guide to Looking and Feeling Your Best This Academic Year](https://allwomenstalk.com/back-to-school-in-style-guide/)
+- [15 Top-Tier Universities in the USA Every Aspiring Student Dreams Of](https://lifestyle.allwomenstalk.com/most-prestigious-universities-usa/)
 - [citizens reward program ohio](https://parenting.allwomenstalk.com/7-rewards-programs-to-help-your-school/)
-- [15 Top-Tier Universities in the USA Every Aspiring...](https://lifestyle.allwomenstalk.com/most-prestigious-universities-usa/)
+- [+8 ways you can cut the cost of college](https://money.allwomenstalk.com/ways-to-cut-the-cost-of-college/)
 - [good affordable colleges](https://money.allwomenstalk.com/the-most-affordable-colleges-in-the-usa/)
-- [7 Reasons Why You Should Become Vegetarian ...](https://diet.allwomenstalk.com/reasons-why-you-should-become-vegetarian/)
-- [7 Reasons to Become Vegetarian ...](https://allwomenstalk.com/7-reasons-to-become-vegetarian/)
+- [7 Ways to Prep for College](https://lifestyle.allwomenstalk.com/7-ways-to-prep-for-college/)
+- [healthy habits for college students](https://lifestyle.allwomenstalk.com/healthy-habits-to-start-in-college/)
+- [10 Supplies for College You Will Really Need](https://lifestyle.allwomenstalk.com/supplies-for-college-you-will-really-need/)
+- [7 Reasons Why You Should Become Vegetarian](https://diet.allwomenstalk.com/reasons-why-you-should-become-vegetarian/)
+- [7 Reasons to Become Vegetarian](https://allwomenstalk.com/7-reasons-to-become-vegetarian/)
 
 ## Site Information
 

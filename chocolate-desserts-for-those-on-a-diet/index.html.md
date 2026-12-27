@@ -1,12 +1,12 @@
 ---
-title: "8 Chocolate Desserts for Those on a Diet ..."
-description: "Chocolate Cheesecake Bites; Hershey Kisses; Lowfat Chocolate Mousse; Cocoa Meringue Drops; Low Calorie Chocolate Chip Cookies"
+title: "8 Chocolate Desserts for Those on a Diet"
+description: "Many dieters often fall into the temptation trap of the sweet tooth and blow their diets into oblivion."
 url: "https://diet.allwomenstalk.com/chocolate-desserts-for-those-on-a-diet/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2011-06-21"
 ---
 
-# 8 Chocolate Desserts for Those on a Diet ...
+# 8 Chocolate Desserts for Those on a Diet
 
 Many dieters often fall into the temptation trap of the sweet tooth and blow their diets into oblivion. Counting calories and reducing your fat intake can be a challenge as you attend social gatherings and office parties. Treating yourself kindly and avoiding sweets do not go hand in hand. There are some sweet chocolate recipes out there for the dieter that can be enjoyed in moderation to satisfy your sweet tooth. The key to enjoyment is to know what you are eating and how much you can eat without falling off of your diet wagon. Here are 8 chocolate desserts for those on a diet. Enjoy!
 
@@ -46,18 +46,18 @@ With these 8 chocolate desserts for those on a diet, you won’t feel left out a
 
 ## Related Posts
 
-- [8 Desserts You Have to Try ...](https://thecrepescafe.com/8-desserts-you-have-to-try/)
-- [8 No Bake Chocolate Desserts ...](https://baking.allwomenstalk.com/no-bake-chocolate-desserts/)
-- [7 Delicious Desserts under 200 Calories ...](https://cooking.allwomenstalk.com/delicious-desserts-under-200-calories/)
-- [8 Low Fat Dessert Ideas ...](https://thecrepescafe.com/low-fat-dessert-ideas/)
-- [7 Low Fat Dessert Recipes ...](https://diet.allwomenstalk.com/low-fat-dessert-recipes/)
-- [8 Amazingly Low-Fat Desserts for Health-Conscious ...](https://diet.allwomenstalk.com/amazingly-low-fat-desserts-for-health-conscious-eaters/)
-- [7 Top Chocolate Dessert Ideas ...](https://desserts.allwomenstalk.com/top-chocolate-dessert-ideas/)
-- [10 Delicious Desserts with Least Calories ...](https://allwomenstalk.com/delicious-desserts-with-least-calories/)
-- [8 Fabulous Desserts for Christmas ...](https://eatial.com/8-fabulous-desserts-for-christmas/)
-- [7 Organic Desserts to Indulge in ...](https://thecrepescafe.com/7-organic-desserts-to-indulge-in/)
-- [8 Low-Fat Sweet Treats ...](https://allwomenstalk.com/8-low-fat-sweet-treats/)
-- [9 Delicious Holiday Desserts ...](https://allwomenstalk.com/9-delicious-holiday-desserts/)
+- [8 Desserts You Have to Try](https://thecrepescafe.com/8-desserts-you-have-to-try/)
+- [8 No Bake Chocolate Desserts](https://baking.allwomenstalk.com/no-bake-chocolate-desserts/)
+- [7 Delicious Desserts under 200 Calories](https://cooking.allwomenstalk.com/delicious-desserts-under-200-calories/)
+- [8 Low Fat Dessert Ideas](https://thecrepescafe.com/low-fat-dessert-ideas/)
+- [7 Low Fat Dessert Recipes](https://diet.allwomenstalk.com/low-fat-dessert-recipes/)
+- [8 Amazingly Low-Fat Desserts for Health-Conscious Eaters](https://diet.allwomenstalk.com/amazingly-low-fat-desserts-for-health-conscious-eaters/)
+- [7 Top Chocolate Dessert Ideas](https://desserts.allwomenstalk.com/top-chocolate-dessert-ideas/)
+- [10 Delicious Desserts with Least Calories](https://allwomenstalk.com/delicious-desserts-with-least-calories/)
+- [8 Fabulous Desserts for Christmas](https://eatial.com/8-fabulous-desserts-for-christmas/)
+- [7 Organic Desserts to Indulge in](https://thecrepescafe.com/7-organic-desserts-to-indulge-in/)
+- [8 Low-Fat Sweet Treats](https://allwomenstalk.com/8-low-fat-sweet-treats/)
+- [9 Delicious Holiday Desserts](https://allwomenstalk.com/9-delicious-holiday-desserts/)
 
 ## Site Information
 

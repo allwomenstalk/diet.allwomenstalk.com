@@ -1,12 +1,12 @@
 ---
-title: "Clean Eating Recipes You'll Enjoy , Especially in Winter ..."
-description: "Cinnamon Pecan Roasted Butternut Squash; Homemade Hot Chocolate; Magical Healing Soup; Butternut Squash and Mushroom Enchiladas with Tomatillo Sauce"
+title: "Clean Eating Recipes You'll Enjoy , Especially in Winter"
+description: "Clean eating can be tough in the winter! We're attracted to warm, hearty dishes in the winter, and we don't always associate vegetables with those dishes!"
 url: "https://diet.allwomenstalk.com/clean-eating-recipes-youll-enjoy-especially-in-winter/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# Clean Eating Recipes You'll Enjoy , Especially in Winter ...
+# Clean Eating Recipes You'll Enjoy , Especially in Winter
 
 Clean eating can be tough in the winter! We're attracted to warm, hearty dishes in the winter, and we don't always associate vegetables with those dishes! Instead, we turn to comfort food. If you're trying to eat clean this winter but don't know what to make, these warm, hearty, clean dishes will fill you up!
 
@@ -179,18 +179,18 @@ What's your favorite dish on this list? Let me know in the comments!
 
 ## Related Posts
 
-- [free chips and guac chipotle](https://money.allwomenstalk.com/how-to-get-free-chips-and-guacamole-from-chipotle/)
-- [Check out the Ultimate Holiday Side-Dish List ...](https://food.allwomenstalk.com/check-out-the-ultimate-holiday-side-dish-list/)
-- [Ridiculously Incredible Kitchen Products That Will...](https://food.allwomenstalk.com/ridiculously-incredible-kitchen-products-that-will-change-your-life/)
-- [Gourmet Breakfasts to Make Waking up Even Better i...](https://food.allwomenstalk.com/gourmet-breakfasts-thatll-make-you-happy-to-get-up-in-the-morning/)
-- [You'll Feel like an All-star Chef with These 21 Pr...](https://food.allwomenstalk.com/youll-feel-like-an-all-star-chef-with-these-products/)
-- [pineapple micro needles](https://food.allwomenstalk.com/these-pineapple-recipes-will-make-you-feel-tropical-af/)
-- [mason jar dishes](https://food.allwomenstalk.com/mason-jar-meals-you-can-eat-at-lunchtime/)
+- [Check out the Ultimate Holiday Side-Dish List](https://food.allwomenstalk.com/check-out-the-ultimate-holiday-side-dish-list/)
+- [Ridiculously Incredible Kitchen Products That Will Change Your Life](https://food.allwomenstalk.com/ridiculously-incredible-kitchen-products-that-will-change-your-life/)
+- [Gourmet Breakfasts to Make Waking up Even Better in the Morning](https://food.allwomenstalk.com/gourmet-breakfasts-thatll-make-you-happy-to-get-up-in-the-morning/)
 - [would i make a good food stylist](https://food.allwomenstalk.com/how-food-stylists-make-meals-look-better/)
+- [You'll Feel like an All-star Chef with These 21 Products](https://food.allwomenstalk.com/youll-feel-like-an-all-star-chef-with-these-products/)
+- [mason jar dishes](https://food.allwomenstalk.com/mason-jar-meals-you-can-eat-at-lunchtime/)
+- [Freezer Meals to Prep for Nights You Need a Cooking Break](https://food.allwomenstalk.com/freezer-meals-thatll-give-you-a-break-on-busy-nights/)
+- [free chips and guac chipotle](https://money.allwomenstalk.com/how-to-get-free-chips-and-guacamole-from-chipotle/)
+- [pineapple micro needles](https://food.allwomenstalk.com/these-pineapple-recipes-will-make-you-feel-tropical-af/)
 - [healthy seafood dinner](https://food.allwomenstalk.com/these-seafood-recipes-are-as-healthy-as-they-are-tasty/)
-- [Freezer Meals to Prep for Nights You Need a Cookin...](https://food.allwomenstalk.com/freezer-meals-thatll-give-you-a-break-on-busy-nights/)
-- [7 Delicious, Low-Cal Soups to Keep You Warm This S...](https://diet.allwomenstalk.com/delicious-low-cal-soups-to-keep-you-warm-this-season/)
-- [10 Delicious Healthy Recipes for Two ...](https://food.allwomenstalk.com/delicious-healthy-recipes-for-two/)
+- [7 Delicious, Low-Cal Soups to Keep You Warm This Season](https://diet.allwomenstalk.com/delicious-low-cal-soups-to-keep-you-warm-this-season/)
+- [10 Delicious Healthy Recipes for Two](https://food.allwomenstalk.com/delicious-healthy-recipes-for-two/)
 
 ## Site Information
 

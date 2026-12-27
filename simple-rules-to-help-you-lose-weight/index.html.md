@@ -1,12 +1,12 @@
 ---
-title: "4 Simple Rules to Help You Lose Weight ..."
-description: "Eat 8 Ounces of Food Every Three Hours; No Sugary Drinks; Do Not Skip Meals; Do Not Tell Anyone What You're Doing"
+title: "4 Simple Rules to Help You Lose Weight"
+description: "In an article in the Chicago Tribune by CNN on December 28, 2011, it was stated that Anita Mills was 382 pounds when a family doctor gave her four simple…"
 url: "https://diet.allwomenstalk.com/simple-rules-to-help-you-lose-weight/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2022-08-01"
 ---
 
-# 4 Simple Rules to Help You Lose Weight ...
+# 4 Simple Rules to Help You Lose Weight
 
 In an article in the Chicago Tribune by CNN on December 28, 2011, it was stated that Anita Mills was 382 pounds when a family doctor gave her **four simple rules to lose weight**:
 
@@ -44,18 +44,18 @@ Sources
 
 ## Related Posts
 
-- [Use Mantras to Lose Weight and Achieve Other Goals...](https://weightloss.allwomenstalk.com/use-mantras-to-lose-weight-and-achieve-other-goals/)
-- [The Ultimate Strategy to Weight Loss when All else...](https://weightloss.allwomenstalk.com/the-ultimate-strategy-to-weight-loss-when-all-else-fails/)
-- [Flat Belly Tricks from Stunning Celebrities over 4...](https://weightloss.allwomenstalk.com/flat-belly-tricks-from-stunning-celebrities-over/)
-- [How to Lose Your Menopausal Belly ...](https://weightloss.allwomenstalk.com/how-to-lose-your-menopausal-belly/)
-- [Lose 20 Lbs. in 20 Days with This Diet ...](https://weightloss.allwomenstalk.com/lose-lbs-in-20-days-with-this-diet/)
-- [The New Diet Trend to Lose Weight -the Nordic Diet...](https://weightloss.allwomenstalk.com/the-new-diet-trend-to-lose-weight-the-nordic-diet/)
-- [6 Simple , Easy, and Delicious Smoothie Recipes fo...](https://weightloss.allwomenstalk.com/simple-easy-and-delicious-diy-smoothie-recipes-for-fast-weight-loss/)
-- [24 Summer Weight Loss Tricks That Take Just One Mi...](https://weightloss.allwomenstalk.com/summer-weight-loss-tricks-that-take-just-one-minute/)
-- [Tips from Weight Loss Experts on How to Lose Belly...](https://weightloss.allwomenstalk.com/tips-from-weight-loss-experts-on-how-to-lose-belly-fat-fast/)
-- [The 15 Most Obvious Changes to Make to Blast Away ...](https://weightloss.allwomenstalk.com/the-most-obvious-changes-to-make-to-blast-away-belly-fat/)
-- [8 Step Strategy to Lose Weight Quickly ...](https://weightloss.allwomenstalk.com/step-strategy-to-lose-weight-quickly/)
-- [10 Easy Weight Loss Rules You Must Know ...](https://allwomenstalk.com/10-easy-weight-loss-rules-you-must-know/)
+- [Flat Belly Tricks from Stunning Celebrities over 40](https://weightloss.allwomenstalk.com/flat-belly-tricks-from-stunning-celebrities-over/)
+- [The Ultimate Strategy to Weight Loss when All else Fails](https://weightloss.allwomenstalk.com/the-ultimate-strategy-to-weight-loss-when-all-else-fails/)
+- [6 Simple , Easy, and Delicious Smoothie Recipes for Fast Weight Loss](https://weightloss.allwomenstalk.com/simple-easy-and-delicious-diy-smoothie-recipes-for-fast-weight-loss/)
+- [Lose 20 Lbs. in 20 Days with This Diet](https://weightloss.allwomenstalk.com/lose-lbs-in-20-days-with-this-diet/)
+- [Use Mantras to Lose Weight and Achieve Other Goals](https://weightloss.allwomenstalk.com/use-mantras-to-lose-weight-and-achieve-other-goals/)
+- [The New Diet Trend to Lose Weight -the Nordic Diet](https://weightloss.allwomenstalk.com/the-new-diet-trend-to-lose-weight-the-nordic-diet/)
+- [24 Summer Weight Loss Tricks That Take Just One Minute ⏳](https://weightloss.allwomenstalk.com/summer-weight-loss-tricks-that-take-just-one-minute/)
+- [Tips from Weight Loss Experts on How to Lose Belly Fat Fast](https://weightloss.allwomenstalk.com/tips-from-weight-loss-experts-on-how-to-lose-belly-fat-fast/)
+- [How to Lose Your Menopausal Belly](https://weightloss.allwomenstalk.com/how-to-lose-your-menopausal-belly/)
+- [The 15 Most Obvious Changes to Make to Blast Away Belly Fat](https://weightloss.allwomenstalk.com/the-most-obvious-changes-to-make-to-blast-away-belly-fat/)
+- [8 Step Strategy to Lose Weight Quickly](https://weightloss.allwomenstalk.com/step-strategy-to-lose-weight-quickly/)
+- [10 Easy Weight Loss Rules You Must Know](https://allwomenstalk.com/10-easy-weight-loss-rules-you-must-know/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Key Reasons People Overeat, and How to Stop ..."
-description: "Eating to Calm down…; Eating to Pick Yourself up…; Eating to Fight Boredom…; Eating Because You Can…; Eating Too Much…"
+title: "7 Key Reasons People Overeat, and How to Stop"
+description: "There are many reasons that people overeat."
 url: "https://diet.allwomenstalk.com/key-reasons-people-overeat-and-how-to-stop/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Key Reasons People Overeat, and How to Stop ...
+# 7 Key Reasons People Overeat, and How to Stop
 
 There are many reasons that people overeat. From not being able to resist delicious dishes to using food as an [emotional crutch](https://love.allwomenstalk.com/signs-you-are-being-used-as-an-emotional-crutch/) or even finding your social life revolves around eating far too regularly, overeating is a widespread problem. It’s also the leading cause of obesity, according to experts, and it contributes to physical and mental health issues. Check out these top reasons that people overeat, and see if you recognize any of them. I bet you are guilty of at least one!
 
@@ -42,18 +42,18 @@ Next time you feel the urge to raid the fridge, have a think about these reasons
 
 ## Related Posts
 
+- [who lives at 130 green meadow lane, fayetteville georgia](https://diet.allwomenstalk.com/important-reasons-to-get-over-your-cellulite-fears/)
+- [late night snack to lose weight](https://weightloss.allwomenstalk.com/reasons-its-okay-to-have-a-late-night-snack-and-still-lose-weight/)
+- [zoe.com cost](https://health.allwomenstalk.com/basic-things-about-an-elimination-diet-you-need-to-know/)
+- [worst smoothies](https://diet.allwomenstalk.com/of-the-worst-ingredients-to-avoid-putting-in-your-smoothie-if-weight-loss-is-your-goal/)
 - [why can't i just be skinny](https://health.allwomenstalk.com/reasons-it-is-more-important-to-be-healthy-not-skinny/)
-- [who lives at 130 green meadow lane, fayetteville g...](https://diet.allwomenstalk.com/important-reasons-to-get-over-your-cellulite-fears/)
+- [anorexic personality traits](https://health.allwomenstalk.com/personality-traits-of-someone-with-an-eating-disorder/)
+- [what is a keto diey](https://diet.allwomenstalk.com/unrealistic-diet-claims-out-there-you-need-to-ignore/)
 - [i keep binging at night](https://diet.allwomenstalk.com/reasons-you-cant-stop-binging-at-night/)
 - [is shawarma good for protein](https://food.allwomenstalk.com/foods-to-never-eat-after-your-workout/)
-- [zoe.com cost](https://health.allwomenstalk.com/basic-things-about-an-elimination-diet-you-need-to-know/)
-- [anorexic personality traits](https://health.allwomenstalk.com/personality-traits-of-someone-with-an-eating-disorder/)
-- [late night snack to lose weight](https://weightloss.allwomenstalk.com/reasons-its-okay-to-have-a-late-night-snack-and-still-lose-weight/)
 - [french women don't get fat](https://weightloss.allwomenstalk.com/reasons-french-women-dont-get-fat/)
-- [worst smoothies](https://diet.allwomenstalk.com/of-the-worst-ingredients-to-avoid-putting-in-your-smoothie-if-weight-loss-is-your-goal/)
-- [what is a keto diey](https://diet.allwomenstalk.com/unrealistic-diet-claims-out-there-you-need-to-ignore/)
-- [7 Ways to Stop Snacking ...](https://health.allwomenstalk.com/7-ways-to-stop-snacking/)
-- [10 Ways to Stop Stress Eating and Slim down ...](https://weightloss.allwomenstalk.com/ways-to-stop-stress-eating-and-slim-down/)
+- [7 Ways to Stop Snacking](https://health.allwomenstalk.com/7-ways-to-stop-snacking/)
+- [10 Ways to Stop Stress Eating and Slim down](https://weightloss.allwomenstalk.com/ways-to-stop-stress-eating-and-slim-down/)
 
 ## Site Information
 

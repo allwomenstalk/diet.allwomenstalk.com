@@ -1,12 +1,12 @@
 ---
-title: "7 Signs That Your Diet Has Gone Too Far ..."
-description: "Losing Weight Too Fast; Comments; Cutting out Meals; Clothes Size; All-Consuming"
+title: "7 Signs That Your Diet Has Gone Too Far"
+description: "With the start of a New Year, many of us want to lose a few pounds, but are there signs that your diet has gone too far?"
 url: "https://diet.allwomenstalk.com/signs-that-your-diet-has-gone-too-far/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2013-02-06"
 ---
 
-# 7 Signs That Your Diet Has Gone Too Far ...
+# 7 Signs That Your Diet Has Gone Too Far
 
 With the start of a New Year, many of us want to lose a few pounds, but are there signs that your diet has gone too far? Dieting has to be done carefully and sensibly, or it can put your health at risk and make you feel well below par. Some people also think that they need to lose more weight than they really do, and keep dieting past the point at which they should stop. Here are some signs that your diet has gone too far …
 
@@ -42,18 +42,18 @@ Before embarking on a diet, you should always ask yourself honestly if you reall
 
 ## Related Posts
 
-- [10 Critical Warning Signs of an Eating Disorder .....](https://health.allwomenstalk.com/critical-warning-signs-of-an-eating-disorder/)
-- [7 Telling Signs You Are Exercising Too Much ...](https://health.allwomenstalk.com/telling-signs-you-are-exercising-too-much/)
-- [7 Signs You're in a Dead End Job ...](https://money.allwomenstalk.com/signs-youre-in-a-dead-end-job/)
-- [emitaz age](https://health.allwomenstalk.com/signs-you-may-have-polycystic-ovarian-syndrome/)
+- [10 Critical Warning Signs of an Eating Disorder](https://health.allwomenstalk.com/critical-warning-signs-of-an-eating-disorder/)
+- [7 Telling Signs You Are Exercising Too Much](https://health.allwomenstalk.com/telling-signs-you-are-exercising-too-much/)
+- [7 Signs You're in a Dead End Job](https://money.allwomenstalk.com/signs-youre-in-a-dead-end-job/)
 - [shopaholic rehab](https://money.allwomenstalk.com/ways-to-tell-if-you-are-a-shopaholic/)
-- [7 Signs You Need to Change Your Workout ...](https://fitness.allwomenstalk.com/signs-you-need-to-change-your-workout/)
-- [20 Signs You Are Addicted to Travel ...](https://travel.allwomenstalk.com/signs-you-are-addicted-to-travel/)
-- [7 Signs You're Getting Burnt out from Work ...](https://health.allwomenstalk.com/signs-youre-getting-burnt-out-from-work/)
-- [9 Telltale Signs of Stress ...](https://health.allwomenstalk.com/telltale-signs-of-stress/)
-- [21 Warning Signs Your Thyroid is out of Whack ...](https://health.allwomenstalk.com/warning-signs-your-thyroid-is-out-of-whack/)
-- [7 Indications That Your Food Has Gone Bad ...](https://cooking.allwomenstalk.com/7-indications-that-your-food-has-gone-bad/)
-- [13 Signs Your Diet Isn't Working ...](https://allwomenstalk.com/13-signs-your-diet-isnt-working/)
+- [20 Signs You Are Addicted to Travel](https://travel.allwomenstalk.com/signs-you-are-addicted-to-travel/)
+- [7 Signs You're Getting Burnt out from Work](https://health.allwomenstalk.com/signs-youre-getting-burnt-out-from-work/)
+- [21 Warning Signs Your Thyroid is out of Whack](https://health.allwomenstalk.com/warning-signs-your-thyroid-is-out-of-whack/)
+- [7 Signs You Need to Change Your Workout](https://fitness.allwomenstalk.com/signs-you-need-to-change-your-workout/)
+- [9 Telltale Signs of Stress](https://health.allwomenstalk.com/telltale-signs-of-stress/)
+- [emitaz age](https://health.allwomenstalk.com/signs-you-may-have-polycystic-ovarian-syndrome/)
+- [7 Indications That Your Food Has Gone Bad](https://cooking.allwomenstalk.com/7-indications-that-your-food-has-gone-bad/)
+- [13 Signs Your Diet Isn't Working](https://allwomenstalk.com/13-signs-your-diet-isnt-working/)
 
 ## Site Information
 

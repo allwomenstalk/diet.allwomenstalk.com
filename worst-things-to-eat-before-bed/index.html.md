@@ -1,12 +1,12 @@
 ---
-title: "15 Worst Things to Eat before Bed ..."
-description: "Ice Cream; Red Meat; Pasta; Pizza; Alcohol"
+title: "15 Worst Things to Eat before Bed"
+description: "There is no shame in getting caught having a snack right before sleep because hey, we all do it, but you still have to think smart when it comes to…"
 url: "https://diet.allwomenstalk.com/worst-things-to-eat-before-bed/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2024-05-18"
 ---
 
-# 15 Worst Things to Eat before Bed ...
+# 15 Worst Things to Eat before Bed
 
 There is no shame in getting caught having a snack right before sleep because hey, we all do it, but you still have to think smart when it comes to eating late, and avoid eating some of the worst things to eat before bed. Otherwise, you can kiss the dream of an amazing physique goodbye, since eating the wrong things can not only add undesirable body fat, but jeopardize your health and disrupt your sleep. In order to avoid this nightmare, here are 15 worst things to eat before bed that you should avoid at all costs.
 
@@ -106,16 +106,16 @@ Scratch these foods of your nighttime snack list and your body will thank you! T
 
 - [how to sleep in high temperature](https://health.allwomenstalk.com/steps-to-help-you-sleep-in-high-temperatures/)
 - [flight accessories for sleeping](https://travel.allwomenstalk.com/tips-for-sleeping-on-a-plane/)
-- [theories why we dream](https://lifestyle.allwomenstalk.com/interesting-theories-of-why-we-dream/)
-- [things to think about when trying to sleep](https://health.allwomenstalk.com/things-to-think-about-before-bed/)
-- [funsummer10](https://lifestyle.allwomenstalk.com/ways-to-become-a-morning-person/)
 - [freefaller sleeping position](https://health.allwomenstalk.com/sleeping-positions-and-what-they-say-about-you/)
-- [waking up in the middle of the night](https://health.allwomenstalk.com/reasons-you-wake-up-in-the-middle-of-the-night-every-single-night/)
-- [freefaller sleeping position personality](https://lifestyle.allwomenstalk.com/sleep-positions-and-what-they-say-about-your-personality/)
 - [how to wake up on time for work](https://lifestyle.allwomenstalk.com/time-management-tips-to-get-you-to-work-on-time-in-the-morning/)
+- [funsummer10](https://lifestyle.allwomenstalk.com/ways-to-become-a-morning-person/)
 - [safe 7 sleep](https://parenting.allwomenstalk.com/must-follow-tips-for-safe-sleep-for-your-baby/)
-- [7 Healthy Snacks to Have before Dinner ...](https://diet.allwomenstalk.com/healthy-snacks-to-have-before-dinner/)
-- [7 Most Unhealthy Foods to Avoid ...](https://health.allwomenstalk.com/most-unhealthy-foods-to-avoid/)
+- [theories why we dream](https://lifestyle.allwomenstalk.com/interesting-theories-of-why-we-dream/)
+- [freefaller sleeping position personality](https://lifestyle.allwomenstalk.com/sleep-positions-and-what-they-say-about-your-personality/)
+- [waking up in the middle of the night](https://health.allwomenstalk.com/reasons-you-wake-up-in-the-middle-of-the-night-every-single-night/)
+- [things to think about when trying to sleep](https://health.allwomenstalk.com/things-to-think-about-before-bed/)
+- [7 Healthy Snacks to Have before Dinner](https://diet.allwomenstalk.com/healthy-snacks-to-have-before-dinner/)
+- [7 Most Unhealthy Foods to Avoid](https://health.allwomenstalk.com/most-unhealthy-foods-to-avoid/)
 
 ## Site Information
 

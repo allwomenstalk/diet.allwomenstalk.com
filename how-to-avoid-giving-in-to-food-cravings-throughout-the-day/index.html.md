@@ -1,12 +1,12 @@
 ---
-title: "How to Avoid Giving in to Food Cravings Throughout the Day ..."
-description: "Protein; To do List; Peer Pressure; New Route; Table"
+title: "How to Avoid Giving in to Food Cravings Throughout the Day"
+description: "When you are on a diet, there is no doubt the hardest part of it is trying to stay strong and resist the temptation to give in to the food cravings that…"
 url: "https://diet.allwomenstalk.com/how-to-avoid-giving-in-to-food-cravings-throughout-the-day/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Avoid Giving in to Food Cravings Throughout the Day ...
+# How to Avoid Giving in to Food Cravings Throughout the Day
 
 When you are on a diet, there is no doubt the hardest part of it is trying to stay strong and resist the temptation to give in to the food cravings that your body appears to be calling out for! Half of the battle is in the nutrition that you put in your body, and the other half about having the mental toughness and awareness to resist the call for unhealthy junk foods! Don’t worry, you aren’t the only person struggling! Here is **how to avoid giving in to food cravings throughout the day**.
 
@@ -36,18 +36,18 @@ Push back the time that you usually have dinner, because if you have it too earl
 
 ## Related Posts
 
-- [From Clothes to Dieting and Everything in between!...](https://lifestyle.allwomenstalk.com/from-clothes-to-dieting-and-everything-in-between-how-to-prepare-for-your-christmas-plans/)
-- [Best Tips for Staying Healthy during Holiday Seaso...](https://health.allwomenstalk.com/best-tips-for-staying-healthy-during-holiday-season/)
 - [aunt lydia weight loss](https://weightloss.allwomenstalk.com/perfect-ways-to-stick-to-your-diet-at-thanksgiving/)
-- [21 One Minute Ways to Get Healthy ...](https://health.allwomenstalk.com/one-minute-ways-to-get-healthy/)
-- [how to eat like an italian](https://travel.allwomenstalk.com/how-to-eat-like-a-local-when-youre-in-italy/)
-- [Pro Tips to Detox Your Body after Christmas over-I...](https://health.allwomenstalk.com/pro-tips-to-detox-your-body-after-christmas-over-indulgence/)
+- [The Rules to Maintaining a Healthy Diet](https://diet.allwomenstalk.com/the-rules-to-maintaining-a-healthy-diet/)
+- [How to Have the Perfect Breakfast to Start the Day Right](https://diet.allwomenstalk.com/how-to-have-the-perfect-breakfast-to-start-the-day-right/)
+- [21 One Minute Ways to Get Healthy](https://health.allwomenstalk.com/one-minute-ways-to-get-healthy/)
 - [staying fit during the holidays](https://fitness.allwomenstalk.com/top-tips-for-staying-fit-during-the-holidays/)
 - [nutrionalist](https://diet.allwomenstalk.com/nutrionalist-tips-on-how-to-avoid-festive-overindulgence/)
-- [The Rules to Maintaining a Healthy Diet ...](https://diet.allwomenstalk.com/the-rules-to-maintaining-a-healthy-diet/)
-- [How to Have the Perfect Breakfast to Start the Day...](https://diet.allwomenstalk.com/how-to-have-the-perfect-breakfast-to-start-the-day-right/)
-- [7 Ways to Control Your Cravings ...](https://cooking.allwomenstalk.com/7-ways-to-control-your-cravings/)
-- [5 Tips on Resisting the "Food Temptation" ...](https://allwomenstalk.com/resisting-the-food-temptation/)
+- [Best Tips for Staying Healthy during Holiday Season](https://health.allwomenstalk.com/best-tips-for-staying-healthy-during-holiday-season/)
+- [From Clothes to Dieting and Everything in between! How to Prepare for Your Christmas Plans](https://lifestyle.allwomenstalk.com/from-clothes-to-dieting-and-everything-in-between-how-to-prepare-for-your-christmas-plans/)
+- [how to eat like an italian](https://travel.allwomenstalk.com/how-to-eat-like-a-local-when-youre-in-italy/)
+- [Pro Tips to Detox Your Body after Christmas over-Indulgence](https://health.allwomenstalk.com/pro-tips-to-detox-your-body-after-christmas-over-indulgence/)
+- [7 Ways to Control Your Cravings](https://cooking.allwomenstalk.com/7-ways-to-control-your-cravings/)
+- [5 Tips on Resisting the "Food Temptation"](https://allwomenstalk.com/resisting-the-food-temptation/)
 
 ## Site Information
 

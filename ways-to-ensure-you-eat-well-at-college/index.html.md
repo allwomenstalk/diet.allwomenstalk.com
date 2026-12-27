@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Ensure You Eat Well at College ..."
-description: "Choose Healthy Options; Learn Simple Cooking; Smart Shopping; Sensible Snacks; Junk Food Alternatives"
+title: "7 Ways to Ensure You Eat Well at College"
+description: "It's easy to live on junk food once you leave home to study, but there are still ways to eat well at college."
 url: "https://diet.allwomenstalk.com/ways-to-ensure-you-eat-well-at-college/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Ensure You Eat Well at College ...
+# 7 Ways to Ensure You Eat Well at College
 
 It's easy to live on junk food once you leave home to study, but there are still ways to eat well at college. Good nutrition is important for a student, but eating well tends to be abandoned as you grab pizza and burgers on the run. With a little planning and knowledge of nutrition, you can ensure that you have a healthy diet, even if you have a busy study schedule. Here are some of the ways to eat well at college …
 
@@ -42,18 +42,18 @@ When you're having a great time at college and busy with your studies, healthy e
 
 ## Related Posts
 
+- [foraging trend](https://food.allwomenstalk.com/tips-for-the-foraging-food-trend/)
+- [how to eat a good breakfast](https://food.allwomenstalk.com/ways-to-make-sure-you-eat-breakfast-every-morning/)
+- [the seven rules of gut health](https://health.allwomenstalk.com/rules-for-promoting-gut-health/)
 - [low calorie party food](https://food.allwomenstalk.com/low-calorie-party-snacks-for-the-holidays/)
 - [500 calorie meals fast food](https://food.allwomenstalk.com/ways-to-make-lower-calorie-versions-of-fast-food-treats/)
-- [how to eat a good breakfast](https://food.allwomenstalk.com/ways-to-make-sure-you-eat-breakfast-every-morning/)
-- [i stopped eating meat and my hair is falling out](https://food.allwomenstalk.com/how-to-become-a-vegetarian-and-avoid-those-pesky-meat-cravings/)
-- [foraging trend](https://food.allwomenstalk.com/tips-for-the-foraging-food-trend/)
-- [the seven rules of gut health](https://health.allwomenstalk.com/rules-for-promoting-gut-health/)
-- [how to trick your stomach into feeling full](https://weightloss.allwomenstalk.com/outsmart-your-tummy-with-these-ways-to-feel-full-faster/)
 - [too tired to cook](https://food.allwomenstalk.com/too-tired-to-cook-heres-how-to-eat-healthy-when-you-go-out/)
-- [slim sandwich](https://food.allwomenstalk.com/easy-tweaks-to-slim-your-sandwich/)
 - [i've been sad trying to get a grip](https://diet.allwomenstalk.com/ways-to-get-a-grip-on-emotional-eating/)
-- [7 Tips to Get Your Kids Eating Healthy ...](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
-- [10 Ways to Eat More Healthy ...](https://allwomenstalk.com/10-ways-to-eat-more-healthy/)
+- [slim sandwich](https://food.allwomenstalk.com/easy-tweaks-to-slim-your-sandwich/)
+- [i stopped eating meat and my hair is falling out](https://food.allwomenstalk.com/how-to-become-a-vegetarian-and-avoid-those-pesky-meat-cravings/)
+- [how to trick your stomach into feeling full](https://weightloss.allwomenstalk.com/outsmart-your-tummy-with-these-ways-to-feel-full-faster/)
+- [7 Tips to Get Your Kids Eating Healthy](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
+- [10 Ways to Eat More Healthy](https://allwomenstalk.com/10-ways-to-eat-more-healthy/)
 
 ## Site Information
 

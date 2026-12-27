@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Keep in Mind about Whole Grains ..."
-description: "They Aren’t the Enemy; Dense Sources of Carbs; They’re Calming; They’re Energizing; Great Sources of B Vitamins"
+title: "7 Things to Keep in Mind about Whole Grains"
+description: "I feel like whole grains received this huge nutritional spotlight for awhile, but have now become the bad guys in the vast and ever-changing world of…"
 url: "https://diet.allwomenstalk.com/things-to-keep-in-mind-about-whole-grains/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2024-03-18"
 ---
 
-# 7 Things to Keep in Mind about Whole Grains ...
+# 7 Things to Keep in Mind about Whole Grains
 
 I feel like whole grains received this huge nutritional spotlight for awhile, but have now become the bad guys in the vast and ever-changing world of nutrition. With the rise of the Paleo diet, among a few other grain-free diets, whole grains are now being avoided by some people that don’t even know if they should avoid them or not. I can say that because I used to be one of them. I’m like many people, who went through a carb-phobia phase. I wouldn’t touch anything that was a simple carbohydrate for anything. Not even fruit, and especially not [whole grains](https://food.allwomenstalk.com/tips-on-how-to-eat-more-whole-grains/). A couple decades ago, though, grains were the superstars of nutrition, highly marketed, and thought to be the go-to food to consume for health. The individuals within the food industry looking to gain profit changed the way grains were made, making them cheaper to produce and reducing their nutritional profile, all make more dollars. This didn’t just increase their profits, but also our waistlines. When whole grains were so highly marketed, they also became unhealthier. We saw a huge increase in type 2 diabetes around this time in the early '90s, which spawned the huge growth of the low carb diet a few years later. Yet in their naked selves, if you will, certain whole grains are actually great for you, and even your weight. Unless you have a proven digestive intolerance to them, there is no reason why you should avoid them. I’ve now added them back to my diet, by keeping a few things in mind of course, and guess what? I’ve benefited in a multiple ways. Plus, despite all the unhealthy way grains are processed today, there are still some fantastic sources of whole grains that were made exactly the way nature intended them to be. Below you’ll find just what you need to know about a food that gets more controversy today than fat ever thought about.
 
@@ -42,18 +42,18 @@ My favorites right now are rolled oats, quinoa flakes, and wild rice. I find the
 
 ## Related Posts
 
-- [7 Vegan Foods You Should Start Eating Now ...](https://food.allwomenstalk.com/vegan-foods-you-should-start-eating-now/)
-- [15 Healthy Foods to Have in Your Fridge at All Tim...](https://food.allwomenstalk.com/healthy-foods-to-have-in-your-fridge-at-all-times-if-youre-dieting/)
-- [7 Typical Diet Foods That Aren't so Diet-Friendly ...](https://food.allwomenstalk.com/typical-diet-foods-that-arent-so-diet-friendly/)
-- [9 Vegan Foods to Help You Get in Shape ...](https://food.allwomenstalk.com/vegan-foods-to-help-you-get-in-shape/)
-- [19 Foods to Help You Eat Yourself Beautiful from N...](https://food.allwomenstalk.com/foods-to-help-you-eat-yourself-beautiful-from-now-on/)
-- [9 Heart Healthy Foods That Your Ticker Will Thank ...](https://food.allwomenstalk.com/heart-healthy-foods-that-your-ticker-will-thank-you-for/)
+- [9 Worst Ingredients in Nutrition Bars](https://food.allwomenstalk.com/worst-ingredients-in-nutrition-bars/)
+- [7 Foods to Make for Your Friend with Cancer](https://food.allwomenstalk.com/foods-to-make-for-your-friend-with-cancer/)
+- [15 Healthy Foods to Have in Your Fridge at All Times if You're Dieting](https://food.allwomenstalk.com/healthy-foods-to-have-in-your-fridge-at-all-times-if-youre-dieting/)
+- [7 Typical Diet Foods That Aren't so Diet-Friendly](https://food.allwomenstalk.com/typical-diet-foods-that-arent-so-diet-friendly/)
+- [7 Things to Eat before a Marathon](https://running.allwomenstalk.com/things-to-eat-before-a-marathon/)
+- [9 Heart Healthy Foods That Your Ticker Will Thank You for](https://food.allwomenstalk.com/heart-healthy-foods-that-your-ticker-will-thank-you-for/)
+- [7 Vegan Foods You Should Start Eating Now](https://food.allwomenstalk.com/vegan-foods-you-should-start-eating-now/)
 - [food that fight diabetes](https://food.allwomenstalk.com/foods-that-fight-the-war-against-diabetes/)
-- [7 Foods to Make for Your Friend with Cancer ...](https://food.allwomenstalk.com/foods-to-make-for-your-friend-with-cancer/)
-- [7 Things to Eat before a Marathon ...](https://running.allwomenstalk.com/things-to-eat-before-a-marathon/)
-- [9 Worst Ingredients in Nutrition Bars ...](https://food.allwomenstalk.com/worst-ingredients-in-nutrition-bars/)
-- [7 Tips on Eating Well ...](https://allwomenstalk.com/7-tips-on-eating-well/)
-- [8 Tips for Choosing Healthy Cereal ...](https://diet.allwomenstalk.com/tips-for-choosing-healthy-cereal/)
+- [19 Foods to Help You Eat Yourself Beautiful from Now on](https://food.allwomenstalk.com/foods-to-help-you-eat-yourself-beautiful-from-now-on/)
+- [9 Vegan Foods to Help You Get in Shape](https://food.allwomenstalk.com/vegan-foods-to-help-you-get-in-shape/)
+- [7 Tips on Eating Well](https://allwomenstalk.com/7-tips-on-eating-well/)
+- [8 Tips for Choosing Healthy Cereal](https://diet.allwomenstalk.com/tips-for-choosing-healthy-cereal/)
 
 ## Site Information
 

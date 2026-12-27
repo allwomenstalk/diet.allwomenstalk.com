@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Shake up Your Diet for 2014 ..."
-description: "Incorporate More Brightly Colored Foods; Make Healthy Swaps; Sign up for Mail-order Snacks; Eat More Olives; Plan Your Meals"
+title: "7 Ways to Shake up Your Diet for 2014"
+description: "It's that time of year again ladies, the post-Christmas slump, the January blues - the perfect time to find ways to shake up your diet!"
 url: "https://diet.allwomenstalk.com/ways-to-shake-up-your-diet-for/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2014-01-28"
 ---
 
-# 7 Ways to Shake up Your Diet for 2014 ...
+# 7 Ways to Shake up Your Diet for 2014
 
 It's that time of year again ladies, the post-Christmas slump, the January blues - the perfect time to find ways to shake up your diet! Sometimes, all you need for a little pick-me-up when it's cold and grey outside is an injection of bright, colorful food filled with vitamins and minerals; it's sure to boost your mood as well as your metabolism. Here are some great ways to shake up your diet for 2014; ready, steady, go!
 
@@ -42,18 +42,18 @@ These are just a few ideas to help you shake up your diet this January. It can b
 
 ## Related Posts
 
-- [7 Marvelous Methods to Curb Your Appetite Naturall...](https://weightloss.allwomenstalk.com/marvelous-methods-to-curb-your-appetite-naturally/)
-- [7 Tips for Sticking to Your New Year's Diet after ...](https://diet.allwomenstalk.com/tips-for-sticking-to-your-new-years-diet-after-january/)
-- [7 Tips on How to Find a Diet That is Right for You...](https://diet.allwomenstalk.com/tips-on-how-to-find-a-diet-that-is-right-for-you/)
+- [7 Tips for Sticking to Your New Year's Diet after January](https://diet.allwomenstalk.com/tips-for-sticking-to-your-new-years-diet-after-january/)
+- [7 Tips on How to Find a Diet That is Right for You](https://diet.allwomenstalk.com/tips-on-how-to-find-a-diet-that-is-right-for-you/)
+- [7 Easy and Effective Ways to Reduce Food Waste](https://food.allwomenstalk.com/easy-and-effective-ways-to-reduce-food-waste/)
+- [7 Delicious Steps to Healthier Eating All Year Long](https://food.allwomenstalk.com/delicious-steps-to-healthier-eating-all-year-long/)
+- [7 Things That Make a Healthy Diet](https://diet.allwomenstalk.com/things-that-make-a-healthy-diet/)
 - [How do I Stop Binge Eating?](https://diet.allwomenstalk.com/easy-ways-to-control-overeating-and-stop-binging/)
-- [7 Easy and Effective Ways to Reduce Food Waste ...](https://food.allwomenstalk.com/easy-and-effective-ways-to-reduce-food-waste/)
-- [7 Delicious Steps to Healthier Eating All Year Lon...](https://food.allwomenstalk.com/delicious-steps-to-healthier-eating-all-year-long/)
-- [7 Things That Make a Healthy Diet ...](https://diet.allwomenstalk.com/things-that-make-a-healthy-diet/)
-- [breaking food adictions](https://health.allwomenstalk.com/ways-to-break-your-food-addiction-for-good/)
-- [7 Ways to Add Color to Your Diet to Make Your Meal...](https://food.allwomenstalk.com/ways-to-add-color-to-your-diet-to-make-your-meals-healthier/)
+- [7 Ways to Add Color to Your Diet to Make Your Meals Healthier](https://food.allwomenstalk.com/ways-to-add-color-to-your-diet-to-make-your-meals-healthier/)
 - [controlling portions](https://diet.allwomenstalk.com/tips-for-controlling-your-portion-sizes/)
-- [7 Inexpensive Tips to Improve Your Diet ...](https://diet.allwomenstalk.com/inexpensive-tips-to-improve-your-diet/)
-- [7 Simple Ways to Improve Your Diet without Deprivi...](https://allwomenstalk.com/7-simple-ways-to-improve-your-diet-without-depriving-yourself/)
+- [7 Marvelous Methods to Curb Your Appetite Naturally](https://weightloss.allwomenstalk.com/marvelous-methods-to-curb-your-appetite-naturally/)
+- [breaking food adictions](https://health.allwomenstalk.com/ways-to-break-your-food-addiction-for-good/)
+- [7 Inexpensive Tips to Improve Your Diet](https://diet.allwomenstalk.com/inexpensive-tips-to-improve-your-diet/)
+- [7 Simple Ways to Improve Your Diet without Depriving Yourself](https://allwomenstalk.com/7-simple-ways-to-improve-your-diet-without-depriving-yourself/)
 
 ## Site Information
 

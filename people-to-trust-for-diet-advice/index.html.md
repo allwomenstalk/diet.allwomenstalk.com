@@ -1,12 +1,12 @@
 ---
-title: "7 People to Trust for Diet Advice ..."
-description: "Your Doctor; UDSA «Plate»; Personal Trainer; Celeb Trainers; Fit Friends and Family"
+title: "7 People to Trust for Diet Advice"
+description: "Diet advice can come at you from all sides, but whose advice can you trust, and who should you ignore?"
 url: "https://diet.allwomenstalk.com/people-to-trust-for-diet-advice/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 People to Trust for Diet Advice ...
+# 7 People to Trust for Diet Advice
 
 **Diet advice** can come at you from all sides, but whose advice can you trust, and who should you ignore? If you’ve been getting loads of diet advice from everyone you know, and don’t know who to trust, I can help. Here are my picks for the 7 people to trust for diet advice, each of them uniquely qualified to give you tips, motivation, and inspiration.
 
@@ -40,22 +40,20 @@ Sweetie, we here at AllWomenStalk have you covered with all sorts of **diet advi
 
 Now that you know who you can trust for sound diet advice, who will you ask first? What sorts of questions do you have? Remember, if there’s any diet advice we can provide, let us know! Or maybe you have another source of diet advice to share? Do tell!
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/22154494)
-
 ## Related Posts
 
-- [9 Healthy Eating Tips for Teens ...](https://diet.allwomenstalk.com/healthy-eating-tips-for-teens/)
-- [8 Ways You Can Prevent Diabetes ...](https://health.allwomenstalk.com/ways-you-can-prevent-diabetes/)
+- [9 Healthy Eating Tips for Teens](https://diet.allwomenstalk.com/healthy-eating-tips-for-teens/)
+- [8 Ways You Can Prevent Diabetes](https://health.allwomenstalk.com/ways-you-can-prevent-diabetes/)
 - [diet tips for woman](https://vityle.com/diet-tips-for-women-you-should-know/)
-- [7 Diet Tips for Breakfast ...](https://diet.allwomenstalk.com/diet-tips-for-breakfast/)
-- [22 Grocery Shopping Tips for Healthy Eating ...](https://eatial.com/grocery-shopping-tips-for-healthy-eating/)
+- [7 Sure Ways to Improve Your Heart Health](https://health.allwomenstalk.com/sure-ways-to-improve-your-heart-health/)
+- [8 Tips for Choosing Healthy Cereal](https://diet.allwomenstalk.com/tips-for-choosing-healthy-cereal/)
+- [7 Diet Tips for Breakfast](https://diet.allwomenstalk.com/diet-tips-for-breakfast/)
+- [9 Simple Pointers on How to Eat Healthy](https://diet.allwomenstalk.com/simple-pointers-on-how-to-eat-healthy/)
+- [7 Smart Dieting Tips for Travel](https://diet.allwomenstalk.com/smart-dieting-tips-for-travel/)
 - [how to eat more leafy greens](https://diet.allwomenstalk.com/ways-to-eat-more-leafy-greens/)
-- [8 Tips for Choosing Healthy Cereal ...](https://diet.allwomenstalk.com/tips-for-choosing-healthy-cereal/)
-- [7 Sure Ways to Improve Your Heart Health ...](https://health.allwomenstalk.com/sure-ways-to-improve-your-heart-health/)
-- [9 Simple Pointers on How to Eat Healthy ...](https://diet.allwomenstalk.com/simple-pointers-on-how-to-eat-healthy/)
-- [7 Smart Dieting Tips for Travel ...](https://diet.allwomenstalk.com/smart-dieting-tips-for-travel/)
-- [7 Best & Worst Diet Advice from Leading Weight Los...](https://weightloss.allwomenstalk.com/7-best-worst-diet-advice-from-leading-weight-loss-plans/)
-- [7 Tips for Choosing a Diet Buddy ...](https://diet.allwomenstalk.com/tips-for-choosing-a-diet-buddy/)
+- [22 Grocery Shopping Tips for Healthy Eating](https://eatial.com/grocery-shopping-tips-for-healthy-eating/)
+- [7 Best & Worst Diet Advice from Leading Weight Loss Plans](https://weightloss.allwomenstalk.com/7-best-worst-diet-advice-from-leading-weight-loss-plans/)
+- [7 Tips for Choosing a Diet Buddy](https://diet.allwomenstalk.com/tips-for-choosing-a-diet-buddy/)
 
 ## Site Information
 

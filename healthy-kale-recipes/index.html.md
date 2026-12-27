@@ -1,12 +1,12 @@
 ---
-title: "7 Healthy Kale Recipes ..."
-description: "Kale Chips Recipe...; Kale, Apple, and Pancetta Salad Recipe...; Salsa-Braised Kale Recipe...; Two-Bean Soup with Kale Recipe..."
+title: "7 Healthy Kale Recipes"
+description: "If you aren't already cooking kale recipes **than you should drop everything and head to the store to pick up some of this incredibly healthy vegetable."
 url: "https://diet.allwomenstalk.com/healthy-kale-recipes/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Healthy Kale Recipes ...
+# 7 Healthy Kale Recipes
 
 If you aren't already cooking **kale recipes **than you should drop everything and head to the store to pick up some of this incredibly healthy vegetable. Kale is a super food with nutrients like beta-carotene, which is an antioxidant that is believed to be an excellent source in fighting cancer. This beautiful vegetable is not just a trend in cooking that will disappear in two years, it's a way to live better and you can do so with these **7 Healthy Kale Recipes**...
 
@@ -211,18 +211,18 @@ Whether you want to make **kale recipes** to help kick start your new healthy ha
 
 ## Related Posts
 
-- [new thanksgiving dinner ideas](https://allwomenstalk.com/7-new-ideas-for-thanksgiving-dinner/)
-- [ethnic food ideas](https://cooking.allwomenstalk.com/healthy-and-filling-ethnic-recipes-to-try-this-fall/)
-- [500 calorie lunches for work](https://diet.allwomenstalk.com/quick-and-easy-meals-under-500-calories/)
-- [planning a dinner party for 10](https://lifestyle.allwomenstalk.com/easy-tips-on-throwing-the-best-dinner-party-ever/)
+- [substitutes for cooking](https://food.allwomenstalk.com/simple-ingredient-substitutions-to-try/)
 - [what is the worst food for you](https://food.allwomenstalk.com/simple-dinner-anyone-can-learn-to-make/)
-- [best egg sandwich recipes](https://cooking.allwomenstalk.com/great-egg-sandwich-recipes-for-everyone/)
+- [planning a dinner party for 10](https://lifestyle.allwomenstalk.com/easy-tips-on-throwing-the-best-dinner-party-ever/)
+- [ethnic food ideas](https://cooking.allwomenstalk.com/healthy-and-filling-ethnic-recipes-to-try-this-fall/)
 - [crescent roll instructions](https://cooking.allwomenstalk.com/easy-crescent-roll-recipes/)
 - [reuse cans](https://diy.allwomenstalk.com/clever-ways-to-repurpose-tuna-cans/)
+- [best egg sandwich recipes](https://cooking.allwomenstalk.com/great-egg-sandwich-recipes-for-everyone/)
+- [new thanksgiving dinner ideas](https://allwomenstalk.com/7-new-ideas-for-thanksgiving-dinner/)
+- [500 calorie lunches for work](https://diet.allwomenstalk.com/quick-and-easy-meals-under-500-calories/)
 - [fall salad recipes](https://food.allwomenstalk.com/ways-to-make-salad-taste-better/)
-- [substitutes for cooking](https://food.allwomenstalk.com/simple-ingredient-substitutions-to-try/)
-- [7 Meat and Potatoes Recipes ...](https://eatial.com/7-meat-and-potatoes-recipes/)
-- [7 Tasty Slow-Cooker Recipes ...](https://cooking.allwomenstalk.com/tasty-slow-cooker-recipes/)
+- [7 Meat and Potatoes Recipes](https://eatial.com/7-meat-and-potatoes-recipes/)
+- [7 Tasty Slow-Cooker Recipes](https://cooking.allwomenstalk.com/tasty-slow-cooker-recipes/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Tips to Avoid Bingeing at the Buffet Table ..."
-description: "Don’t Go on an Empty Stomach; Keep Your Distance; Choose Your Company Carefully; Know What’s on Offer; No Need to Think Big"
+title: "10 Tips to Avoid Bingeing at the Buffet Table"
+description: "Are you one of those who just loves the all-you can eat offers or can’t wait to get in the buffet line at parties?"
 url: "https://diet.allwomenstalk.com/tips-to-avoid-bingeing-at-the-buffet-table/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Tips to Avoid Bingeing at the Buffet Table ...
+# 10 Tips to Avoid Bingeing at the Buffet Table
 
 Are you one of those who just loves the all-you can eat offers or can’t wait to get in the buffet line at parties? It’s hard to avoid bingeing at the buffet table when faced with a massive array of tempting treats. It’s even hard to avoid bingeing at the salad bar, because what sounds healthy is usually laden with croutons (high in fat and calories), creamy dressings (even more fat and calories), and diet killers like pasta and potato salads. Add in the fact that the buffet is at a free event, or in the all you-can-eat category, and it becomes almost impossible to reign yourself in to avoid bingeing. Need some strategies for portion control and to avoid overeating? Read on…
 
@@ -52,22 +52,20 @@ A good way to help you eat less at a buffet and exercise portion control is to a
 
 There you have it - next time you are faced with a laden buffet or an all you can eat buffet menu, you know how to manage it.
 
-Top Image Source: [sighswhispers.blogspot.in](http://sighswhispers.blogspot.com/2011/08/rosemary-and-seafood.html)
-
 ## Related Posts
 
-- [7 Ways to Repair Your Relationship with Food ...](https://diet.allwomenstalk.com/ways-to-repair-your-relationship-with-food/)
-- [8 Tips to Stick to Your Diet when Eating out ...](https://health.allwomenstalk.com/tips-to-stick-to-your-diet-when-eating-out/)
-- [7 Ways to Make a Meal Healthier ...](https://diet.allwomenstalk.com/ways-to-make-a-meal-healthier/)
-- [7 Tips to Setting Realistic Health Goals for 2013....](https://health.allwomenstalk.com/tips-to-setting-realistic-health-goals-for/)
+- [7 Ways to Repair Your Relationship with Food](https://diet.allwomenstalk.com/ways-to-repair-your-relationship-with-food/)
+- [7 Ways to Make a Meal Healthier](https://diet.allwomenstalk.com/ways-to-make-a-meal-healthier/)
 - [diets for men](https://diet.allwomenstalk.com/diet-rules-for-men/)
-- [7 Tips for Calorie Counting ...](https://diet.allwomenstalk.com/tips-for-calorie-counting-3/)
-- [10 Ways to Stop Stress Eating and Slim down ...](https://weightloss.allwomenstalk.com/ways-to-stop-stress-eating-and-slim-down/)
-- [10 Tips on How to Control Holiday Eating ...](https://diet.allwomenstalk.com/tips-on-how-to-control-holiday-eating/)
-- [8 Essential Healthy Eating Tips for Teens and Pret...](https://diet.allwomenstalk.com/essential-healthy-eating-tips-for-teens-and-preteens/)
-- [8 Ways to Stop Overeating ...](https://weightloss.allwomenstalk.com/ways-to-stop-overeating/)
-- [5 Tips on Resisting the "Food Temptation" ...](https://allwomenstalk.com/resisting-the-food-temptation/)
-- [10 Tricks for Eating Less ...](https://allwomenstalk.com/10-tricks-for-eating-less/)
+- [7 Tips for Calorie Counting](https://diet.allwomenstalk.com/tips-for-calorie-counting-3/)
+- [8 Tips to Stick to Your Diet when Eating out](https://health.allwomenstalk.com/tips-to-stick-to-your-diet-when-eating-out/)
+- [10 Ways to Stop Stress Eating and Slim down](https://weightloss.allwomenstalk.com/ways-to-stop-stress-eating-and-slim-down/)
+- [10 Tips on How to Control Holiday Eating](https://diet.allwomenstalk.com/tips-on-how-to-control-holiday-eating/)
+- [8 Ways to Stop Overeating](https://weightloss.allwomenstalk.com/ways-to-stop-overeating/)
+- [8 Essential Healthy Eating Tips for Teens and Preteens](https://diet.allwomenstalk.com/essential-healthy-eating-tips-for-teens-and-preteens/)
+- [7 Tips to Setting Realistic Health Goals for 2013](https://health.allwomenstalk.com/tips-to-setting-realistic-health-goals-for/)
+- [5 Tips on Resisting the "Food Temptation"](https://allwomenstalk.com/resisting-the-food-temptation/)
+- [10 Tricks for Eating Less](https://allwomenstalk.com/10-tricks-for-eating-less/)
 
 ## Site Information
 

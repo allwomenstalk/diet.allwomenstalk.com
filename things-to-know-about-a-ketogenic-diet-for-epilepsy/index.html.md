@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Know about a Ketogenic Diet for Epilepsy ..."
-description: "It’s High Fat; It Includes Veggies; It’s Backed by Science; Protein Packed; It Helps Focus"
+title: "7 Things to Know about a Ketogenic Diet for Epilepsy"
+description: "Many people haven’t ever heard of a ketogenic diet for epilepsy and until ten years ago, neither had I. So what is a ketogenic diet?"
 url: "https://diet.allwomenstalk.com/things-to-know-about-a-ketogenic-diet-for-epilepsy/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Things to Know about a Ketogenic Diet for Epilepsy ...
+# 7 Things to Know about a Ketogenic Diet for Epilepsy
 
 Many people haven’t ever heard of a ketogenic diet for epilepsy and until ten years ago, neither had I. So what is a ketogenic diet? A ketogenic diet is a low-carb diet that is used to treat epilepsy by changing the way the body and brain access fuel. By depleting carbohydrate stores in the body, the brain begins to run off fat for fuel instead of glucose, which is normally just recycled over and over again in the blood. Too much sugar (glucose) in the blood can lead to diabetes, heart disease, weight gain, and yes- even trigger epilepsy. It’s not known whether epilepsy is directly caused by glycemic rise, but a ketogenic diet for epilepsy has been proven to be not only effective, but curative with no medication. I’m not here to say if it’s the right approach for you, but it did work incredibly well for me. Let’s take a look at these facts about a ketogenic diet for epilepsy if you’re considering the approach yourself.
 
@@ -44,18 +44,18 @@ Remember not to approach a ketogenic diet if you don’t have a seizure conditio
 
 ## Related Posts
 
-- [7 Reasons Why You're Not Losing Weight Even after ...](https://weightloss.allwomenstalk.com/reasons-why-youre-not-losing-weight-even-after-running/)
-- [questions about hunger](https://weightloss.allwomenstalk.com/questions-to-discover-if-you-are-truly-hungry/)
-- [7 Sound Reasons Not to do a Juice Cleanse ...](https://health.allwomenstalk.com/sound-reasons-not-to-do-a-juice-cleanse/)
+- [7 Health Reasons You Don't Need a Lot of Protein](https://health.allwomenstalk.com/health-reasons-you-dont-need-a-lot-of-protein/)
+- [7 Reasons Why It's so Hard to Stick to a Diet](https://diet.allwomenstalk.com/reasons-why-its-so-hard-to-stick-to-a-diet/)
 - [why you shouldnt count calories](https://diet.allwomenstalk.com/reasons-why-you-shouldnt-count-calories/)
-- [7 False Promises of Diet Pills and Solutions ...](https://weightloss.allwomenstalk.com/false-promises-of-diet-pills-and-solutions/)
-- [7 Reasons Why It's so Hard to Stick to a Diet ...](https://diet.allwomenstalk.com/reasons-why-its-so-hard-to-stick-to-a-diet/)
-- [7 Health Reasons You Don't Need a Lot of Protein ....](https://health.allwomenstalk.com/health-reasons-you-dont-need-a-lot-of-protein/)
-- [7 Weight Loss Myths about Carbs ...](https://weightloss.allwomenstalk.com/weight-loss-myths-about-carbs/)
-- [7 Reasons Dr. Oz's Weight Loss Tips May Not Be Val...](https://weightloss.allwomenstalk.com/reasons-dr-ozs-weight-loss-tips-may-not-be-valid/)
-- [Never, Ever Say These Things to Someone Who is Die...](https://weightloss.allwomenstalk.com/worst-things-to-say-to-someone-who-is-dieting/)
-- [6 Simple Tips That Will Make Your Keto Diet More E...](https://allwomenstalk.com/make-your-keto-diet-more-effective/)
-- [10 Tips on a Diet for Diabetics ...](https://allwomenstalk.com/10-tips-on-a-diet-for-diabetics/)
+- [7 False Promises of Diet Pills and Solutions](https://weightloss.allwomenstalk.com/false-promises-of-diet-pills-and-solutions/)
+- [7 Reasons Why You're Not Losing Weight Even after Running](https://weightloss.allwomenstalk.com/reasons-why-youre-not-losing-weight-even-after-running/)
+- [questions about hunger](https://weightloss.allwomenstalk.com/questions-to-discover-if-you-are-truly-hungry/)
+- [7 Weight Loss Myths about Carbs](https://weightloss.allwomenstalk.com/weight-loss-myths-about-carbs/)
+- [7 Sound Reasons Not to do a Juice Cleanse](https://health.allwomenstalk.com/sound-reasons-not-to-do-a-juice-cleanse/)
+- [7 Reasons Dr. Oz's Weight Loss Tips May Not Be Valid](https://weightloss.allwomenstalk.com/reasons-dr-ozs-weight-loss-tips-may-not-be-valid/)
+- [Never, Ever Say These Things to Someone Who is Dieting](https://weightloss.allwomenstalk.com/worst-things-to-say-to-someone-who-is-dieting/)
+- [6 Simple Tips That Will Make Your Keto Diet More Effective](https://allwomenstalk.com/make-your-keto-diet-more-effective/)
+- [10 Tips on a Diet for Diabetics](https://allwomenstalk.com/10-tips-on-a-diet-for-diabetics/)
 
 ## Site Information
 

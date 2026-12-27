@@ -1,12 +1,12 @@
 ---
-title: "7 Tips on How to Talk Yourself out of Binge Eating ..."
-description: "Stop and Say No; Just Go to Bed; Remind Yourself the Food Will Be There; Remind Yourself to Eat More during the Day; Eat Less Sugar"
+title: "7 Tips on How to Talk Yourself out of Binge Eating"
+description: "Finding the easiest ways to talk yourself out of binge eating is one of the hardest things to learn to do, but trust me, it is possible."
 url: "https://diet.allwomenstalk.com/tips-on-how-to-talk-yourself-out-of-binge-eating/"
 category: "diet"
-last_updated: "2026-12-21"
+last_updated: "2013-07-16"
 ---
 
-# 7 Tips on How to Talk Yourself out of Binge Eating ...
+# 7 Tips on How to Talk Yourself out of Binge Eating
 
 Finding the easiest ways to talk yourself out of binge eating is one of the hardest things to learn to do, but trust me, it is possible. I come from a history of cycling between periods of starving and binging, where one action would remain dormant for months, even years, before the other would rear its ugly head again. When I finally decided to recover from both actions, I learned how to eliminate even the simple urge to binge, or starve for that matter. During a binge, your mind is a one way street. All you can think about is consuming the food and using it to soothe you, yet there are powerful strategies you can take to talk yourself out of a binge and I know, because I used every one of them.
 
@@ -43,17 +43,17 @@ I realize different things work differently for every binge eater. Telling mysel
 ## Related Posts
 
 - [can allergies make you gain weight](https://health.allwomenstalk.com/healthy-ways-to-gain-weight-if-you-have-food-allergies/)
-- [eating out too much](https://lifestyle.allwomenstalk.com/fail-safe-ways-to-keep-from-overeating-at-restaurants/)
 - [discouraged weight loss](https://diet.allwomenstalk.com/ways-to-not-get-discouraged-when-dieting/)
-- [diet on vacation](https://diet.allwomenstalk.com/tips-to-help-you-stick-to-your-diet-while-on-vacation/)
-- [vegan cat food study](https://food.allwomenstalk.com/points-to-remember-when-turning-vegan/)
-- [eat differently](https://diet.allwomenstalk.com/ways-to-deal-with-eating-differently-than-others/)
+- [eating out too much](https://lifestyle.allwomenstalk.com/fail-safe-ways-to-keep-from-overeating-at-restaurants/)
 - [how to get back on track after binge eating](https://diet.allwomenstalk.com/ways-to-get-back-on-track-after-binge-eating-and-start-feeling-great-again/)
+- [diet on vacation](https://diet.allwomenstalk.com/tips-to-help-you-stick-to-your-diet-while-on-vacation/)
 - [how to include spinach in your diet](https://food.allwomenstalk.com/sneaky-ways-to-add-spinach-to-your-diet/)
+- [vegan cat food study](https://food.allwomenstalk.com/points-to-remember-when-turning-vegan/)
 - [a food label ingredient list reads](https://diet.allwomenstalk.com/quick-ways-to-read-a-food-label-to-tell-if-its-healthy-or-not/)
 - [how to stop fast food addiction](https://diet.allwomenstalk.com/tips-for-beating-a-fast-food-addiction-starting-today/)
-- [7 Ways to Stop Snacking ...](https://health.allwomenstalk.com/7-ways-to-stop-snacking/)
-- [8 Tips on Coping with Emotional Eating ...](https://allwomenstalk.com/8-tips-on-coping-with-emotional-eating/)
+- [eat differently](https://diet.allwomenstalk.com/ways-to-deal-with-eating-differently-than-others/)
+- [7 Ways to Stop Snacking](https://health.allwomenstalk.com/7-ways-to-stop-snacking/)
+- [8 Tips on Coping with Emotional Eating](https://allwomenstalk.com/8-tips-on-coping-with-emotional-eating/)
 
 ## Site Information
 
